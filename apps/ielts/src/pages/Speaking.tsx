@@ -17,7 +17,7 @@ function QuestionList({ qs, unit, part }: { qs: SpeakingQ[]; unit: string; part:
   return (
     <div className="space-y-4">
       <p className="font-semibold text-mute">{part === 1 ? t('Answer in 2–3 sentences: answer, reason, example. Listen to the question, speak, record, then compare with the sample.', '২–৩টি বাক্যে উত্তর দাও: উত্তর, কারণ, উদাহরণ। প্রশ্ন শোনো, বলো, রেকর্ড করো, তারপর নমুনার সাথে মিলাও।') : t('Give an opinion, explain it, and add an example. Aim for 4–6 sentences. The hint shows an idea you can use.', 'মতামত দাও, ব্যাখ্যা করো, উদাহরণ দাও। ৪–৬টি বাক্যের লক্ষ্য রাখো। hint-এ একটি ধারণা দেওয়া আছে।')}</p>
-      <ol className="space-y-3">{qs.map((q, i) => <li key={i} className="card space-y-2 !p-4"><p className="text-xl font-extrabold">{i + 1}. {q.text}</p><Speak text={q.text} compact label={q.text} />
+      <ol className="space-y-3">{qs.map((q, i) => <li key={i} className="card space-y-2 !p-4"><p className="text-xl font-extrabold">{i + 1}. {q.text}</p><Speak text={q.text} compact label={q.text} slot={1} />
         {q.sample && <><button type="button" className="btn btn-soft min-h-11" aria-expanded={!!show[i]} onClick={() => setShow({ ...show, [i]: !show[i] })}>{show[i] ? t('Hide', 'লুকাও') : part === 1 ? t('Show sample answer', 'নমুনা উত্তর দেখাও') : t('Show hint', 'hint দেখাও')}</button>{show[i] && <div className="rounded-2xl bg-sun-soft p-3 font-semibold"><p>{q.sample}</p>{part === 1 && <Speak text={q.sample} compact label="sample" />}</div>}</>}</li>)}</ol>
       <RecordPanel /><SyntheticNote />
       <button type="button" className="btn btn-orange" onClick={() => finishUnit(unit, 100)}>✓ {t('Mark this practice as done', 'এই অনুশীলন শেষ হিসেবে চিহ্নিত করো')}</button>
@@ -32,11 +32,11 @@ function Part2({ id }: { id: string }) {
   if (!c) return <NotFound />;
   return (
     <div className="space-y-4">
-      <article className="card space-y-2 border-indigo"><p className="chip">{c.category}</p><h2 className="text-2xl">{c.prompt}</h2><p className="font-bold">{t('You should say:', 'তোমাকে বলতে হবে:')}</p><ul className="list-disc pl-6 text-lg font-semibold">{c.points.map((p) => <li key={p}>{p}</li>)}</ul><Speak text={`${c.prompt}. You should say: ${c.points.join('. ')}`} label={c.title} /></article>
+      <article className="card space-y-2 border-indigo"><p className="chip">{c.category}</p><h2 className="text-2xl">{c.prompt}</h2><p className="font-bold">{t('You should say:', 'তোমাকে বলতে হবে:')}</p><ul className="list-disc pl-6 text-lg font-semibold">{c.points.map((p) => <li key={p}>{p}</li>)}</ul><Speak text={`${c.prompt}. You should say: ${c.points.join('. ')}`} label={c.title} slot={1} /></article>
       <div className="grid gap-3 md:grid-cols-2"><div><p className="mb-1 font-extrabold">1. {t('Prepare: 1 minute. Make notes on paper.', 'প্রস্তুতি: ১ মিনিট। কাগজে নোট করো।')}</p><Countdown seconds={60} label={t('Prepare', 'প্রস্তুতি')} onEnd={() => setPhase('talk')} /></div><div><p className="mb-1 font-extrabold">2. {t('Speak: up to 2 minutes without stopping.', 'বলো: থেমে না গিয়ে ২ মিনিট পর্যন্ত।')}</p><Countdown seconds={120} label={t('Speak', 'বলো')} /></div></div>
       {phase === 'talk' && <p role="status" className="font-extrabold text-orange">{t('Preparation time is over: start speaking!', 'প্রস্তুতির সময় শেষ: এবার বলো!')}</p>}
       <RecordPanel />
-      <details className="card"><summary className="cursor-pointer text-lg font-extrabold">{t('Model answer (open after you have spoken)', 'নমুনা উত্তর (বলার পরে খোলো)')}</summary><div className="mt-2 space-y-2 font-semibold">{c.sample.map((p, i) => <p key={i}>{p}</p>)}<Speak text={c.sample.join(' ')} label="model answer" />{c.followUp && <p className="rounded-2xl bg-sky-soft p-3"><b>{t('Follow-up question', 'ফলো-আপ প্রশ্ন')}:</b> {c.followUp} <Speak text={c.followUp} compact label="follow-up" /></p>}</div></details>
+      <details className="card"><summary className="cursor-pointer text-lg font-extrabold">{t('Model answer (open after you have spoken)', 'নমুনা উত্তর (বলার পরে খোলো)')}</summary><div className="mt-2 space-y-2 font-semibold">{c.sample.map((p, i) => <p key={i}>{p}</p>)}<Speak text={c.sample.join(' ')} label="model answer" />{c.followUp && <p className="rounded-2xl bg-sky-soft p-3"><b>{t('Follow-up question', 'ফলো-আপ প্রশ্ন')}:</b> {c.followUp} <Speak text={c.followUp} compact label="follow-up" slot={1} /></p>}</div></details>
       <button type="button" className="btn btn-orange" onClick={() => finishUnit(`speaking2:${c.id}`, 100)}>✓ {t('Mark this practice as done', 'এই অনুশীলন শেষ হিসেবে চিহ্নিত করো')}</button>
       <SelfRating kind="speaking" refId={`speaking2:${c.id}`} criteria={SPEAKING_CRITERIA} /><SyntheticNote />
     </div>
@@ -55,7 +55,7 @@ function Mock() {
   if (!s) return <div className="space-y-4"><div className="card text-center"><p className="text-5xl" aria-hidden>🎉</p><h2 className="text-2xl">{t('Interview finished', 'ইন্টারভিউ শেষ')}</h2></div><SelfRating kind="speaking" refId="mock-interview" criteria={SPEAKING_CRITERIA} /><button type="button" className="btn btn-soft" onClick={() => { finishUnit('speaking:mock', 100); setStep(-1); }}>{t('Save and restart', 'সংরক্ষণ করে আবার শুরু')}</button></div>;
   return (
     <div className="space-y-4"><p className="chip">Part {s.part} · {step + 1}/{steps.length}</p>
-      <div className="card space-y-3"><h2 className="text-2xl">{s.text}</h2><Speak text={s.part === 2 ? card.current.prompt : s.text} label="question" />
+      <div className="card space-y-3"><h2 className="text-2xl">{s.text}</h2><Speak text={s.part === 2 ? card.current.prompt : s.text} label="question" slot={1} />
         {s.part === 2 && <><ul className="list-disc pl-6 font-semibold">{card.current.points.map((p) => <li key={p}>{p}</li>)}</ul><Countdown seconds={60} label={t('Prepare', 'প্রস্তুতি')} /><Countdown seconds={120} label={t('Speak', 'বলো')} /></>}
         <RecordPanel /></div>
       <button type="button" className="btn btn-orange" onClick={() => setStep(step + 1)}>{step + 1 === steps.length ? t('Finish', 'শেষ করো') : t('Next question', 'পরের প্রশ্ন')} →</button></div>

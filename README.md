@@ -17,12 +17,15 @@ Free, structured **spoken English and IELTS preparation** for Bangladeshi studen
 | Mock test | Shortened Reading + Listening test with practice band estimate |
 | Teacher Mode | Bangla lesson plan per lesson (timings, mistakes, homework, checklist), hide-able answer key, print, **assignment links** (no server) |
 | Worksheets | Printable worksheet for every lesson, vocabulary sheet maker, answer-key toggle |
+| Practice | Daily mixed set, **mistake notebook** (wrong answers return until corrected), **Listening lab** (numbers, phone numbers, spelling names, dates, prices, times, word spelling by ear), strategies and common errors of Bangladeshi learners |
+| Listening modes | Exam practice, **Dictation** (word-by-word check), **Shadowing** (listen, say, record, compare), study transcript with speed and loop |
+| Offline | Installable (PWA); one button saves all audio for use without internet |
 | Progress | XP, streak, practice bands, self-ratings, JSON export/import, printable report |
 
 ## Honest limits
 - Content is original and follows the public CEFR levels and public IELTS format/band descriptors. It is **not** copied from any book or past paper and has **not** been reviewed by an IELTS teacher or a Bangla reviewer.
 - Band scores are **practice estimates**, never official. This site is not affiliated with IELTS, the British Council, IDP or Cambridge.
-- Audio is the device's **synthetic** English voice (British if available), not human recordings. The UI says so. There is no automatic speech scoring: learners record, listen back, compare and self-rate; teachers can rate too.
+- Audio is **synthetic** British English (about 1,600 pre-rendered clips: male and female voice, made with the macOS `say` voices and `scripts/make-audio.ts`; the device voice is the fallback), not human recordings. The UI says so. Replace any clip with a human recording of the same file name to upgrade it. There is no automatic speech scoring: learners record, listen back, compare and self-rate; teachers can rate too.
 - The writing checker measures length, structure, linking words, repetition and register only.
 - Voice recordings live in page memory only and are never uploaded or saved.
 
@@ -39,6 +42,7 @@ npm install
 npm run dev       # local
 npm test          # parsers, content, progress, checker, plans, guides
 npm run build     # typecheck + build
+npx tsx scripts/make-audio.ts   # (macOS) render missing audio clips and update the manifest
 npm run deploy    # build into ../../docs (keeps the .md docs) with CNAME ielts.skilldev.org
 ```
 See `docs/`: CURRICULUM, TEACHER_GUIDE, CONTENT_FORMAT, DEPLOYMENT, ARCHITECTURE.

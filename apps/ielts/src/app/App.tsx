@@ -4,6 +4,9 @@ import { Shell } from './Shell';
 
 const Home = lazy(() => import('@/pages/Home'));
 const Start = lazy(() => import('@/pages/Start'));
+const Practice = lazy(() => import('@/pages/Practice'));
+const Lab = lazy(() => import('@/pages/Lab'));
+const Strategies = lazy(() => import('@/pages/Strategies'));
 const Plan = lazy(() => import('@/pages/Plan'));
 const Dashboard = lazy(() => import('@/pages/Dashboard'));
 const Vocabulary = lazy(() => import('@/pages/Vocabulary'));
@@ -34,6 +37,9 @@ export function App() {
           <Route path="/" element={<Home />} />
           <Route path="/start" element={<Start />} />
           <Route path="/plan" element={<Plan />} />
+          <Route path="/practice" element={<Practice />} />
+          <Route path="/lab" element={<Lab />} />
+          <Route path="/strategies" element={<Strategies />} />
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/vocabulary" element={<Vocabulary />} />
           <Route path="/grammar" element={<Grammar />} />

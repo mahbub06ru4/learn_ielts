@@ -30,7 +30,7 @@ export function Quiz({ questions, onFinish, exam, actions }: Props) {
   }
   const answered = log[i] !== null; const showFb = answered && !exam;
   const submit = (g: number | string) => {
-    if (answered) return; const ok = isCorrect(q, g); setGiven((a) => a.map((x, k) => (k === i ? g : x))); setLog((l) => l.map((x, k) => (k === i ? ok : x))); setPicked(g); answer(q.skill, ok);
+    if (answered) return; const ok = isCorrect(q, g); setGiven((a) => a.map((x, k) => (k === i ? g : x))); setLog((l) => l.map((x, k) => (k === i ? ok : x))); setPicked(g); answer(q.skill, ok, q);
   };
   const next = () => { setI(i + 1); setPicked(null); setBuilt([]); setTyped(''); };
   const sk = SKILLS.find((s) => s.id === q.skill);

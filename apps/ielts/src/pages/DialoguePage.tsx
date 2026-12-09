@@ -17,7 +17,7 @@ export default function DialoguePage() {
   useEffect(() => { setStep(0); setPicked(null); setScore(0); setSaved(false); return () => { cancel.current(); stop(); }; }, [id]);
   // read the partner's lines aloud automatically until the learner's turn
   useEffect(() => {
-    if (!d || !line || line.learner) return; const ok = speak(`${line.text}`, { accent: prefs.accent, rate: prefs.rate, slot: 1 });
+    if (!d || !line || line.learner) return; const ok = speak(line.text, { accent: prefs.accent, rate: prefs.rate, slot: 1 });
     setVoiceMsg(ok ? '' : t('No English voice on this device: read the partner line yourself.', 'এই ডিভাইসে ইংরেজি voice নেই: partner-এর লাইনটি নিজে পড়ো।'));
   }, [d, step]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!d) return <NotFound />;
@@ -30,7 +30,7 @@ export default function DialoguePage() {
     <div className="space-y-5">
       <BackLink to="/spoken" label={t('All dialogues', 'সব সংলাপ')} />
       <header className="space-y-1"><div className="flex flex-wrap items-center gap-2"><LevelBadge level={d.level} /><span className="chip">{d.topic}</span></div><h1 className="text-3xl">{d.title}</h1><p className="font-semibold text-mute">{t('The phone speaks your partner. On your turn, choose the best reply, then say it aloud.', 'Partner-এর লাইন voice-এ বলা হবে। তোমার পালায় সবচেয়ে ভালো উত্তরটি বাছো, তারপর জোরে বলো।')}</p></header>
-      <ol className="card space-y-3" aria-live="polite">{shown.map((l, i) => { const mine = l.learner; const done = i < step || finished; return <li key={i} className={cn('flex', mine ? 'justify-end' : 'justify-start')}><div className={cn('max-w-[85%] rounded-2xl px-4 py-2 text-lg font-bold', mine ? 'bg-indigo text-white' : 'bg-indigo-soft')}><span className="block text-xs opacity-80">{mine ? t('You', 'তুমি') : l.speaker}</span>{mine && !done ? '…' : l.text}{(!mine || done) && <Speak text={l.text} compact className="ml-2 align-middle" label={l.text} />}</div></li>; })}</ol>
+      <ol className="card space-y-3" aria-live="polite">{shown.map((l, i) => { const mine = l.learner; const done = i < step || finished; return <li key={i} className={cn('flex', mine ? 'justify-end' : 'justify-start')}><div className={cn('max-w-[85%] rounded-2xl px-4 py-2 text-lg font-bold', mine ? 'bg-indigo text-white' : 'bg-indigo-soft')}><span className="block text-xs opacity-80">{mine ? t('You', 'তুমি') : l.speaker}</span>{mine && !done ? '…' : l.text}{(!mine || done) && <Speak text={l.text} slot={l.learner ? 0 : 1} compact className="ml-2 align-middle" label={l.text} />}</div></li>; })}</ol>
       {voiceMsg && <p role="status" className="font-bold text-orange">{voiceMsg}</p>}
       {!finished && line && !line.learner && <button type="button" className="btn btn-orange" onClick={next}>{t('Continue', 'চালিয়ে যাও')} →</button>}
       {!finished && line?.learner && choices && (

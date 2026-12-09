@@ -1,14 +1,14 @@
-import type { Level, Skill } from '@/content/types';
+import type { Level, Question, Skill } from '@/content/types';
 import { SKILLS } from '@/content/types';
 
 export interface Rating { id: string; kind: 'speaking' | 'writing'; ref: string; at: number; scores: Record<string, number>; avg: number }
 export interface State {
   v: 1; xp: number; dates: string[]; recent: Record<string, string>; best: Record<string, number>;
   srs: Record<string, { box: number; due: string }>; ratings: Rating[]; drafts: Record<string, string>;
-  plan: Record<string, boolean>; level: Level | null; mocks: { at: number; kind: string; band: number; detail: string }[];
+  plan: Record<string, boolean>; level: Level | null; mistakes: { q: Question; at: number }[]; mocks: { at: number; kind: string; band: number; detail: string }[];
 }
 const KEY = 'skilldev-ielts:progress:v1';
-export const emptyState = (): State => ({ v: 1, xp: 0, dates: [], recent: {}, best: {}, srs: {}, ratings: [], drafts: {}, plan: {}, level: null, mocks: [] });
+export const emptyState = (): State => ({ v: 1, xp: 0, dates: [], recent: {}, best: {}, srs: {}, ratings: [], drafts: {}, plan: {}, level: null, mistakes: [], mocks: [] });
 export function load(): State { try { const r = localStorage.getItem(KEY); return r ? { ...emptyState(), ...JSON.parse(r) } : emptyState(); } catch { return emptyState(); } }
 export function save(s: State) { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch { /* storage full or blocked */ } }
 export const reset = () => { try { localStorage.removeItem(KEY); } catch { /* ignore */ } };
@@ -56,3 +56,11 @@ export function parseImport(text: string): { state?: State; error?: string } {
   try { const j = JSON.parse(text); const st = j?.app === 'skilldev-ielts' ? j.state : null; if (!st || st.v !== 1 || typeof st.xp !== 'number') return { error: 'This is not a SkillDev IELTS progress file.' }; return { state: { ...emptyState(), ...st } }; }
   catch { return { error: 'The file is not valid JSON.' }; }
 }
+
+/** Mistake notebook: a wrong answer is kept (latest 80); answering it right later removes it. */
+export function trackMistake(s: State, q: Question, ok: boolean): State {
+  const rest = s.mistakes.filter((m) => m.q.id !== q.id);
+  if (ok) return rest.length === s.mistakes.length ? s : { ...s, mistakes: rest };
+  return { ...s, mistakes: [...rest, { q, at: Date.now() }].slice(-80) };
+}
+export const clearMistakes = (s: State): State => ({ ...s, mistakes: [] });

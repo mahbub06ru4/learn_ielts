@@ -7,3 +7,5 @@ import './index.css';
 
 createRoot(document.getElementById('root')!).render(<StrictMode><HashRouter><StoreProvider><App /></StoreProvider></HashRouter></StrictMode>);
 void import('./fonts.css');
+
+if ('serviceWorker' in navigator && import.meta.env.PROD) window.addEventListener('load', () => { void navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`).catch(() => undefined); });

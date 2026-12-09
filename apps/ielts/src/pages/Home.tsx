@@ -16,7 +16,8 @@ export default function Home() {
         <p className="mx-auto mt-3 max-w-2xl text-lg font-semibold text-mute">{t('Free, structured preparation for Bangladeshi students: vocabulary, grammar, everyday speaking and all four IELTS skills, with Bangla help. For self-study and for classrooms.', 'বাংলাদেশের শিক্ষার্থীদের জন্য বিনামূল্যের, ধাপে ধাপে প্রস্তুতি: শব্দভান্ডার, ব্যাকরণ, দৈনন্দিন কথোপকথন ও IELTS-এর চারটি দক্ষতা, বাংলা সহায়তাসহ। নিজে শেখা ও ক্লাসরুম, দুই কাজেই।')}</p>
         <div className="mt-5 flex flex-wrap justify-center gap-3">
           <Link to="/start" className="btn btn-orange">{t('Find my level', 'আমার স্তর জানো')}</Link>
-          <Link to="/plan" className="btn btn-primary">{t('Get a study plan', 'স্টাডি প্ল্যান নাও')}</Link>
+          <Link to="/practice" className="btn btn-primary">{t('Practise now', 'এখনই অনুশীলন')}</Link>
+          <Link to="/plan" className="btn btn-soft">{t('Get a study plan', 'স্টাডি প্ল্যান নাও')}</Link>
           <Link to="/teacher" className="btn btn-soft">{t('I am a teacher', 'আমি শিক্ষক')}</Link>
         </div>
       </section>

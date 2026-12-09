@@ -2,6 +2,7 @@ import { useRef, useState } from 'react';
 import { useStore } from '@/lib/store';
 import { exportJson, parseImport, today } from '@/engines/progress';
 import { useVoices } from '@/engines/speech';
+import { OfflineAudio } from '@/components/OfflineAudio';
 
 export default function Settings() {
   const { t, prefs, setPrefs, state, replaceState, resetAll } = useStore(); const file = useRef<HTMLInputElement>(null); const [msg, setMsg] = useState(''); const v = useVoices(prefs.accent);
@@ -10,6 +11,7 @@ export default function Settings() {
   return (
     <div className="mx-auto max-w-3xl space-y-4">
       <h1 className="text-3xl">{t('Settings', 'সেটিংস')}</h1>
+      <Row><h2 className="text-xl">{t('Offline use', 'Offline ব্যবহার')}</h2><OfflineAudio /></Row>
       <Row><label className="block font-extrabold">{t('Interface language', 'ইন্টারফেসের ভাষা')}<select className="mt-1 block w-full rounded-2xl border-2 border-line bg-white px-3 py-2" value={prefs.lang} onChange={(e) => setPrefs({ lang: e.target.value as 'bn' | 'en' })}><option value="bn">বাংলা + English</option><option value="en">English</option></select></label></Row>
       <Row><label className="block font-extrabold">{t('English accent', 'ইংরেজি accent')}<select className="mt-1 block w-full rounded-2xl border-2 border-line bg-white px-3 py-2" value={prefs.accent} onChange={(e) => setPrefs({ accent: e.target.value as 'british' | 'american' })}><option value="british">British English (default)</option><option value="american">American English</option></select></label>
         <p className="text-sm font-semibold text-mute">{v.ok ? (v.gb || prefs.accent === 'american' ? t('A matching synthetic voice was found on this device.', 'এই ডিভাইসে মিলে যাওয়া synthetic voice পাওয়া গেছে।') : t('No British voice found; another English synthetic voice will be used.', 'British voice নেই; অন্য ইংরেজি synthetic voice ব্যবহার হবে।')) : t('No English voice was found on this device. Listen buttons will say so.', 'এই ডিভাইসে কোনো ইংরেজি voice পাওয়া যায়নি। Listen বোতাম তা জানিয়ে দেবে।')}</p></Row>

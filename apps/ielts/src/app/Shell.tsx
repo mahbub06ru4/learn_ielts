@@ -1,12 +1,12 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { BarChart3, BookA, BookOpen, CalendarCheck, ClipboardCheck, Ear, GraduationCap, Info, LayoutDashboard, Library, Menu, MessageCircle, Mic, PenLine, Printer, Settings as Cog, Volume2, X, type LucideIcon } from 'lucide-react';
+import { BarChart3, Dumbbell, BookA, BookOpen, CalendarCheck, ClipboardCheck, Ear, GraduationCap, Info, LayoutDashboard, Library, Menu, MessageCircle, Mic, PenLine, Printer, Settings as Cog, Volume2, X, type LucideIcon } from 'lucide-react';
 import { useStore } from '@/lib/store';
 import { cn } from '@/lib/utils';
 
 const NAV: { to: string; en: string; bn: string; icon: LucideIcon }[] = [
   { to: '/dashboard', en: 'My Learning', bn: 'আমার শেখা', icon: LayoutDashboard }, { to: '/plan', en: 'Study Plan', bn: 'স্টাডি প্ল্যান', icon: CalendarCheck },
-  { to: '/vocabulary', en: 'Vocabulary', bn: 'শব্দভান্ডার', icon: BookA }, { to: '/grammar', en: 'Grammar', bn: 'ব্যাকরণ', icon: Library }, { to: '/spoken', en: 'Spoken English', bn: 'স্পোকেন', icon: MessageCircle }, { to: '/pronunciation', en: 'Pronunciation', bn: 'উচ্চারণ', icon: Volume2 },
+  { to: '/practice', en: 'Practice', bn: 'অনুশীলন', icon: Dumbbell }, { to: '/vocabulary', en: 'Vocabulary', bn: 'শব্দভান্ডার', icon: BookA }, { to: '/grammar', en: 'Grammar', bn: 'ব্যাকরণ', icon: Library }, { to: '/spoken', en: 'Spoken English', bn: 'স্পোকেন', icon: MessageCircle }, { to: '/pronunciation', en: 'Pronunciation', bn: 'উচ্চারণ', icon: Volume2 },
   { to: '/speaking', en: 'IELTS Speaking', bn: 'IELTS Speaking', icon: Mic }, { to: '/listening', en: 'Listening', bn: 'Listening', icon: Ear }, { to: '/reading', en: 'Reading', bn: 'Reading', icon: BookOpen }, { to: '/writing', en: 'Writing', bn: 'Writing', icon: PenLine },
   { to: '/mock', en: 'Mock Test', bn: 'মক টেস্ট', icon: ClipboardCheck }, { to: '/teacher', en: 'Teacher Mode', bn: 'শিক্ষক মোড', icon: GraduationCap }, { to: '/worksheets', en: 'Worksheets', bn: 'ওয়ার্কশিট', icon: Printer },
   { to: '/progress', en: 'Report', bn: 'রিপোর্ট', icon: BarChart3 }, { to: '/settings', en: 'Settings', bn: 'সেটিংস', icon: Cog }, { to: '/about', en: 'About', bn: 'পরিচিতি', icon: Info },

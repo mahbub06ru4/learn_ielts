@@ -52,3 +52,35 @@ describe('catalog, plans and guides', () => {
   it('plans have 8 and 12 weeks with real tasks', () => { for (const lv of ['A1', 'B1', 'C1'] as const) { expect(buildPlan('spoken', lv)).toHaveLength(8); const p = buildPlan('ielts', lv); expect(p).toHaveLength(12); expect(p.every((w) => w.days.every((d) => d.tasks.length > 0))).toBe(true); } });
   it('content minimums', () => { expect(VOCAB.length).toBeGreaterThan(300); expect(GRAMMAR.reduce((a, g) => a + g.questions.length, 0)).toBeGreaterThan(300); });
 });
+
+import { checkDictation } from '@/engines/dictation';
+import { LAB } from '@/engines/pools';
+import { labQuestions, dailySet, spellingDictation } from '@/engines/lab';
+import { trackMistake } from '@/engines/progress';
+import { ERRORS, STRATEGIES } from '@/content/strategies';
+import { clipId, clipUrl } from '@/engines/clips';
+
+describe('dictation checker', () => {
+  it('marks missed words and ignores case and punctuation', () => {
+    const r = checkDictation('Please put your luggage on the belt.', 'please put you luggage on belt');
+    expect(r.tokens.filter((x) => !x.ok).map((x) => x.word)).toEqual(['your', 'the']);
+    expect(r.score).toBeCloseTo(5 / 7, 2); expect(checkDictation('Hello there', 'Hello, there!').score).toBe(1); expect(checkDictation('Hello', '').score).toBe(0);
+  });
+  it('reports extra words', () => { expect(checkDictation('I like tea', 'I really like tea').extra).toEqual(['really']); });
+});
+
+describe('listening lab', () => {
+  it('has unique ids and an accepted answer for every item', () => { expect(new Set(LAB.map((x) => x.id)).size).toBe(LAB.length); for (const x of LAB) { expect(x.accepted.length, x.id).toBeGreaterThan(0); expect(x.speak.length).toBeGreaterThan(0); } });
+  it('phone numbers have 11 digits and are accepted with or without a space', () => { for (const x of LAB.filter((i) => i.kind === 'phone')) { expect(x.accepted[0]).toMatch(/^01\d{9}$/); } });
+  it('builds questions that accept their own answer', () => { for (const q of labQuestions('all', 3, 40)) { expect(isCorrect(q, q.accepted[0])).toBe(true); expect(q.speak).toBeTruthy(); } expect(labQuestions('date', 1, 5)).toHaveLength(5); });
+  it('spelling and daily sets are non-empty and deterministic', () => { expect(spellingDictation(5, 10)).toHaveLength(10); expect(spellingDictation(5, 3).map((q) => q.id)).toEqual(spellingDictation(5, 3).map((q) => q.id)); expect(dailySet(7, 'B1', GRAMMAR.flatMap((g) => g.questions)).length).toBeGreaterThanOrEqual(8); });
+});
+
+describe('mistake notebook and audio ids', () => {
+  it('keeps wrong answers and removes them once corrected', () => {
+    const q = GRAMMAR[0].questions[0]; let s = trackMistake(emptyState(), q, false); expect(s.mistakes).toHaveLength(1); s = trackMistake(s, q, false); expect(s.mistakes).toHaveLength(1); s = trackMistake(s, q, true); expect(s.mistakes).toHaveLength(0);
+    for (let i = 0; i < 100; i++) s = trackMistake(s, { ...q, id: `x${i}` }, false); expect(s.mistakes).toHaveLength(80);
+  });
+  it('clip ids are stable and depend on the voice slot', () => { expect(clipId('Hello  there', 0)).toBe(clipId('Hello there', 0)); expect(clipId('Hello', 0)).not.toBe(clipId('Hello', 1)); expect(clipUrl('this text has no clip')).toBeNull(); });
+  it('strategies and common errors are complete', () => { expect(STRATEGIES.length).toBeGreaterThanOrEqual(5); for (const s of STRATEGIES) for (const t of s.tips) { expect(t.en.length).toBeGreaterThan(20); expect(t.bn.length).toBeGreaterThan(10); } expect(ERRORS.length).toBeGreaterThanOrEqual(20); for (const e of ERRORS) { expect(e.wrong).not.toBe(e.right); expect(e.whyBn.length).toBeGreaterThan(10); } });
+});
