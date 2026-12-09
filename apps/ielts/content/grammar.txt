@@ -1,0 +1,617 @@
+# Grammar units, ordered by CEFR level (see the English Grammar Profile / CEFR).
+# t: text | r: rule || example | x: question | options (right one FIRST; shuffled by the app) | 0 | explanation
+# f: wrong sentence | right sentence | explanation   o: sentence to put in order
+# ======================================================================== A1
+@unit to_be | To be: am, is, are | A1
+t: Use am with I, is with he / she / it, and are with you / we / they.
+t: Make a question by moving the verb first. Make a negative by adding not.
+r: I am a student. She is a doctor. They are late. || I'm = I am, she's = she is, they're = they are.
+r: Questions: Are you ready? Is he at home? || Short answers: Yes, I am. / No, he isn't.
+r: Negatives: I am not tired. We are not (aren't) busy. || Bangla speakers often drop the verb: say "She is happy", not "She happy".
+x: My brother ___ a teacher. | is;are;am;be | 0 | He / she / it takes "is".
+x: We ___ from Bangladesh. | are;is;am;be | 0 | We takes "are".
+x: ___ you tired? | Are;Is;Am;Do | 0 | Questions with "you" start with Are.
+x: I ___ not ready yet. | am;is;are;do | 0 | I takes "am".
+x: ___ they in the classroom? | Are;Is;Am;Does | 0 | They takes "are".
+x: Yes, I ___. (Are you a student?) | am;are;is;do | 0 | The short answer repeats the verb: Yes, I am.
+f: She happy today. | She is happy today. | Every English sentence needs a verb: she IS happy.
+f: They is my friends. | They are my friends. | They takes "are".
+o: My sister is a doctor.
+o: Are you ready for the test?
+@unit present_simple | Present simple | A1
+t: Use the present simple for habits, routines and facts.
+t: Add -s or -es to the verb with he, she and it. Use do / does for questions and negatives.
+r: I work. He works. She watches TV. || With he / she / it: add -s (works), -es after s, sh, ch, x (watches), y becomes ies (studies).
+r: Negative: I do not (don't) like tea. He does not (doesn't) like tea. || After does / doesn't, the verb has NO -s.
+r: Question: Do you play cricket? Does she live here? || Short answers: Yes, I do. / No, she doesn't.
+r: Facts: Water boils at 100 degrees. The sun rises in the east. || Use the present simple for things that are always true.
+x: She ___ to school by bus. | goes;go;going;is go | 0 | He / she / it + verb with -es.
+x: They ___ football every Friday. | play;plays;playing;is play | 0 | They + base verb.
+x: He doesn't ___ coffee. | like;likes;liking;liked | 0 | After doesn't, use the base verb.
+x: ___ your father work in a bank? | Does;Do;Is;Are | 0 | Father = he, so Does.
+x: My mother ___ English very well. | speaks;speak;speaking;is speak | 0 | Mother = she, so speaks.
+x: Water ___ at 100 degrees Celsius. | boils;boil;is boiling;boiled | 0 | A fact: present simple, boils.
+x: I ___ not like spicy food. | do;does;am;is | 0 | I + do not.
+f: He go to school every day. | He goes to school every day. | He / she / it needs -es: goes.
+f: She doesn't likes tea. | She doesn't like tea. | After doesn't, use the base verb.
+f: Do he play cricket? | Does he play cricket? | He takes does in questions.
+o: She does not eat meat.
+o: Do you live near the university?
+@unit present_continuous | Present continuous | A1
+t: Use the present continuous for actions happening now and for temporary situations.
+t: Form: am / is / are + verb-ing.
+r: I am reading. He is cooking. We are waiting. || Spelling: make -> making, run -> running, lie -> lying.
+r: Words often used: now, at the moment, today, this week. || Look! It is raining. Listen! Someone is singing.
+r: Not used with state verbs like know, like, want, love. || Say "I know the answer", not "I am knowing".
+x: Please be quiet. The baby ___ . | is sleeping;sleeps;sleep;slept | 0 | Happening now: is + verb-ing.
+x: Look! It ___ . | is raining;rains;rain;rained | 0 | "Look!" signals something happening now.
+x: They ___ football at the moment. | are playing;play;plays;is playing | 0 | They + are + playing.
+x: What ___ you doing right now? | are;do;is;does | 0 | You + are + verb-ing.
+x: I ___ the answer. | know;am knowing;knowing;knows | 0 | Know is a state verb: no -ing.
+x: She ___ English this month. | is studying;studies;study;studied | 0 | A temporary situation: is studying.
+f: He is work today. | He is working today. | After is / am / are use verb-ing.
+f: I am wanting a cup of tea. | I want a cup of tea. | Want is a state verb: no -ing.
+o: The students are writing an essay.
+o: Is it raining outside?
+@unit articles_quantity | Articles, some / any, much / many | A1
+t: Use a / an with singular countable nouns, and the for something specific or already known.
+t: Use some in positive sentences, any in negatives and questions. Use many with countable and much with uncountable nouns.
+r: a book, an apple, an hour (the h is silent), a university (sounds like "you"). || The choice depends on the SOUND, not the spelling.
+r: I need some water. I don't have any money. Do you have any questions? || Some in positive sentences, any in negatives and questions.
+r: How many students? (countable) How much time? (uncountable) || Uncountable: water, money, rice, advice, information, news.
+r: Use the when there is only one: the sun, the Internet, the Prime Minister. || No article for general plural and uncountable nouns: I like music.
+x: She is ___ honest girl. | an;a;the;some | 0 | Honest starts with a vowel SOUND (the h is silent).
+x: I don't have ___ money. | any;some;a;many | 0 | Negative sentence: any.
+x: How ___ water do you drink a day? | much;many;a lot;few | 0 | Water is uncountable: much.
+x: There are ___ books on the table. | some;any;a;much | 0 | Positive sentence with a plural: some.
+x: ___ sun rises in the east. | The;A;An;No article | 0 | There is only one sun: the.
+x: Can I have ___ advice? | some;an;many;a few | 0 | Advice is uncountable: some, never an advice.
+x: He is ___ university student. | a;an;the;some | 0 | University starts with a /j/ sound: a university.
+f: She gave me an advice. | She gave me some advice. | Advice is uncountable: no a / an.
+f: I have many works to do. | I have a lot of work to do. | Work (jobs, tasks) is uncountable.
+o: Do you have any brothers or sisters?
+@unit can_imperatives | Can, can't and imperatives | A1
+t: Use can for ability, permission and requests. The verb after can has no -s and no to.
+t: Use the base verb alone to give orders, instructions or advice (imperatives).
+r: I can swim. She can't drive. Can you help me? || Can + base verb: never "can to swim", never "she cans".
+r: Polite requests: Could you open the window? Can I borrow your pen? || Could is more polite than can.
+r: Imperatives: Open your books. Don't talk. Please sit down. || Add please to be polite; use Don't for a negative order.
+x: He ___ speak three languages. | can;cans;can to;is can | 0 | Can never takes -s.
+x: ___ you help me with this bag? | Can;Do;Are;Does | 0 | Request: Can you ... ?
+x: She can't ___ a car. | drive;drives;to drive;driving | 0 | After can't, use the base verb.
+x: ___ talk in the library. | Don't;Not;No;Doesn't | 0 | A negative order: Don't + verb.
+x: ___ I use your phone, please? | Could;Do;Am;Would | 0 | Polite permission: Could I ... ?
+x: ___ your homework before dinner. | Finish;Finishes;Finishing;To finish | 0 | An order uses the base verb.
+f: She can to swim. | She can swim. | No to after can.
+f: He cans play the guitar. | He can play the guitar. | Can does not take -s.
+o: Can you tell me the way to the station?
+@unit past_simple | Past simple | A1
+t: Use the past simple for finished actions at a definite time in the past.
+t: Regular verbs add -ed. Irregular verbs change: go - went, see - saw, have - had.
+r: I watched a film yesterday. She visited Cox's Bazar last year. || Time words: yesterday, last week, in 2019, two days ago.
+r: Questions and negatives use did / didn't + base verb. || Did you go? I didn't go. NOT "Did you went?".
+r: Common irregular verbs: go-went, come-came, eat-ate, buy-bought, take-took, write-wrote, see-saw, say-said. || Learn them in groups, a few each day.
+r: Was / were: I was, he was, you were, they were. || Was she tired? They weren't at home.
+x: We ___ to Sylhet last month. | went;go;goed;gone | 0 | Go is irregular: went.
+x: Did you ___ the film? | enjoy;enjoyed;enjoys;enjoying | 0 | After did, use the base verb.
+x: She ___ come to the party. | didn't;doesn't;wasn't;not | 0 | Negative past: didn't + base verb.
+x: I ___ a letter to my friend yesterday. | wrote;write;written;writed | 0 | Write is irregular: wrote.
+x: They ___ at home last night. | were;was;are;did | 0 | They + were.
+x: When ___ you arrive? | did;do;are;have | 0 | Past question: did + subject + verb.
+x: He ___ his keys yesterday. | lost;losed;lose;loses | 0 | Lose is irregular: lost.
+f: Yesterday I go to the market. | Yesterday I went to the market. | Past time needs the past form: went.
+f: Did she went home early? | Did she go home early? | After did, the verb returns to its base form.
+o: I did not see him yesterday.
+o: Where did you buy that bag?
+@unit comparatives | Comparatives and superlatives | A1
+t: Compare two things with -er or more ... than. Compare three or more with the -est or the most.
+r: short adjectives: tall - taller - the tallest, big - bigger - the biggest || Double the last letter after one vowel + one consonant: big, hot, thin.
+r: long adjectives: expensive - more expensive - the most expensive || Use more / most with 2+ syllable adjectives (not ending -y).
+r: -y adjectives: happy - happier - the happiest. || y changes to i.
+r: Irregular: good - better - the best; bad - worse - the worst; far - farther. || Learn these by heart.
+r: as ... as shows equality: She is as tall as her brother. || Not as ... as means "less than".
+x: Dhaka is ___ than Chattogram. | bigger;more big;biger;most big | 0 | Big is short: bigger (double g).
+x: This is the ___ book I have ever read. | best;better;most good;goodest | 0 | Good - better - best.
+x: She is ___ than her sister. | more intelligent;intelligenter;most intelligent;more intelligenter | 0 | Long adjective: more intelligent.
+x: It is the ___ day of the year. | hottest;most hot;hotter;hot | 0 | Short adjective + superlative: the hottest.
+x: He is not as ___ as his brother. | tall;taller;tallest;more tall | 0 | as + adjective + as: use the plain adjective.
+x: My phone is ___ than yours. | cheaper;more cheap;cheapest;the cheaper | 0 | Cheap is short: cheaper.
+f: She is more taller than me. | She is taller than me. | Do not use more with -er.
+f: This is the most good restaurant. | This is the best restaurant. | Irregular: good - best.
+o: This exam was easier than the last one.
+@unit prepositions_basic | Prepositions of time and place | A1
+t: Use in, on and at for time and place. They are small words but very common mistakes.
+r: Time: at 5 o'clock, at night, at the weekend (UK) || at = exact times
+r: Time: on Monday, on 5 May, on my birthday || on = days and dates
+r: Time: in July, in 2020, in the morning, in summer || in = months, years, seasons, parts of the day
+r: Place: at the bus stop (a point), on the table (a surface), in the room (inside) || at = a point, on = a surface, in = inside
+r: Movement: to school, from home, into the room, out of the car || Do not say "go to home": say "go home".
+x: The meeting starts ___ 9 o'clock. | at;on;in;by | 0 | Exact time: at.
+x: My birthday is ___ March. | in;on;at;by | 0 | Month: in.
+x: I'll see you ___ Friday. | on;in;at;by | 0 | Day: on.
+x: She was born ___ 1998. | in;on;at;by | 0 | Year: in.
+x: The keys are ___ the table. | on;in;at;to | 0 | A surface: on.
+x: He is waiting ___ the bus stop. | at;on;in;to | 0 | A point: at.
+x: I go ___ home at five. | (no word);to;in;at | 0 | Home does not take to: I go home.
+x: We often have a picnic ___ the weekend. | at;in;on;by | 0 | UK English uses at the weekend (US: on).
+f: I will meet you in Sunday. | I will meet you on Sunday. | Days take on.
+f: She goes to home after work. | She goes home after work. | Do not use to before home.
+o: The class starts at nine on Monday.
+@unit questions | Making questions | A1
+t: Wh- words ask for information: what, where, when, who, why, how.
+t: Usually the order is: question word + auxiliary + subject + verb.
+r: What do you do? Where does she live? When did they arrive? || With do / does / did, the main verb stays in the base form.
+r: With am / is / are, no do is needed: Where is the station? || Do not add do to the verb to be.
+r: Who wrote this book? (who is the subject: no do) || When who / what is the subject, the order is normal: Who called you?
+r: How much / how many / how long / how often / how old || How often do you exercise? How long does it take?
+x: Where ___ your parents live? | do;does;are;is | 0 | Parents (plural) takes do.
+x: What time ___ the film start? | does;do;is;are | 0 | The film = it, so does.
+x: ___ is your teacher? | Who;What;Where;Whose | 0 | Asking about a person: who.
+x: How ___ do you go to the gym? | often;much;long;old | 0 | Asking about frequency: how often.
+x: Why ___ you late yesterday? | were;did;are;do | 0 | Past of be: were.
+x: ___ wrote this poem? | Who;Who did;What did;Whom | 0 | Who is the subject: no did.
+f: Where you live? | Where do you live? | A question needs do / does.
+f: What she is doing? | What is she doing? | Put the verb be before the subject.
+o: What time does the bus leave?
+o: How long have you lived here?
+# ======================================================================== A2
+@unit past_continuous | Past continuous | A2
+t: Use the past continuous for an action in progress at a moment in the past, or for a longer action interrupted by a shorter one.
+t: Form: was / were + verb-ing.
+r: At 8 pm I was watching TV. They were playing cards. || Compare: "I watched TV" (finished) and "I was watching TV" (in progress).
+r: I was cooking when the phone rang. || The longer action (past continuous) is interrupted by the shorter action (past simple).
+r: While + past continuous, when + past simple. || While she was walking, she saw an accident.
+x: At nine o'clock last night I ___ my homework. | was doing;did;do;was done | 0 | An action in progress at a time in the past.
+x: She was cooking when the phone ___ . | rang;was ringing;rings;ringing | 0 | The short interrupting action uses past simple.
+x: They ___ football when it started to rain. | were playing;played;are playing;play | 0 | The longer action uses past continuous.
+x: What ___ you doing at 6 pm yesterday? | were;did;are;was | 0 | You + were.
+x: While he ___ , he heard a strange noise. | was sleeping;slept;sleeps;is sleeping | 0 | While + a longer action in progress.
+x: I ___ TV when you called me. | was watching;watched;am watching;watch | 0 | I was watching when the phone rang.
+f: I was see a nice bird yesterday. | I saw a nice bird yesterday. | A short finished action uses past simple.
+f: She was cook when I arrived. | She was cooking when I arrived. | After was / were use verb-ing.
+o: She was reading when the lights went out.
+@unit present_perfect_intro | Present perfect (have / has + past participle) | A2
+t: Use the present perfect for experiences, for changes that are still important now, and for actions that started in the past and continue.
+t: Form: have / has + past participle. Do not use it with finished-time words like yesterday or in 2019.
+r: I have visited Japan. (experience) She has lost her phone. (result now) || Time words: ever, never, already, yet, just, recently.
+r: I have lived here for five years. / since 2019. || for + a period of time, since + a starting point.
+r: Have you ever eaten sushi? No, I have never eaten it. || ever in questions, never in negatives.
+r: Past participles: go - gone, see - seen, do - done, write - written, take - taken, eat - eaten. || Irregular forms must be learned.
+x: I ___ never ___ to London. | have been;did go;was;went | 0 | An experience in life: have been.
+x: She has lived here ___ 2015. | since;for;from;at | 0 | since + starting point.
+x: He has worked here ___ three years. | for;since;from;in | 0 | for + a period of time.
+x: Have you ___ your homework yet? | finished;finish;finishing;finishes | 0 | have + past participle.
+x: I ___ my keys. I can't find them. | have lost;lost;am losing;was losing | 0 | A past action with a result now.
+x: ___ you ever tried Japanese food? | Have;Did;Are;Do | 0 | Experience question: Have you ever?
+x: They have ___ finished. | just;yesterday;ago;last week | 0 | Just works with the present perfect.
+f: I have seen him yesterday. | I saw him yesterday. | Yesterday is a finished time: past simple.
+f: She has went to Dhaka. | She has gone to Dhaka. | Use the past participle: gone.
+o: Have you ever been to Cox's Bazar?
+@unit future_forms | Will, going to and present continuous for future | A2
+t: English has several ways to talk about the future. The choice depends on whether you decided before or at the moment of speaking.
+r: will: instant decisions, offers, predictions without evidence. || It's cold. I'll close the window. I think it will rain.
+r: going to: plans and intentions, or predictions with evidence now. || I'm going to study medicine. Look at those clouds. It's going to rain.
+r: present continuous: arrangements with a time or place fixed. || I'm meeting my teacher at 4 pm tomorrow.
+r: Negative: I won't tell anyone. She isn't going to come. || won't = will not.
+x: A: The phone is ringing. B: I ___ answer it. | will;am going to;am answering;would | 0 | An instant decision: will.
+x: I have decided. I ___ study law. | am going to;will;would;shall | 0 | A plan decided before: going to.
+x: Look at those black clouds! It ___ rain. | is going to;will;is raining;shall | 0 | A prediction with evidence now: going to.
+x: We ___ dinner with the Rahmans at 8 tonight. (fixed plan) | are having;will have;have;had | 0 | An arrangement: present continuous.
+x: I think Bangladesh ___ win the match. | will;is going;are going;would | 0 | An opinion about the future: will.
+x: Don't worry. I ___ help you. | will;am going;am helping;would | 0 | A spontaneous offer: will.
+f: I will to call you later. | I will call you later. | No to after will.
+f: Tomorrow I will going to the market. | Tomorrow I am going to the market. | Do not mix will and going to.
+o: I am going to apply for a scholarship next year.
+@unit modals_obligation | Must, have to, should | A2
+t: Modals do not change with he / she / it and they are followed by the base verb.
+r: must = strong obligation from the speaker. You must wear a seat belt. || mustn't = it is forbidden.
+r: have to = obligation from rules or situation. I have to get up at six. || don't have to = it is not necessary (NOT forbidden).
+r: should / shouldn't = advice. You should see a doctor. || ought to has the same meaning.
+r: Difference: You mustn't smoke here (forbidden). You don't have to come (not necessary). || A very common test point.
+x: You ___ smoke in the hospital. It is forbidden. | mustn't;don't have to;shouldn't to;haven't | 0 | Forbidden: mustn't.
+x: You ___ wear a uniform on Fridays. It is optional. | don't have to;mustn't;shouldn't;can't | 0 | Not necessary: don't have to.
+x: You look tired. You ___ get some rest. | should;must to;have;are | 0 | Advice: should.
+x: She ___ work tomorrow. It's a holiday. | doesn't have to;mustn't;doesn't must;hasn't | 0 | Not necessary: doesn't have to.
+x: Drivers ___ stop at a red light. | must;should to;might;would | 0 | A rule: must.
+x: I ___ get up early on weekdays. | have to;must to;am have to;has to | 0 | I + have to.
+f: She must to go now. | She must go now. | No to after must.
+f: He haves to work late. | He has to work late. | Have to: he has to.
+o: You should drink more water every day.
+@unit gerund_infinitive | Verb + -ing or to + verb | A2
+t: Some verbs are followed by the -ing form, others by to + verb. A few can take both.
+r: enjoy, finish, avoid, mind, keep + -ing. I enjoy reading. || She finished writing the report.
+r: want, need, decide, hope, plan, learn + to. I want to learn English. || He decided to leave early.
+r: like, love, hate, start, begin can take both. I like swimming / to swim. || There is little change in meaning.
+r: After prepositions use -ing. I am interested in learning. || Thank you for helping me.
+x: I enjoy ___ to music. | listening;to listen;listen;listened | 0 | enjoy + -ing.
+x: She decided ___ abroad. | to study;studying;study;studied | 0 | decide + to.
+x: He avoided ___ the question. | answering;to answer;answer;answered | 0 | avoid + -ing.
+x: I am looking forward to ___ you. | seeing;see;to see;saw | 0 | to here is a preposition: -ing.
+x: We need ___ a new laptop. | to buy;buying;buy;bought | 0 | need + to.
+x: Thank you for ___ me. | helping;to help;help;helped | 0 | After a preposition: -ing.
+x: He keeps ___ the same mistake. | making;to make;make;made | 0 | keep + -ing.
+f: I want going home. | I want to go home. | want + to + verb.
+f: She suggested to go out. | She suggested going out. | suggest + -ing.
+o: I would like to improve my speaking.
+@unit conditionals_01 | Zero and first conditional | A2
+t: The zero conditional is for facts. The first conditional is for real possibilities in the future.
+r: Zero: If you heat ice, it melts. || if + present simple, present simple.
+r: First: If it rains tomorrow, I will stay at home. || if + present simple, will + base verb.
+r: Do not use will after if. If you study, you will pass. || NOT "If you will study".
+r: unless = if not. Unless you hurry, you will miss the bus. || Unless + positive verb.
+x: If you ___ water to 100 degrees, it boils. | heat;will heat;heated;heats | 0 | Zero conditional: present simple.
+x: If it rains, I ___ at home. | will stay;stay;stayed;would stay | 0 | First conditional: will + base verb.
+x: If she ___ hard, she will pass the exam. | studies;will study;studied;study | 0 | After if: present simple.
+x: ___ you hurry, you will miss the train. | Unless;If not;Don't;Until | 0 | Unless = if not.
+x: What will you do if you ___ the exam? | fail;will fail;failed;failing | 0 | After if: present simple.
+x: If I see him, I ___ him your message. | will give;give;gave;would give | 0 | Main clause: will + base verb.
+f: If it will rain, we will cancel the picnic. | If it rains, we will cancel the picnic. | No will in the if clause.
+f: Unless you don't study, you will fail. | Unless you study, you will fail. | Unless already has a negative meaning.
+o: If you practise every day, you will improve quickly.
+@unit phrasal_verbs_a2 | Common phrasal verbs | A2
+t: A phrasal verb is a verb + a small word (up, out, off). The meaning is often different from the verb alone.
+r: get up (leave bed), look for (search), turn on / turn off, put on (wear) || Some can be separated: turn the light on / turn it on.
+r: find out (discover), give up (stop trying), look after (take care of) || Pronouns go in the middle: look after her, give it up.
+r: pick up (collect), take off (plane leaves; remove clothes), run out of (have no more) || We ran out of milk. The plane took off.
+x: I always ___ at six o'clock. | get up;get on;get over;get in | 0 | get up = leave your bed.
+x: Please ___ the light. It's too dark. | turn on;turn up;turn off;turn in | 0 | turn on = start the light.
+x: I'm ___ my keys. Have you seen them? | looking for;looking at;looking after;looking up | 0 | look for = search.
+x: She ___ her little brother while her mother works. | looks after;looks for;looks up;looks into | 0 | look after = take care of.
+x: Don't ___! You can pass the exam. | give up;give in;give out;give away | 0 | give up = stop trying.
+x: We have ___ sugar. Can you buy some? | run out of;run into;run after;run over | 0 | run out of = have none left.
+x: The plane ___ at 10:30. | took off;took out;took in;took up | 0 | take off = leave the ground.
+f: Please turn off it. | Please turn it off. | With a pronoun, the pronoun goes in the middle.
+f: She looks for her baby sister. (she takes care of her) | She looks after her baby sister. | look after = take care of.
+o: Please put on your coat because it is cold.
+# ======================================================================== B1
+@unit perfect_vs_past | Present perfect or past simple? | B1
+t: Choose by time. Finished time (yesterday, last year, in 2019) = past simple. Time not mentioned, or unfinished time (this week, so far) = present perfect.
+r: I have lost my wallet. (I don't have it now) / I lost my wallet yesterday. || The present perfect shows a link with now.
+r: She has lived here since 2018 (and still does). / She lived there for two years (finished). || since / for + present perfect = still true.
+r: Have you finished? / When did you finish? || When asking about a specific time, use past simple.
+r: It's the first time I have flown. || Use present perfect after "the first time", "the best ... I have ever ...".
+x: I ___ him yesterday. | saw;have seen;see;was seeing | 0 | yesterday = finished time: past simple.
+x: She ___ in Dhaka since 2018. | has lived;lived;lives;is living | 0 | since + a state that continues: present perfect.
+x: When ___ you finish your degree? | did;have;do;are | 0 | A specific time question: past simple.
+x: This is the best film I ___ ever ___ . | have seen;saw;did see;was seeing | 0 | ever + superlative: present perfect.
+x: We ___ three exams this week. | have had;had;were having;have | 0 | This week is unfinished time: present perfect.
+x: They ___ married in 2015. | got;have got;have been getting;get | 0 | A finished time: past simple.
+f: I have visited Paris last summer. | I visited Paris last summer. | Last summer is finished: past simple.
+f: How long do you live here? | How long have you lived here? | How long + present perfect for an unfinished period.
+o: I have been studying English for three years.
+@unit past_perfect | Past perfect | B1
+t: Use the past perfect (had + past participle) for an action that happened BEFORE another action in the past.
+r: When I arrived, the train had already left. || First: train left. Second: I arrived.
+r: She said she had finished the report. || Often used in reported speech.
+r: After / before / by the time / as soon as help show the order. || By the time we got there, the film had started.
+x: When I reached the station, the train ___ . | had left;left;has left;was leaving | 0 | The train left first: past perfect.
+x: She was tired because she ___ all day. | had worked;worked;has worked;was work | 0 | Cause happened earlier: past perfect.
+x: By the time I called, he ___ already ___ . | had left;has left;left;was leaving | 0 | by the time + past perfect.
+x: I couldn't open the door because I ___ my key. | had lost;lost;have lost;was losing | 0 | The key was lost before: past perfect.
+x: After they ___ dinner, they watched TV. | had eaten;ate;have eaten;eat | 0 | After + past perfect for the first action.
+x: He told me that he ___ the film before. | had seen;saw;has seen;sees | 0 | Reported speech: past perfect.
+f: When we arrived, the match already started. | When we arrived, the match had already started. | The match started earlier: past perfect.
+f: She had went home before I came. | She had gone home before I came. | Past participle of go: gone.
+o: By the time we arrived, the lecture had already started.
+@unit passive_simple | The passive | B1
+t: Use the passive when the action is more important than who did it, or when we do not know who did it.
+t: Form: be + past participle. Use by + agent only if it is useful.
+r: Active: People speak English in many countries. Passive: English is spoken in many countries. || The object becomes the subject.
+r: Past: The bridge was built in 2010. Present perfect: The road has been repaired. || was / were + past participle; has / have been + past participle.
+r: Future: The results will be announced on Monday. || will be + past participle.
+r: Modals: The form must be signed. Mistakes can be corrected. || modal + be + past participle.
+r: In academic writing, the passive sounds objective: Data were collected from 200 students. || Often used in IELTS Writing Task 1 processes.
+x: English ___ in many countries. | is spoken;speaks;is speak;spoken | 0 | Passive: is + past participle.
+x: The bridge ___ in 2010. | was built;built;is built;has built | 0 | Past passive: was + past participle.
+x: The results ___ next week. | will be announced;will announce;will be announce;are announcing | 0 | Future passive: will be + pp.
+x: My bag ___ yesterday. | was stolen;stole;is stolen;has stole | 0 | Past passive.
+x: The homework must ___ by Friday. | be finished;finish;finished;be finish | 0 | modal + be + pp.
+x: The road has already ___ . | been repaired;repaired;repair;being repaired | 0 | Present perfect passive: has been + past participle.
+f: The window was break by the boy. | The window was broken by the boy. | Past participle: broken.
+f: A new school is building in our town. | A new school is being built in our town. | Present continuous passive: is being built.
+o: The new library will be opened next month.
+@unit reported_speech | Reported speech | B1
+t: Use reported speech to tell someone what another person said. The tense usually moves one step back.
+r: "I am tired." -> She said (that) she was tired. || present simple / am -> past simple / was
+r: "I will call." -> He said he would call. || will -> would, can -> could
+r: "I have finished." -> She said she had finished. || present perfect -> past perfect
+r: Questions: "Where do you live?" -> She asked where I lived. || No question word order, no do / does.
+r: Time words change: today -> that day, tomorrow -> the next day, here -> there, now -> then. || Pronouns also change: I -> he / she.
+x: "I am hungry," he said. -> He said that he ___ hungry. | was;is;were;has been | 0 | am -> was.
+x: "I will help you," she said. -> She said she ___ help me. | would;will;can;shall | 0 | will -> would.
+x: "Where do you live?" -> He asked me where I ___ . | lived;do live;did live;live | 0 | Reported questions use statement order, past tense.
+x: "I have finished," he said. -> He said he ___ finished. | had;has;have;was | 0 | Present perfect -> past perfect.
+x: "Do you like tea?" -> She asked ___ I liked tea. | if;that;what;do | 0 | Yes/no question -> if / whether.
+x: "I can swim," she said. -> She said she ___ swim. | could;can;able;would | 0 | can -> could.
+f: He asked me where did I live. | He asked me where I lived. | Reported questions do not use do / did.
+f: She said me that she was tired. | She told me that she was tired. | tell + person, say + no person.
+o: She asked me where I had bought the bag.
+@unit conditionals_23 | Second and third conditional | B1
+t: Use the second conditional for unreal or unlikely situations now or in the future. Use the third conditional for imaginary situations in the past.
+r: Second: If I had a lot of money, I would travel the world. || if + past simple, would + base verb.
+r: Use were for all persons in formal English: If I were you, I would apologise. || Common advice structure.
+r: Third: If she had studied harder, she would have passed. || if + past perfect, would have + past participle.
+r: Third conditional shows regret or criticism about the past. || If I had known, I would have helped.
+x: If I ___ rich, I would buy a big house. | were;am;will be;would be | 0 | Second conditional: past simple (were).
+x: If I ___ you, I would take the job. | were;am;was being;will be | 0 | Advice with "If I were you".
+x: If she had studied, she ___ the exam. | would have passed;would pass;will pass;passed | 0 | Third conditional: would have + pp.
+x: If we ___ earlier, we would not have missed the bus. | had left;left;would leave;have left | 0 | Third conditional: had + pp.
+x: What would you do if you ___ the lottery? | won;win;will win;would win | 0 | Second conditional: past simple.
+x: If it ___ so cold, we would go to the beach. | weren't;isn't;wouldn't be;hadn't been | 0 | Unreal present: weren't.
+f: If I would have money, I would buy a car. | If I had money, I would buy a car. | No would in the if clause.
+f: If he had known, he would helped. | If he had known, he would have helped. | would have + past participle.
+o: If I had known the answer, I would have told you.
+@unit modals_deduction | Modals of deduction | B1
+t: Use must, might / may / could and can't to say how sure you are about something.
+r: must = almost sure it is true. He must be at home; his light is on. || 90% sure
+r: might / may / could = possible. She might be late. || 50% sure
+r: can't = almost sure it is not true. That can't be his car; he's poor. || NOT "mustn't" for deduction.
+r: Past: must have + pp, might have + pp, can't have + pp. || She must have forgotten. He can't have done it.
+x: The lights are on, so he ___ be at home. | must;can't;mustn't;shouldn't | 0 | Strong certainty: must.
+x: I'm not sure where she is. She ___ be at the library. | might;must;can't;won't | 0 | A possibility: might.
+x: That ___ be Rina. She is in London now. | can't;mustn't;might;should | 0 | Sure it is impossible: can't.
+x: He didn't answer. He ___ have forgotten. | must;must to;should to;will | 0 | A past deduction: must have + pp.
+x: The keys ___ be here. I put them on this table. | must;can't;mustn't;oughtn't | 0 | Strong certainty.
+x: It's raining; they ___ have gone out. | can't;mustn't;mightn't;needn't | 0 | Almost sure they did not go.
+f: He mustn't be at home. His car is not here. | He can't be at home. His car is not here. | Negative deduction uses can't, not mustn't.
+f: She must have went home. | She must have gone home. | Past participle: gone.
+o: She must have forgotten about the meeting.
+@unit relative_clauses | Relative clauses: who, which, that, where | B1
+t: Relative clauses add information about a noun. They make your sentences longer and more natural.
+r: who for people, which for things, that for both (defining clauses). || The man who lives next door is a doctor.
+r: where for places, whose for possession. || That is the school where I studied. This is the girl whose bag was stolen.
+r: You can leave out who / which / that when it is the object. || The book (that) I read was very good.
+r: Do not repeat the object. The film that I watched it (wrong). || The film that I watched was great.
+x: The woman ___ lives next door is a nurse. | who;which;whose;where | 0 | A person: who.
+x: This is the book ___ I told you about. | that;who;where;whose | 0 | A thing: that / which.
+x: That is the town ___ I was born. | where;who;which;when | 0 | A place: where.
+x: He is the man ___ car was stolen. | whose;who;which;whom | 0 | Possession: whose.
+x: I like films ___ have happy endings. | that;who;where;whose | 0 | Subject: that (for things).
+x: The restaurant ___ we had dinner was very good. | where;which;who;whose | 0 | A place: where (or in which).
+f: The book that I bought it was expensive. | The book that I bought was expensive. | Do not repeat the object with it.
+f: The man which lives there is a teacher. | The man who lives there is a teacher. | A person: who, not which.
+o: The man who called you is my uncle.
+@unit connectors | Linking words: contrast, reason, result | B1
+t: Linking words show the relationship between ideas. They are important for fluency in speaking and for coherence in writing.
+r: Contrast: but, however, although, in spite of, while. || Although it was raining, we played. (Although + clause, comma.)
+r: Reason: because, since, as, due to, because of. || Because of the rain, the match stopped. (because of + noun)
+r: Result: so, therefore, as a result, consequently. || It rained, so we stayed in. / It rained; therefore, we stayed in.
+r: Addition: and, also, in addition, moreover, besides. || Moreover, free education reduces poverty.
+r: However / therefore are followed by a comma, and often start a new sentence. || Prices rose. However, people kept buying.
+x: ___ it was raining, we went for a walk. | Although;Despite;However;Because | 0 | Although + a full clause.
+x: ___ the heavy rain, the match continued. | Despite;Although;However;Because | 0 | Despite + noun phrase.
+x: I was tired, ___ I went to bed early. | so;because;although;however | 0 | so = result.
+x: He missed the bus ___ he woke up late. | because;so;however;although | 0 | because = reason.
+x: The prices are high. ___ , people still buy it. | However;Although;Because;So | 0 | However starts a new sentence.
+x: She didn't pass ___ her hard work. | despite;although;because;so | 0 | Despite + noun phrase.
+x: He was late ___ the traffic. | because of;because;although;so | 0 | because of + noun.
+f: Although it was cold, but we went out. | Although it was cold, we went out. | Do not use although and but together.
+f: Despite he was ill, he came to school. | Despite being ill, he came to school. | Despite is followed by a noun or -ing.
+o: Although the exam was difficult, most students passed.
+@unit question_tags_indirect | Question tags and indirect questions | B1
+t: Question tags check information or ask for agreement. Indirect questions are more polite.
+r: Positive sentence, negative tag: You like tea, don't you? || Negative sentence, positive tag: She isn't here, is she?
+r: Use the same auxiliary: It is cold, isn't it? He can swim, can't he? || With I am: I am late, aren't I?
+r: Indirect question: Could you tell me where the station is? || Not "where is the station".
+r: Word order is normal in the second part: Do you know what time it starts? || No do / does after the question word.
+x: You like coffee, ___ ? | don't you;do you;aren't you;isn't it | 0 | Positive sentence: negative tag.
+x: She isn't ready, ___ ? | is she;isn't she;does she;was she | 0 | Negative sentence: positive tag.
+x: They can swim, ___ ? | can't they;can they;don't they;aren't they | 0 | Repeat the modal: can't they.
+x: Could you tell me where ___ ? | the station is;is the station;does the station;the station be | 0 | Indirect question: normal order.
+x: I wonder what time ___ . | the shop opens;does the shop open;opens the shop;is the shop open | 0 | Indirect: no does.
+x: Let's go out, ___ ? | shall we;don't we;will we;do we | 0 | After Let's: shall we.
+f: Could you tell me where is the post office? | Could you tell me where the post office is? | Indirect question: subject before verb.
+f: You are Rahim, aren't it? | You are Rahim, aren't you? | The tag repeats the subject (you).
+o: Could you tell me how much this costs?
+@unit used_to_would | Used to, would and get used to | B1
+t: Use used to for past habits and states that are no longer true. Use would for repeated past actions only.
+r: I used to play cricket every day. (but I don't now) || used to + base verb
+r: When I was a child, we would visit my grandmother every summer. || would = repeated actions, NOT states.
+r: She didn't use to like fish. Did you use to live here? || After did / didn't, use use to (no d).
+r: be / get used to + -ing means be accustomed to. I am used to getting up early. || to is a preposition here.
+x: I ___ play football every day when I was a boy. | used to;use to;am used to;would to | 0 | A finished habit: used to.
+x: She ___ live in Khulna, but now she lives in Dhaka. | used to;would;is used to;was used | 0 | A past state: used to (not would).
+x: Did you ___ walk to school? | use to;used to;using to;used | 0 | After did: use to.
+x: I'm not used to ___ spicy food. | eating;eat;ate;eaten | 0 | be used to + -ing.
+x: He soon got used to ___ in a big city. | living;live;lived;to live | 0 | get used to + -ing.
+x: Every summer we ___ stay with my grandparents. | would;used;were;are | 0 | Repeated past action: would.
+f: I used to going to school by bus. | I used to go to school by bus. | used to + base verb.
+f: I am used to get up early. | I am used to getting up early. | be used to + -ing.
+o: We used to play in the river when we were kids.
+# ======================================================================== B2
+@unit mixed_conditionals | Mixed conditionals | B2
+t: Mixed conditionals connect a past condition with a present result, or a present condition with a past result.
+r: Past condition, present result: If I had studied medicine, I would be a doctor now. || if + past perfect, would + base verb
+r: Present condition, past result: If she were more careful, she wouldn't have made that mistake. || if + past simple, would have + pp
+r: Use mixed conditionals to show that a past event still affects the present. || If we had left earlier, we wouldn't be stuck in traffic now.
+x: If I had taken that job, I ___ in London now. | would be living;would have lived;will live;lived | 0 | Past cause, present result: would + base verb.
+x: If she ___ more careful, she wouldn't have broken it. | were;had been;would be;is | 0 | Present quality, past result: if + past simple.
+x: If we had left earlier, we ___ stuck in traffic now. | wouldn't be;wouldn't have been;won't be;aren't | 0 | Present result: would + base verb.
+x: If he ___ harder at school, he would have a better job today. | had worked;worked;would work;works | 0 | Past condition: past perfect.
+x: I would be fluent now if I ___ English as a child. | had studied;studied;would study;study | 0 | Past condition: past perfect.
+x: If I weren't so shy, I ___ for the job last year. | would have applied;would apply;applied;will apply | 0 | Present trait, past result.
+f: If I would have studied, I would be a doctor. | If I had studied, I would be a doctor. | No would in the if clause.
+f: If she had listened, she wouldn't be having problems now. | If she had listened, she wouldn't have problems now. | State verbs avoid continuous.
+o: If I had saved more money, I would be on holiday now.
+@unit narrative_tenses | Narrative tenses | B2
+t: Good stories and IELTS Speaking Part 2 answers mix four tenses: past simple (main events), past continuous (background), past perfect (earlier events) and past perfect continuous (earlier duration).
+r: Past simple: the main events. We reached the village at noon. || sequence of actions
+r: Past continuous: background or interrupted action. It was raining when we arrived. || scene setting
+r: Past perfect: what happened before. We were tired because we had walked all night. || earlier event
+r: Past perfect continuous: how long before. She had been waiting for an hour when the bus came. || duration before a past moment
+x: She was exhausted because she ___ all day. | had been working;was working;has worked;worked | 0 | Duration before a past moment: past perfect continuous.
+x: When I arrived, they ___ dinner. | were having;had;have had;are having | 0 | Background action: past continuous.
+x: The film ___ before we got to the cinema. | had started;started;has started;was starting | 0 | Earlier event: past perfect.
+x: He ___ the door and walked in. | opened;was opening;had opened;has opened | 0 | A main event in a sequence: past simple.
+x: We ___ for two hours when the bus finally came. | had been waiting;were waiting;waited;have waited | 0 | Duration before the bus came.
+x: While I ___ , I found an old photo. | was cleaning;cleaned;had cleaned;have cleaned | 0 | Background action while something happened.
+f: When I arrived, the film already started. | When I arrived, the film had already started. | Earlier event: past perfect.
+f: I was wake up when the phone rang. | I was waking up when the phone rang. | was + verb-ing.
+o: She had been waiting for an hour when the bus finally arrived.
+@unit future_perfect | Future perfect and future continuous | B2
+t: Use the future perfect for something that will be finished by a time in the future. Use the future continuous for something in progress at a future time.
+r: By 2030, I will have graduated. || will have + past participle
+r: This time next week, I will be lying on a beach. || will be + verb-ing
+r: By the time you arrive, we will have finished dinner. || by + time = deadline
+r: Future perfect continuous: By June, I will have been working here for ten years. || stress on duration
+x: By next June, I ___ my degree. | will have finished;will finish;am finishing;finish | 0 | A completed action by a future time.
+x: This time tomorrow, I ___ on a plane to London. | will be sitting;will sit;sit;am sit | 0 | In progress at a future time.
+x: By the time you arrive, we ___ dinner. | will have finished;finish;are finishing;finished | 0 | By the time + future perfect.
+x: In 2035 she ___ here for 20 years. | will have been working;will work;works;worked | 0 | Duration up to a future point.
+x: Don't call at 8. I ___ . | will be studying;will study;study;studied | 0 | In progress at a future time.
+x: By the end of this course, you ___ over 500 new words. | will have learnt;will learn;learn;are learning | 0 | Completed by a future time.
+f: By 2030, I will graduate already. | By 2030, I will have graduated. | By + time asks for the future perfect.
+f: Next Friday, I will have worked at the shop. | Next Friday, I will be working at the shop. | In progress: future continuous.
+o: By this time next year, I will have taken the IELTS test.
+@unit passive_advanced | Passive reporting verbs and causative | B2
+t: Reporting verbs in the passive sound formal and objective and are common in IELTS Writing and Reading.
+r: It is said that ... / He is said to be ... || It is believed that the economy will grow. People believe that ... -> It is believed that ...
+r: be + reported + to + infinitive. She is thought to have left early. || Past: to have + past participle.
+r: have / get something done: causative (someone else does it). I had my hair cut. || have + object + past participle
+r: Passive with modals: The problem should be solved soon. || should be / must be / can be + pp
+x: It ___ that the economy will grow next year. | is expected;expect;expects;is expecting | 0 | It is expected that ...
+x: He is said ___ three languages. | to speak;speaking;speaks;speak | 0 | be said + to + infinitive.
+x: She is believed ___ the country last year. | to have left;to leave;leaving;to be leaving | 0 | Past action: to have + pp.
+x: I ___ my car repaired last week. | had;made;did;got to | 0 | Causative: have + object + pp.
+x: We're going to ___ a new kitchen fitted. | have;make;do;be | 0 | have + object + pp.
+x: The problem should ___ as soon as possible. | be solved;solve;solved;be solving | 0 | modal + be + pp.
+f: I cut my hair yesterday at the salon. (someone else did it) | I had my hair cut yesterday at the salon. | Use the causative.
+f: It is believed him to be rich. | He is believed to be rich. | Choose It is believed that or He is believed to.
+o: It is widely believed that exercise improves memory.
+@unit wish_if_only | Wish and if only | B2
+t: Use wish and if only to talk about regrets and unreal situations.
+r: Present: I wish I had more time. (I don't have time) || wish + past simple
+r: Past: I wish I had listened to you. || wish + past perfect
+r: Complaint about others: I wish you would stop talking. || wish + would for habits that annoy us
+r: if only is stronger than wish: If only I knew the answer! || Same grammar as wish.
+x: I wish I ___ more free time. | had;have;would have;will have | 0 | Present regret: past simple.
+x: I wish I ___ harder for the exam. | had studied;studied;would study;study | 0 | Past regret: past perfect.
+x: I wish you ___ stop making that noise. | would;will;did;had | 0 | Annoying habit: wish + would.
+x: If only I ___ her number! | knew;know;would know;had known | 0 | Present unreal: past simple.
+x: She wishes she ___ in a bigger house. | lived;lives;would live;will live | 0 | Present regret.
+x: I wish I ___ so tired this morning. | weren't;am not;wouldn't be;hadn't | 0 | Present unreal: weren't / were.
+f: I wish I would be taller. | I wish I were taller. | Do not use would with a state.
+f: I wish I didn't go to the party last night. | I wish I hadn't gone to the party last night. | Past regret: wish + past perfect.
+o: I wish I had taken my teacher's advice.
+@unit relative_nondefining | Non-defining relative clauses | B2
+t: Non-defining clauses give extra information. They use commas and cannot use that.
+r: My brother, who lives in Canada, is a doctor. || The commas show the information is extra.
+r: Dhaka, which is the capital of Bangladesh, is very crowded. || Use which (not that) in non-defining clauses.
+r: which can refer to a whole sentence: He passed the exam, which surprised everyone. || A comma before which.
+r: Prepositions can come first in formal English: the school in which I studied. || The person to whom I spoke ...
+x: Dhaka, ___ is the capital, is very crowded. | which;that;who;what | 0 | Extra information about a thing: which.
+x: My father, ___ is a pilot, travels a lot. | who;which;that;whom | 0 | Extra information about a person: who.
+x: He passed the exam, ___ surprised everyone. | which;what;that;who | 0 | which refers to the whole clause.
+x: The woman to ___ I spoke was very helpful. | whom;who;which;that | 0 | After a preposition: whom.
+x: The school ___ I studied is near the river. | where;who;which;whose | 0 | A place: where.
+x: The professor, ___ lecture I attended, is famous. | whose;who;which;that | 0 | Possession: whose.
+f: My sister, that lives in Dhaka, is a nurse. | My sister, who lives in Dhaka, is a nurse. | That cannot be used in a non-defining clause.
+f: The book, I bought yesterday, was expensive. | The book I bought yesterday was expensive. | It is a defining clause: no commas.
+o: The film, which we saw last night, was fantastic.
+@unit modals_past | Modals in the past | B2
+t: Modals with have + past participle talk about the past: possibility, criticism, regret.
+r: should have + pp: you did not do the right thing. You should have called me. || shouldn't have: you did something wrong.
+r: could have + pp: it was possible but did not happen. We could have won. || It was an unused possibility.
+r: needn't have + pp: you did it, but it was not necessary. I needn't have bought so much food. || Different from didn't need to.
+r: might have, may have: it is possible that it happened. He might have missed the train. || A guess about the past.
+x: You ___ called me. I was worried. | should have;should;must have;would have to | 0 | Criticism about the past: should have.
+x: We ___ the match, but we missed a penalty. | could have won;can win;should win;must win | 0 | An unused possibility.
+x: I ___ bought so much food. Nobody came. | needn't have;shouldn't to;mustn't have;don't need | 0 | It was unnecessary and I did it: needn't have.
+x: He ___ the train. He is not here yet. | might have missed;may miss;should miss;can have missed | 0 | A guess about the past.
+x: You ___ eaten so much. You look sick. | shouldn't have;mustn't have;couldn't;needn't | 0 | Regret about what you did.
+x: She ___ known the answer; she studied hard. | must have;should have;ought;could to | 0 | A deduction about the past.
+f: You should called me yesterday. | You should have called me yesterday. | should have + past participle.
+f: I could went there, but I didn't. | I could have gone there, but I didn't. | could have + pp.
+o: You should have told me about the problem earlier.
+@unit participle_clauses | Participle clauses and reduced clauses | B2
+t: Participle clauses make writing shorter and more fluent. They replace a full clause when the subject is the same.
+r: Present participle (-ing): active or at the same time. Walking home, I met an old friend. || = While I was walking home ...
+r: Past participle: passive or finished. Written in 1990, the book is still popular. || = Because it was written in 1990 ...
+r: Perfect participle: having + pp for an earlier action. Having finished the work, she went home. || = After she had finished ...
+r: The subject of the participle clause must be the same as the main clause. || Walking down the street, the rain started (wrong).
+x: ___ the exam, she felt relieved. | Having finished;Finish;To finish;Finished | 0 | An earlier action with the same subject: having + pp.
+x: ___ in 1990, the book is still popular. | Written;Writing;Having write;Wrote | 0 | Passive meaning: past participle.
+x: ___ home, I met an old friend. | Walking;Walk;Walked;To walk | 0 | At the same time: -ing.
+x: The students ___ in the room are preparing for IELTS. | sitting;sat;sit;to sit | 0 | Reduced relative clause: -ing.
+x: The letter ___ yesterday has not arrived. | sent;sending;sends;to send | 0 | Passive meaning: past participle.
+x: ___ tired, he went to bed early. | Feeling;Felt;Feel;To feel | 0 | Reason with the same subject: -ing.
+f: Walking down the street, the rain started. | Walking down the street, I felt the rain start. | The subject of both clauses must be the same.
+f: Finish the homework, she watched TV. | Having finished the homework, she watched TV. | An earlier action needs having + pp.
+o: Having finished the report, she sent it to her manager.
+# ======================================================================== C1
+@unit inversion | Inversion after negative adverbials | C1
+t: In formal English and Writing, we invert the subject and the auxiliary after negative or limiting adverbs at the start of a sentence.
+r: Never have I seen such a beautiful view. || Never / Rarely / Seldom + auxiliary + subject
+r: Not only did she pass, but she also got the top mark. || Not only + auxiliary + subject
+r: Hardly had we arrived when it started to rain. || Hardly / No sooner + had + subject + pp (+ when / than)
+r: Only after the test did I realise my mistake. || Only + time expression + auxiliary + subject
+r: Little did he know that ... ; Under no circumstances should you ... || Common in formal essays and speeches.
+x: Never ___ such a beautiful place. | have I seen;I have seen;I seen;did I saw | 0 | Never + auxiliary + subject.
+x: Not only ___ late, but he also forgot the documents. | was he;he was;is he;he is | 0 | Not only + auxiliary + subject.
+x: Hardly ___ arrived when it began to rain. | had we;we had;did we;have we | 0 | Hardly + had + subject.
+x: No sooner had she left ___ the phone rang. | than;when;that;then | 0 | No sooner ... than.
+x: Only after the lesson ___ the answer. | did I understand;I understood;I did understand;understood I | 0 | Only after + auxiliary + subject.
+x: Under no circumstances ___ the door open. | should you leave;you should leave;you leave;leave you | 0 | Under no circumstances + should + subject.
+f: Rarely I have seen such talent. | Rarely have I seen such talent. | Invert the subject and auxiliary after rarely.
+f: Not only he was late, but he also forgot his notes. | Not only was he late, but he also forgot his notes. | Not only + auxiliary + subject.
+o: Rarely have I met such a generous person.
+@unit cleft_sentences | Cleft sentences for emphasis | C1
+t: Cleft sentences put one part of the sentence first to emphasise it. They are useful for natural, emphatic English.
+r: It was Rahim who solved the problem. || It + be + emphasised part + who / that
+r: What I need is a long holiday. || What + clause + be + emphasised part
+r: The thing that worries me most is the cost. || The thing that ... is ...
+r: All I want is some peace. || All + clause + be + ...
+x: ___ I need is a long holiday. | What;That;Which;It | 0 | What-cleft: What I need is ...
+x: It ___ the manager who made the decision. | was;were;did;had | 0 | It + was + emphasised part.
+x: ___ worries me most is the cost. | The thing that;It was;What that;Which | 0 | The thing that ... is ...
+x: All I want ___ some quiet. | is;are;does;was | 0 | All I want is ...
+x: It was in 2019 ___ I moved to Dhaka. | that;what;which;where | 0 | It was ... that / when.
+x: What surprised me ___ his honesty. | was;were;being;been | 0 | What surprised me was ...
+f: What I need it is a break. | What I need is a break. | Do not add it.
+f: It was my brother which helped me. | It was my brother who helped me. | A person: who.
+o: What I really enjoy is learning new words.
+@unit subjunctive_formal | Subjunctive and formal structures | C1
+t: After some verbs and phrases of suggestion or necessity we use the base verb, without -s and without should.
+r: I suggest that he be present. The teacher insisted that she attend. || suggest, insist, recommend, demand + that + subject + base verb
+r: It is essential that every student submit the form. || important, vital, necessary + that + base verb
+r: If need be, we can meet at the weekend. If it were not for your help, I would have failed. || Fixed formal expressions.
+r: Were I you, I would accept the offer. Had I known, I would have called. || Formal conditionals without if.
+x: The doctor recommended that he ___ more rest. | get;gets;got;is getting | 0 | Subjunctive: base verb.
+x: It is vital that every student ___ the form by Friday. | submit;submits;submitted;will submit | 0 | Subjunctive: base verb.
+x: ___ I known, I would have called you. | Had;If;Have;Did | 0 | Formal third conditional: Had I known.
+x: ___ I you, I would accept the offer. | Were;Was;If;Am | 0 | Formal second conditional: Were I you.
+x: He insisted that she ___ present. | be;is;was;being | 0 | Subjunctive: be.
+x: ___ it not for your help, I would have failed. | Were;Was;Had;If | 0 | If it were not for = Were it not for.
+f: I suggest that he goes to the doctor. | I suggest that he go to the doctor. | Subjunctive after suggest.
+f: If I would be you, I would accept. | Were I you, I would accept. | Formal or standard second conditional.
+o: It is essential that every candidate arrive on time.
+@unit nominalisation | Nominalisation and formal writing | C1
+t: Nominalisation turns verbs and adjectives into nouns. It makes academic writing more compact and formal.
+r: People are unemployed. -> Unemployment is a serious problem. || adjective / verb -> noun
+r: Governments decide quickly. -> The speed of government decisions ... || Noun phrases give more information.
+r: Because the population grew, housing became expensive. -> The growth of the population made housing expensive. || Clause -> noun phrase + verb.
+r: Useful noun endings: -tion, -ment, -ness, -ity, -ence, -ance. || decide - decision, improve - improvement, important - importance
+x: Because prices rose, people spent less. -> The ___ in prices led to lower spending. | rise;rising;rose;risen | 0 | A noun is needed: the rise.
+x: Many people are unemployed. -> ___ is a serious problem. | Unemployment;Unemployed;Employ;Employer | 0 | Noun form: unemployment.
+x: It is important to protect forests. -> The ___ of forests is important. | protection;protect;protected;protective | 0 | Noun form: protection.
+x: Pollution has increased. -> There has been an ___ in pollution. | increase;increasing;increased;increases | 0 | Noun form: an increase.
+x: Governments should act quickly. -> The ___ of government action is vital. | speed;fast;quickly;quicken | 0 | Noun: speed.
+x: Students are anxious. -> Student ___ is growing. | anxiety;anxious;anxiously;anxieties | 0 | Noun form: anxiety.
+f: The develop of technology is rapid. | The development of technology is rapid. | Use the noun form: development.
+f: There was a rise of unemployed last year. | There was a rise in unemployment last year. | Use the noun: unemployment.
+o: The rapid growth of the population puts pressure on housing.
+@unit ellipsis_substitution | Ellipsis and substitution | C1
+t: To avoid repetition, English leaves out words (ellipsis) or replaces them (substitution). It makes speaking more natural and fluent.
+r: Rahim passed the exam and Rina (passed) too. || Leave out repeated words after and, but, or.
+r: A: Are you coming? B: I'd love to (come). || Use to alone instead of a repeated infinitive.
+r: I like tea and so does my brother. / I don't like tea and neither does he. || so + auxiliary + subject; neither / nor + auxiliary + subject.
+r: one / ones replace nouns: I prefer the red one. || do so replaces a verb phrase: He promised to help and did so.
+x: She likes tea and so ___ her brother. | does;do;is;did | 0 | so + auxiliary + subject.
+x: I don't like fish and neither ___ my sister. | does;do;is;did | 0 | neither + auxiliary + subject.
+x: Which shirt do you prefer? The blue ___ . | one;it;that one it;ones | 0 | one replaces shirt.
+x: A: Are you going to the party? B: I'd love ___ . | to;going;it;so | 0 | Use to to avoid repeating go.
+x: He said he would help and he ___ so. | did;was;has;made | 0 | do so replaces a verb phrase.
+x: A: I've never been to Japan. B: ___ . | Neither have I;So have I;Neither I have;I have neither | 0 | Neither + auxiliary + subject.
+f: She likes tea and so her brother does. | She likes tea and so does her brother. | Inversion after so.
+f: I don't like fish and neither my sister does. | I don't like fish and neither does my sister. | neither + auxiliary + subject.
+o: I would love to, but I am afraid I can not.

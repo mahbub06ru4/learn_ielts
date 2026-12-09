@@ -1,0 +1,109 @@
+# @pairs: word|word|note   @stress: word|syl-la-bles|stressed index (0 = first)|note   @tips: title|text|practice words
+@pairs
+ship|sheep|short /ɪ/ vs long /iː/
+bit|beat|short /ɪ/ vs long /iː/
+live|leave|short /ɪ/ vs long /iː/
+sit|seat|short /ɪ/ vs long /iː/
+fill|feel|short /ɪ/ vs long /iː/
+full|fool|short /ʊ/ vs long /uː/
+pull|pool|short /ʊ/ vs long /uː/
+look|Luke|short /ʊ/ vs long /uː/
+pen|pan|/e/ vs /æ/
+bed|bad|/e/ vs /æ/
+men|man|/e/ vs /æ/
+cat|cut|/æ/ vs /ʌ/
+hat|hut|/æ/ vs /ʌ/
+bag|bug|/æ/ vs /ʌ/
+walk|work|/ɔː/ vs /ɜː/
+caught|coat|/ɔː/ vs /əʊ/
+saw|so|/ɔː/ vs /əʊ/
+thin|tin|/θ/ vs /t/ - tongue between the teeth
+thank|tank|/θ/ vs /t/
+three|tree|/θ/ vs /t/
+think|sink|/θ/ vs /s/
+they|day|/ð/ vs /d/
+then|den|/ð/ vs /d/
+breathe|breed|/ð/ vs /d/
+very|wary|/v/ vs /w/ - top teeth on the lip for /v/
+vest|west|/v/ vs /w/
+vine|wine|/v/ vs /w/
+veil|whale|/v/ vs /w/
+zoo|Sue|/z/ vs /s/ - voice for /z/
+zeal|seal|/z/ vs /s/
+prize|price|/z/ vs /s/
+share|chair|/ʃ/ vs /tʃ/
+ship|chip|/ʃ/ vs /tʃ/
+sheep|cheap|/ʃ/ vs /tʃ/
+light|right|/l/ vs /r/
+long|wrong|/l/ vs /r/
+lock|rock|/l/ vs /r/
+pat|bat|/p/ vs /b/ - a puff of air for /p/
+pin|bin|/p/ vs /b/
+fan|pan|/f/ vs /p/ - teeth on the lip for /f/
+fast|past|/f/ vs /p/
+coast|ghost|/k/ vs /g/
+back|bag|final /k/ vs /g/
+rice|rise|final /s/ vs /z/
+@stress
+photograph|pho-to-graph|0|PHO-to-graph
+photographer|pho-tog-ra-pher|1|pho-TOG-ra-pher
+photographic|pho-to-graph-ic|2|pho-to-GRAPH-ic
+important|im-por-tant|1|im-POR-tant
+education|ed-u-ca-tion|2|ed-u-CA-tion
+communicate|com-mu-ni-cate|1|com-MU-ni-cate
+environment|en-vi-ron-ment|1|en-VI-ron-ment
+comfortable|com-fort-a-ble|0|COM-fort-a-ble (often 3 syllables)
+vegetable|veg-e-ta-ble|0|VEG-e-ta-ble
+interesting|in-ter-est-ing|0|IN-ter-est-ing
+develop|de-vel-op|1|de-VEL-op
+development|de-vel-op-ment|1|de-VEL-op-ment
+economy|e-con-o-my|1|e-CON-o-my
+economic|ec-o-nom-ic|2|ec-o-NOM-ic
+technology|tech-nol-o-gy|1|tech-NOL-o-gy
+technical|tech-ni-cal|0|TECH-ni-cal
+necessary|nec-es-sar-y|0|NEC-es-sar-y
+opportunity|op-por-tu-ni-ty|2|op-por-TU-ni-ty
+particular|par-tic-u-lar|1|par-TIC-u-lar
+television|tel-e-vi-sion|0|TEL-e-vi-sion
+engineer|en-gi-neer|2|en-gi-NEER
+advertisement|ad-ver-tise-ment|1|ad-VER-tise-ment
+politician|pol-i-ti-cian|2|pol-i-TI-cian
+university|u-ni-ver-si-ty|2|u-ni-VER-si-ty
+experience|ex-pe-ri-ence|1|ex-PE-ri-ence
+information|in-for-ma-tion|2|in-for-MA-tion
+organisation|or-gan-i-sa-tion|3|or-gan-i-SA-tion
+appreciate|ap-pre-ci-ate|1|ap-PRE-ci-ate
+decision|de-ci-sion|1|de-CI-sion
+discussion|dis-cus-sion|1|dis-CUS-sion
+competition|com-pe-ti-tion|2|com-pe-TI-tion
+temperature|tem-per-a-ture|0|TEM-per-a-ture
+average|av-er-age|0|AV-er-age
+different|dif-fer-ent|0|DIF-fer-ent
+family|fam-i-ly|0|FAM-i-ly
+beautiful|beau-ti-ful|0|BEAU-ti-ful
+tomorrow|to-mor-row|1|to-MOR-row
+hotel|ho-tel|1|ho-TEL
+police|po-lice|1|po-LICE
+a record (noun)|rec-ord|0|REC-ord (noun) vs re-CORD (verb)
+to record (verb)|re-cord|1|re-CORD (verb) vs REC-ord (noun)
+a present (noun)|pres-ent|0|PRES-ent (noun) vs pre-SENT (verb)
+to present (verb)|pre-sent|1|pre-SENT (verb) vs PRES-ent (noun)
+a permit (noun)|per-mit|0|PER-mit (noun) vs per-MIT (verb)
+to permit (verb)|per-mit|1|per-MIT (verb)
+a conduct (noun)|con-duct|0|CON-duct (noun) vs con-DUCT (verb)
+manage|man-age|0|MAN-age
+@tips
+The "th" sounds|Put the tip of your tongue lightly between your teeth. For /θ/ (think) blow air only. For /ð/ (this) use your voice too. Do not change it to t / d or to s / z.|think; thank; three; thirty; birthday; this; that; mother; weather; together
+V and W|For /v/ (very) touch your top teeth to your lower lip and use your voice. For /w/ (west) round your lips like a small circle; the teeth do not touch the lip. Many learners say v as w, or w as v.|very; vest; visit; village; voice; west; water; window; wait; wonderful
+The /z/ sound|/z/ is like /s/ but with voice: put a finger on your throat and feel it buzz. Do not replace it with /j/ (as in "joy"). It appears in plurals: dogs, rooms, beds.|zoo; zero; busy; music; easy; rises; dogs; rooms; lazy; size
+Short vs long vowels|Hold a long vowel for about twice as long. ship / sheep, full / fool. Hearing the difference is the first step; then record yourself.|ship; sheep; sit; seat; full; fool; pull; pool; live; leave
+The sounds /æ/ and /e/|For /æ/ (bad) open your mouth wide as if saying a short "ae". For /e/ (bed) open it less. Many words with "a" are /æ/: cat, bad, man, plan.|bad; bed; man; men; pan; pen; sad; said; bat; bet
+Consonant clusters at the start|English words can start with s + consonant (school, street, speak). Do not add a vowel before them (not "eschool"). Say the s and slide into the next sound.|school; street; speak; sport; stamp; spring; strong; student; smile; sleep
+Consonant clusters at the end|Say all the last sounds clearly: asked, texts, months, world. Skipping them can change the meaning (walk / walked).|asked; texts; months; world; helped; friends; thousands; strengths; filmed; worked
+The /ʃ/ and /tʃ/ sounds|For /ʃ/ (ship) blow air with rounded lips. For /tʃ/ (chip) stop the air, then release: t + sh. They are different sounds.|ship; chip; sheep; cheap; share; chair; wash; watch; fish; fetch
+Word stress|In English, one syllable in each long word is longer, louder and clearer: PHOtograph, phoTOgrapher. Learn the stress with every new word; it matters more than single sounds for being understood.|photograph; photographer; economy; economic; develop; opportunity; important; education; necessary; comfortable
+Sentence stress and rhythm|English stresses the important (content) words and says small words quickly and weakly: "I WANT to GO to the SHOPS." Speak in rhythm, not syllable by syllable.|I want to go to the shops; She is going to buy a book; What do you think about it
+Intonation: questions and lists|Yes / No questions usually go up at the end: "Are you ready?" Wh- questions usually go down: "Where do you live?" In a list, go up on each item and down on the last.|Are you ready; Where do you live; apples, oranges, and bananas
+Linking words together|In natural speech words join: "turn off" sounds like "tur-noff", "an apple" like "a-napple". Linking makes speech smooth and more fluent for IELTS.|turn off; pick it up; an apple; look at it; come on; not at all
+Silent letters|Some letters are not pronounced: know, write, island, listen, castle, knife, climb, Wednesday. Learn them with the word.|know; write; island; listen; castle; knife; climb; Wednesday; hour; honest
+-ed endings|The ending -ed has three sounds: /t/ (worked), /d/ (played), /ɪd/ after t and d (wanted, needed). Not "work-ed".|worked; played; wanted; needed; asked; stopped; decided; helped; lived; started

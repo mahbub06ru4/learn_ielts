@@ -1,0 +1,154 @@
+# @sit id | Title | icon | level   then   p: English | Bangla | tip
+@sit greetings | Greetings and small talk | 👋 | A1
+p: Hi, how are you doing? | হাই, কেমন আছেন? | Informal. Answer: "Pretty good, thanks. And you?"
+p: Nice to meet you. | আপনার সাথে পরিচিত হয়ে ভালো লাগলো। | Say it when you meet someone for the first time.
+p: It's good to see you again. | আপনাকে আবার দেখে ভালো লাগলো। | For people you already know.
+p: What do you do? | আপনি কী করেন? | Asks about your job or study.
+p: Where are you from? | আপনি কোথা থেকে এসেছেন? | Answer: "I'm from Dhaka, Bangladesh."
+p: How's your day going? | আপনার দিন কেমন যাচ্ছে? | A friendly small-talk question.
+p: Long time no see! | অনেকদিন পর দেখা! | Very informal.
+p: Take care. See you later. | নিজের যত্ন নিন। পরে দেখা হবে। | A friendly way to say goodbye.
+@sit introducing | Introducing yourself | 🙋 | A1
+p: Let me introduce myself. I'm Rahim. | আমার পরিচয় দিই। আমি রহিম। | Formal and polite.
+p: I'm originally from Rajshahi, but I live in Dhaka now. | আমি মূলত রাজশাহীর, তবে এখন ঢাকায় থাকি। | Use originally to show where you grew up.
+p: I work as a software engineer. | আমি একজন সফটওয়্যার ইঞ্জিনিয়ার হিসেবে কাজ করি। | I work as + job.
+p: I'm studying business at university. | আমি বিশ্ববিদ্যালয়ে ব্যবসা বিষয়ে পড়ছি। | Present continuous for current study.
+p: In my free time, I enjoy reading and cycling. | অবসরে আমি বই পড়তে আর সাইকেল চালাতে পছন্দ করি। | enjoy + -ing.
+p: I'm quite shy at first, but I get friendly quickly. | আমি প্রথমে একটু লাজুক, তবে তাড়াতাড়ি মিশে যাই। | Quite softens the adjective.
+p: I'd like you to meet my friend, Rina. | আমি চাই আপনি আমার বন্ধু রিনার সঙ্গে পরিচিত হোন। | A polite introduction of another person.
+p: Could you tell me a little about yourself? | আপনার সম্পর্কে একটু বলবেন? | Used in interviews.
+@sit directions | Asking for help and directions | 🧭 | A1
+p: Excuse me, could you help me, please? | মাফ করবেন, আমাকে একটু সাহায্য করবেন? | Start with Excuse me.
+p: How do I get to the railway station? | রেলস্টেশনে কীভাবে যাব? | A common direction question.
+p: Is it far from here? | এটা কি এখান থেকে দূরে? | Answer: "It's about ten minutes on foot."
+p: Go straight ahead, then turn left at the traffic light. | সোজা যান, তারপর ট্রাফিক লাইটে বাঁয়ে ঘুরুন। | straight ahead, turn left / right.
+p: It's on your right, next to the bank. | এটা আপনার ডানে, ব্যাংকের পাশে। | next to, opposite, behind, between.
+p: Sorry, I'm not from around here. | দুঃখিত, আমি এই এলাকার নই। | A polite answer if you do not know.
+p: Could you say that again, please? | আরেকবার বলবেন, প্লিজ? | Ask for repetition politely.
+p: Thank you so much. You've been very helpful. | অনেক ধন্যবাদ। আপনি খুব সাহায্য করেছেন। | A warm thank-you.
+@sit restaurant | At a restaurant | 🍽️ | A2
+p: A table for two, please. | দুজনের জন্য একটি টেবিল দিন। | Used when you arrive.
+p: Could I see the menu, please? | মেনুটা দেখতে পারি? | Could I ... ? is polite.
+p: What do you recommend? | আপনি কী সুপারিশ করবেন? | Ask the waiter for advice.
+p: I'll have the grilled chicken, please. | আমি গ্রিল্ড চিকেন নেব। | I'll have = I choose.
+p: Could we have the bill, please? | বিলটা দেবেন, প্লিজ? | UK: the bill. US: the check.
+p: Is service included? | সার্ভিস চার্জ কি ধরা আছে? | Asks about the tip.
+p: I'm allergic to nuts. Does this dish contain any? | আমার বাদামে অ্যালার্জি আছে। এই খাবারে কি বাদাম আছে? | Important for safety.
+p: Excuse me, this isn't what I ordered. | মাফ করবেন, এটা আমি অর্ডার করিনি। | A polite complaint.
+@sit shopping | Shopping and bargaining | 🛍️ | A2
+p: How much is this? | এটার দাম কত? | The basic price question.
+p: Do you have this in a larger size? | এটার বড় সাইজ আছে কি? | size, colour, another one.
+p: Can I try it on? | আমি কি এটা পরে দেখতে পারি? | try on = wear to check.
+p: It's a bit too expensive for me. | আমার জন্য এটা একটু বেশি দামি। | a bit too + adjective.
+p: Can you give me a discount? | আমাকে কি ছাড় দেবেন? | Used when bargaining.
+p: I'll take it. | আমি এটা নেব। | Decision made.
+p: Do you accept credit cards? | আপনারা কি ক্রেডিট কার্ড নেন? | accept = take.
+p: I'd like to return this. Here is the receipt. | আমি এটা ফেরত দিতে চাই। এই যে রসিদ। | return / exchange / refund.
+@sit travel | Airport, hotel and travel | ✈️ | A2
+p: I'd like to check in for my flight to London. | আমি লন্ডনের ফ্লাইটের জন্য চেক-ইন করতে চাই। | check in = register at the airport.
+p: Could I have a window seat, please? | আমি কি জানালার পাশের সিট পেতে পারি? | window seat / aisle seat.
+p: Where is the boarding gate? | বোর্ডিং গেট কোথায়? | gate number on your boarding pass.
+p: I have a reservation under the name Rahman. | রহমান নামে আমার একটি বুকিং আছে। | at a hotel desk.
+p: What time is check-out? | চেক-আউটের সময় কখন? | Hotels usually say 11 or 12.
+p: Is breakfast included in the price? | দামের মধ্যে কি নাস্তা ধরা আছে? | included = part of the price.
+p: My flight has been delayed. What should I do? | আমার ফ্লাইট দেরি হয়েছে। আমার কী করা উচিত? | has been delayed = present perfect passive.
+p: Could you call a taxi for me, please? | আপনি কি আমার জন্য একটি ট্যাক্সি ডেকে দেবেন? | Ask the hotel reception.
+@sit phone | Phone calls and messages | 📞 | B1
+p: Hello, this is Rahim speaking. | হ্যালো, আমি রহিম বলছি। | Use this is, not I am, on the phone.
+p: Could I speak to Mr Ahmed, please? | আমি কি মিস্টার আহমেদের সাথে কথা বলতে পারি? | A polite request.
+p: I'm afraid he's not available at the moment. | দুঃখিত, তিনি এখন নেই। | I'm afraid softens bad news.
+p: Can I take a message? | আমি কি একটা বার্তা নিয়ে রাখব? | The usual reply.
+p: Could you ask him to call me back? | তাকে কি আমাকে ফোন করতে বলবেন? | call me back.
+p: Sorry, the line is breaking up. Could you repeat that? | দুঃখিত, লাইন কেটে যাচ্ছে। আবার বলবেন? | breaking up = poor signal.
+p: Let me know if anything changes. | কিছু পরিবর্তন হলে আমাকে জানাবেন। | Common ending.
+p: Thanks for calling. Have a great day! | ফোন করার জন্য ধন্যবাদ। আপনার দিন শুভ হোক! | A professional ending.
+@sit doctor | At the doctor or pharmacy | 🩺 | A2
+p: I don't feel well. I have a fever and a sore throat. | আমার ভালো লাগছে না। জ্বর আর গলা ব্যথা। | have + symptom.
+p: I've had a headache since yesterday. | কাল থেকে আমার মাথাব্যথা। | since + a starting time.
+p: How long have you had these symptoms? | এই লক্ষণগুলো আপনার কতদিন ধরে? | The doctor's typical question.
+p: Do I need to take any medicine? | আমাকে কি কোনো ওষুধ খেতে হবে? | need to + verb.
+p: How often should I take this? | এটা কত ঘন ঘন খাব? | Dosage question.
+p: Twice a day after meals. | দিনে দুইবার, খাবারের পর। | Instructions on the medicine.
+p: Do I need to make an appointment? | আমাকে কি অ্যাপয়েন্টমেন্ট নিতে হবে? | make an appointment.
+p: I'd like to book a check-up. | আমি একটি চেক-আপ বুক করতে চাই। | book = reserve.
+@sit work | Work and meetings | 💼 | B1
+p: Could we go through the agenda first? | আমরা কি আগে এজেন্ডাটা দেখে নিতে পারি? | agenda = list of topics.
+p: I'd like to raise a point about the schedule. | আমি সময়সূচি নিয়ে একটি বিষয় তুলতে চাই। | raise a point = mention an issue.
+p: Could you clarify what you mean by that? | আপনি কী বোঝাতে চাইছেন তা কি পরিষ্কার করবেন? | Polite way to ask for explanation.
+p: I'll send you a report by the end of the day. | আমি দিনের শেষে আপনাকে একটি রিপোর্ট পাঠাব। | by + deadline.
+p: I'm afraid I can't make it to the meeting. | দুঃখিত, আমি মিটিংয়ে আসতে পারব না। | can't make it = can't attend.
+p: Let's follow up next week. | পরের সপ্তাহে আবার আলোচনা করব। | follow up = continue later.
+p: I'll get back to you as soon as possible. | আমি যত তাড়াতাড়ি সম্ভব আপনাকে জানাব। | Used when you need time.
+p: Thank you for your time. | আপনার সময় দেওয়ার জন্য ধন্যবাদ। | A polite closing.
+@sit interview | Job and visa interviews | 🎯 | B1
+p: Thank you for giving me this opportunity. | আমাকে এই সুযোগ দেওয়ার জন্য ধন্যবাদ। | Start politely.
+p: I have five years of experience in customer service. | গ্রাহকসেবায় আমার পাঁচ বছরের অভিজ্ঞতা আছে। | experience in + field.
+p: My greatest strength is that I learn quickly. | আমার সবচেয়ে বড় শক্তি হলো আমি দ্রুত শিখি। | Give a real example after it.
+p: In the long run, I would like to become a team leader. | দীর্ঘমেয়াদে আমি টিম লিডার হতে চাই। | in the long run = in the future.
+p: I'm passionate about working with people. | আমি মানুষের সাথে কাজ করতে আগ্রহী। | passionate about + -ing.
+p: Could you tell me more about the training programme? | প্রশিক্ষণ কর্মসূচি সম্পর্কে আরও বলবেন? | Ask a question at the end.
+p: I plan to return to my country after my studies. | পড়াশোনার পর আমি দেশে ফিরে যেতে চাই। | Common in visa interviews.
+p: I'm confident that I can contribute to your team. | আমি আত্মবিশ্বাসী যে আপনার দলে অবদান রাখতে পারব। | confident that + clause.
+@sit opinions | Giving opinions and agreeing | 💬 | B1
+p: In my opinion, online classes are very useful. | আমার মতে অনলাইন ক্লাস খুব উপকারী। | Start with In my opinion.
+p: As far as I'm concerned, education should be free. | আমার মতে শিক্ষা বিনামূল্যে হওয়া উচিত। | As far as I'm concerned = I think.
+p: I completely agree with you. | আমি আপনার সঙ্গে পুরোপুরি একমত। | A strong agreement.
+p: That's a good point, but I see it differently. | এটা ভালো কথা, তবে আমি ভিন্নভাবে দেখি। | A polite disagreement.
+p: I'm not so sure about that. | আমি এ ব্যাপারে খুব নিশ্চিত নই। | Mild disagreement.
+p: It depends on the situation. | এটা পরিস্থিতির ওপর নির্ভর করে। | A safe answer in Part 3.
+p: On the one hand it is convenient; on the other hand it is expensive. | একদিকে এটা সুবিধাজনক; অন্যদিকে ব্যয়বহুল। | on the one hand / on the other hand.
+p: To be honest, I prefer studying alone. | সত্যি বলতে আমি একা পড়তে পছন্দ করি। | To be honest = I will tell the truth.
+@sit apology | Apologising, thanking, inviting | 🙏 | A2
+p: I'm so sorry I'm late. | দেরি করার জন্য আমি দুঃখিত। | Explain: "The traffic was terrible."
+p: Sorry for the inconvenience. | অসুবিধার জন্য দুঃখিত। | Formal.
+p: It's my fault. I should have called you. | এটা আমার দোষ। আমার ফোন করা উচিত ছিল। | should have + pp.
+p: Thank you so much for your help. | আপনার সাহায্যের জন্য অনেক ধন্যবাদ। | Add so much for emphasis.
+p: I really appreciate it. | আমি সত্যিই এর প্রশংসা করি। | appreciate = be grateful.
+p: Would you like to join us for dinner? | আপনি কি আমাদের সাথে রাতের খাবারে যোগ দেবেন? | An invitation.
+p: I'd love to, but I'm afraid I have other plans. | আমি তো চাই, তবে দুঃখিত, আমার অন্য পরিকল্পনা আছে। | A polite refusal.
+p: No problem at all. Don't worry about it. | কোনো সমস্যা নেই। চিন্তা করবেন না। | The usual reply to a thank-you or apology.
+@sit clarify | Clarifying and buying time (IELTS) | ⏳ | B1
+p: Could you repeat the question, please? | প্রশ্নটা কি আবার বলবেন? | Allowed in the IELTS Speaking test.
+p: Sorry, I didn't quite catch that. | দুঃখিত, আমি ঠিক শুনতে পাইনি। | didn't catch = didn't hear.
+p: What do you mean by "lifestyle"? | "লাইফস্টাইল" বলতে আপনি কী বোঝান? | Ask the meaning of a word.
+p: That's an interesting question. Let me think. | এটা আকর্ষণীয় প্রশ্ন। ভেবে দেখি। | A natural way to buy time.
+p: Well, to be honest, I've never thought about it before. | আসলে সত্যি বলতে আমি আগে এটা ভাবিনি। | An honest filler.
+p: How can I put it? | কীভাবে বলি? | Use when you search for a word.
+p: What I mean is ... | আমি যা বোঝাতে চাই তা হলো ... | Rephrase an idea.
+p: Let me put it another way. | আমি অন্যভাবে বলি। | Paraphrasing shows range.
+@sit feelings | Talking about feelings | 😊 | A2
+p: I'm really excited about the trip. | আমি ভ্রমণ নিয়ে সত্যিই উত্তেজিত। | excited about + noun.
+p: I'm a bit nervous about the exam. | পরীক্ষা নিয়ে আমি একটু নার্ভাস। | a bit softens the feeling.
+p: I was thrilled when I got the scholarship. | বৃত্তি পেয়ে আমি খুব রোমাঞ্চিত ছিলাম। | thrilled = very happy.
+p: It makes me feel proud. | এটা আমাকে গর্বিত করে। | make + object + adjective.
+p: I'm fed up with the traffic. | যানজট নিয়ে আমি বিরক্ত। | fed up with = tired of.
+p: I can't stand waiting in queues. | লাইনে দাঁড়িয়ে থাকা আমি সহ্য করতে পারি না। | can't stand + -ing.
+p: I'm feeling a bit down today. | আজ আমার মন একটু খারাপ। | feel down = sad.
+p: That really cheered me up. | এটা সত্যিই আমার মন ভালো করে দিল। | cheer up = become happier.
+@sit plans | Making plans and suggestions | 📅 | A2
+p: Shall we meet at the café at six? | আমরা কি ছয়টায় ক্যাফেতে দেখা করব? | Shall we ... ? suggests.
+p: How about going to the cinema on Friday? | শুক্রবার সিনেমায় গেলে কেমন হয়? | How about + -ing.
+p: Why don't we have lunch together? | আমরা একসাথে দুপুরের খাবার খেলে কেমন হয়? | Why don't we + verb.
+p: I'm free on Saturday afternoon. | আমি শনিবার বিকেলে ফ্রি। | free = no plans.
+p: Let's make it Sunday instead. | চলুন রবিবারে করি। | make it = arrange it.
+p: What time suits you best? | কোন সময়টা আপনার জন্য সবচেয়ে ভালো? | suits you = is convenient.
+p: I'll pick you up at seven. | আমি সাতটায় আপনাকে তুলে নেব। | pick up = collect.
+p: Sounds good to me. | আমার কাছে ভালো লাগছে। | A natural agreement.
+@sit complaints | Complaining politely | 🧾 | B1
+p: I'm afraid there's a problem with my order. | দুঃখিত, আমার অর্ডারে সমস্যা আছে। | I'm afraid is polite.
+p: The product I received is damaged. | আমি যে পণ্য পেয়েছি তা ক্ষতিগ্রস্ত। | damaged = broken.
+p: I would like a refund, please. | আমি টাকা ফেরত চাই। | refund = money back.
+p: Could you look into this for me? | আপনি কি বিষয়টা দেখবেন? | look into = investigate.
+p: This is the second time this has happened. | এটা দ্বিতীয়বার হলো। | Stresses the problem.
+p: I'd appreciate it if you could fix it today. | আজই ঠিক করলে আমি কৃতজ্ঞ থাকব। | I'd appreciate it if ... = polite pressure.
+p: I'm sorry to bother you, but the Wi-Fi isn't working. | বিরক্ত করার জন্য দুঃখিত, ওয়াই-ফাই কাজ করছে না। | Polite opening.
+p: Thank you for resolving this so quickly. | এত তাড়াতাড়ি সমাধান করার জন্য ধন্যবাদ। | End on a positive note.
+@sit storytelling | Telling a story or experience | 📖 | B1
+p: Let me tell you about something that happened last year. | গত বছর যা ঘটেছিল তা আপনাকে বলি। | A strong opening.
+p: It all started when I was walking to work. | সবকিছু শুরু হয়েছিল যখন আমি কাজে যাচ্ছিলাম। | It all started when ...
+p: Suddenly, I realised that I had left my wallet at home. | হঠাৎ বুঝলাম আমি ওয়ালেট বাসায় ফেলে এসেছি। | Past simple + past perfect.
+p: Fortunately, a stranger helped me. | সৌভাগ্যবশত একজন অচেনা মানুষ আমাকে সাহায্য করল। | Fortunately / luckily = good news.
+p: In the end, everything turned out fine. | শেষে সবকিছু ঠিক হয়ে গেল। | turn out = happen in the end.
+p: I'll never forget that day. | আমি সেই দিনটা কখনো ভুলব না। | A natural ending.
+p: Looking back, I learnt an important lesson. | পেছনে তাকালে আমি একটি গুরুত্বপূর্ণ শিক্ষা পেয়েছি। | Looking back = thinking about the past.
+p: That was one of the best experiences of my life. | সেটা আমার জীবনের সেরা অভিজ্ঞতাগুলোর একটি ছিল। | one of the + superlative + plural.

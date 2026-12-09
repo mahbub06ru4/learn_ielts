@@ -1,0 +1,97 @@
+# Original listening scripts. They are read aloud by the phone's text-to-speech (two voices), so numbers and names are spelt out in words where needed.
+# @listen id | Title | Level | Part | Scene     A:/B: = two speakers, M: = one speaker     q: fill | mcq
+@listen gym_booking | Joining a gym | A2 | 1 | A conversation at a sports centre reception
+A: Good morning, Riverside Sports Centre. How can I help you?
+B: Hi, I'd like to join the gym. Could you tell me about the membership options?
+A: Of course. We have a monthly plan for forty pounds and a yearly plan for three hundred and sixty pounds.
+B: The yearly plan sounds better. Does that include the swimming pool?
+A: Yes, it does. Pool and gym are both included, but classes like yoga cost extra.
+B: That's fine. I'm mostly interested in swimming. What time does the pool open on weekdays?
+A: It opens at six thirty in the morning and closes at ten at night.
+B: Perfect. Can I sign up today?
+A: Certainly. May I have your surname, please?
+B: It's Hossain. That's H, O, double S, A, I, N.
+A: Thank you, Mr Hossain. And a contact number?
+B: Yes, it's oh seven seven double oh, nine double oh, one two three.
+A: Great. You can pay at the desk when you come in. Bring a photo ID, please.
+q: fill | The yearly plan costs £___ . | 360;three hundred and sixty | The speaker says three hundred and sixty pounds.
+q: mcq | Which activity costs extra? | Yoga classes;The swimming pool;The gym;The sauna | 0 | Classes like yoga cost extra.
+q: fill | The pool opens at ___ in the morning on weekdays. | 6.30;6:30;six thirty;half past six | It opens at six thirty.
+q: fill | The customer's surname is ___ . | Hossain | Spelt H-O-S-S-A-I-N.
+q: mcq | What must he bring when he comes in? | Photo ID;A swimsuit;A reference letter;Cash only | 0 | Bring a photo ID, please.
+@listen flat_viewing | Looking for a flat | B1 | 1 | An agent speaks to a customer about a flat
+A: Hello, Mr Rahman? I'm Sarah from City Homes. Thanks for coming to view the flat.
+B: Hello, Sarah. It looks lovely from the outside. How many bedrooms does it have?
+A: Two bedrooms, one bathroom and a small balcony. It's on the third floor, and there's a lift.
+B: What about the rent?
+A: It's five hundred and fifty pounds a month, not including electricity and water.
+B: Is there parking?
+A: There's a car park at the back, but spaces cost thirty pounds extra per month. Many tenants prefer to use the bus, because the stop is just two minutes away.
+B: That's useful. When would the flat be available?
+A: From the first of March. The owner asks for a deposit equal to one month's rent.
+B: And how long is the contract?
+A: Twelve months, with the option to extend it for another year.
+q: mcq | How many bedrooms does the flat have? | Two;One;Three;Four | 0 | Two bedrooms.
+q: fill | The monthly rent is £___ . | 550;five hundred and fifty | Five hundred and fifty pounds.
+q: mcq | What is NOT included in the rent? | Electricity and water;Gas only;The lift;The balcony | 0 | Electricity and water are not included.
+q: fill | A parking space costs £___ extra per month. | 30;thirty | Thirty pounds extra.
+q: fill | The flat is available from the first of ___ . | March | From the first of March.
+q: mcq | How long is the contract? | Twelve months;Six months;Two years;Three months | 0 | Twelve months.
+@listen museum_tour | A museum visit | B1 | 2 | A guide welcomes a group to a local museum
+M: Welcome to the City Heritage Museum. My name is Anna, and I'll be your guide this morning. The tour takes about an hour, and we'll visit three galleries.
+M: First, on the ground floor, you'll find the Roman gallery, with coins, pottery and a beautiful mosaic found near the river in nineteen sixty-two.
+M: Then we'll go up to the first floor to see the Medieval gallery. Please note that this floor is closed on Mondays, but today is Friday, so it's open.
+M: Finally, we'll visit the Modern History gallery on the second floor, which includes a collection of old photographs of the city. Photography is allowed there, but please don't use a flash.
+M: Lifts are on your left if you need them. The café is on the ground floor and it closes at four. Today's special offer is a free cup of tea with any cake.
+M: Before we start, does anyone have any questions?
+q: fill | The tour takes about ___ . | one hour;an hour;1 hour;60 minutes | The tour takes about an hour.
+q: mcq | The mosaic was found near | the river;the castle;the station;the market | 0 | Found near the river in 1962.
+q: mcq | On which day is the Medieval gallery closed? | Monday;Friday;Sunday;Tuesday | 0 | Closed on Mondays.
+q: mcq | What must visitors NOT use in the Modern History gallery? | A flash;A camera;A phone;A map | 0 | Photography is allowed, but no flash.
+q: fill | The café closes at ___ . | 4;four;4pm;4 pm;four o'clock | It closes at four.
+@listen group_project | Planning a project | B2 | 3 | Two students discuss a presentation with a tutor's advice
+A: Have you chosen a topic for our environmental science presentation yet?
+B: I was thinking about plastic pollution in rivers, but Dr Evans said it might be too broad.
+A: That's true. She suggested we should focus on one river, perhaps the one near the university.
+B: Good idea. We could collect samples and take photos. How many people live along that river?
+A: About two hundred thousand, according to the council website.
+B: Then we need to survey local residents too. Maybe a short questionnaire with ten questions?
+A: Ten is too many. People won't answer. Let's limit it to six.
+B: Fine. When is the deadline?
+A: The presentation is on the fourteenth of April, but the draft slides are due a week earlier.
+B: So on the seventh. That doesn't leave much time. Shall we divide the work?
+A: Yes. You could do the sampling, and I'll design the questionnaire and the slides.
+B: Agreed. Let's meet again on Thursday at three in the library.
+q: mcq | Why did Dr Evans criticise the first topic? | It was too broad;It was too difficult;It was too boring;It had been done before | 0 | She said it might be too broad.
+q: fill | About ___ people live along the river. | 200,000;200000;two hundred thousand;200 000 | Two hundred thousand.
+q: fill | They decide to limit the questionnaire to ___ questions. | 6;six | Six.
+q: mcq | When are the draft slides due? | 7 April;14 April;1 April;21 April | 0 | A week before the 14th: the seventh.
+q: mcq | Who will design the slides? | The woman;The man;Dr Evans;Both equally | 0 | She says I'll design the questionnaire and the slides.
+q: fill | They will meet again on ___ . | Thursday | Thursday at three.
+@listen coral_lecture | Coral reefs | B2 | 4 | A short university lecture on coral reefs
+M: Today I'd like to talk about coral reefs, which cover less than one per cent of the ocean floor but support about a quarter of all marine species.
+M: Corals are animals, not plants. They live in partnership with tiny algae that give them their colour and produce food through photosynthesis. When the water becomes too warm, the corals expel the algae, turn white and may eventually die. This process is known as bleaching.
+M: Bleaching events have become more frequent since the nineteen eighties. In one major event, nearly half of the corals on one famous reef were affected within just two years.
+M: Besides climate change, reefs face other threats, including pollution from farms, overfishing and damage from tourist boats.
+M: However, there is some good news. Scientists are growing corals in nurseries and then planting them on damaged reefs. Some corals also seem able to adapt to warmer water, which gives researchers hope.
+M: In next week's lecture, we will look at how coastal communities depend on reefs for fishing and tourism.
+q: fill | Coral reefs cover less than ___ per cent of the ocean floor. | 1;one | Less than one per cent.
+q: mcq | Corals get their colour from | algae;sand;fish;sunlight alone | 0 | Tiny algae give them colour.
+q: mcq | What happens when water becomes too warm? | Corals expel the algae;Corals grow faster;Fish eat the coral;The algae multiply | 0 | Corals expel the algae and bleach.
+q: fill | Bleaching has become more frequent since the ___ . | 1980s;nineteen eighties;eighties;1980 | Since the nineteen eighties.
+q: mcq | Which is NOT mentioned as a threat? | Oil spills;Overfishing;Pollution from farms;Tourist boats | 0 | Oil spills are not mentioned.
+q: fill | Scientists grow corals in ___ and then plant them on damaged reefs. | nurseries | Coral nurseries.
+q: mcq | What will next week's lecture be about? | How communities depend on reefs;How to dive;New species;Ocean currents | 0 | Fishing and tourism.
+@listen cycling_club | Joining a cycling club | B1 | 2 | A club member talks to new members
+M: Hello, everyone, and welcome to the Hillside Cycling Club. I'm Tom, the club secretary.
+M: We meet every Saturday morning at eight outside the public library. The usual ride is about forty kilometres, with a coffee stop halfway at the lakeside café.
+M: If you're new, don't worry. We always have two groups: a slower group for beginners, which averages fifteen kilometres an hour, and a faster group for experienced riders.
+M: Helmets are compulsory and you should bring a spare inner tube and a water bottle. If you don't own a bike yet, the club can lend you one for the first month.
+M: The yearly membership fee is twenty-five pounds, which includes insurance. You can pay online or give cash to me today.
+M: Finally, once a year we organise a weekend trip to the coast. This year it's in June, and places are limited to thirty people.
+q: mcq | The club meets | every Saturday morning;every Sunday afternoon;every evening;every Friday | 0 | Saturday at eight.
+q: fill | The usual ride is about ___ kilometres. | 40;forty | About forty.
+q: fill | The beginners' group averages ___ kilometres an hour. | 15;fifteen | Fifteen.
+q: mcq | What can the club lend to new members? | A bike;A helmet;A water bottle;An inner tube | 0 | A bike for the first month.
+q: fill | The yearly fee is £___ . | 25;twenty-five;twenty five | Twenty-five pounds.
+q: mcq | The weekend trip this year is in | June;July;May;August | 0 | In June.

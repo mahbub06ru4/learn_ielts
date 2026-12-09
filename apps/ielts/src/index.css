@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { font-size: 17px; }
+  html.large-text { font-size: 20px; }
+  body { @apply bg-paper text-ink antialiased; font-family: 'Nunito Variable', 'Noto Sans Bengali Variable', system-ui, sans-serif; overflow-x: hidden; }
+  :lang(bn) { font-family: 'Noto Sans Bengali Variable', 'Nunito Variable', sans-serif; line-height: 1.7; }
+  :focus-visible { @apply outline-none ring-4 ring-indigo/40; }
+  h1, h2, h3 { @apply font-extrabold; }
+  button { touch-action: manipulation; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; } }
+  html.reduce-motion *, html.reduce-motion *::before, html.reduce-motion *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+@layer components {
+  .card { @apply rounded-3xl border-2 border-line bg-white p-5 shadow-card; }
+  .btn { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl px-5 py-2 text-base font-bold transition active:scale-95 disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply bg-indigo text-white hover:brightness-110; }
+  .btn-soft { @apply border-2 border-line bg-white text-ink hover:bg-indigo-soft; }
+  .btn-orange { @apply bg-orange text-white hover:brightness-110; }
+  .chip { @apply inline-flex items-center rounded-full bg-indigo-soft px-3 py-1 text-sm font-bold text-indigo; }
+  .tile { @apply inline-flex min-h-14 min-w-14 items-center justify-center rounded-2xl border-2 border-line bg-white px-3 text-2xl font-extrabold shadow-card transition active:scale-95; }
+}
+
+.join-gap { transition: gap 0.8s ease; }
+.pop { animation: pop 0.35s ease; }
+@keyframes pop { 0% { transform: scale(0.85); } 60% { transform: scale(1.08); } 100% { transform: scale(1); } }
+
+@media print {
+  body { background: white; }
+  .no-print { display: none !important; }
+  .print-page { break-after: page; }
+  .card { box-shadow: none; border-color: #999; }
+  a { color: inherit; text-decoration: none; }
+}

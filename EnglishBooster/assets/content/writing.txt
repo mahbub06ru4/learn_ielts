@@ -1,0 +1,232 @@
+# Original IELTS-style writing material (numbers are invented for practice).
+# Task 1: @task1 id | bar|line|pie|table | Title   prompt/unit/cats/series/key/model
+# Task 2: @task2 id | essay type | Title          q:/o:/m:
+@task1 transport_bar | bar | How people travel to work
+prompt: The bar chart shows the percentage of workers in one city who used different types of transport to travel to work in 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+unit: %
+cats: Car;Bus;Train;Bicycle;Walking
+series: 2000|55;20;10;5;10
+series: 2020|40;18;22;12;8
+key: Car use fell from 55% to 40% but remained the most popular option.
+key: Train use more than doubled, from 10% to 22%.
+key: Cycling rose from 5% to 12%, while walking and bus use changed little.
+model: The bar chart compares the means of transport used by commuters in one city in 2000 and 2020.
+model: Overall, the car was the most common choice in both years, although its popularity declined, whereas the train and the bicycle became noticeably more popular.
+model: In 2000, more than half of workers (55%) drove to work, compared with only 20% who took the bus. By 2020, car use had fallen to 40%, and the bus share was almost unchanged at 18%.
+model: By contrast, the proportion of train passengers more than doubled, from 10% to 22%. Cycling also rose from 5% to 12%, while the figure for walking dropped slightly from 10% to 8%.
+@task1 internet_line | line | Internet users by region
+prompt: The line graph shows the percentage of the population using the internet in three regions between 2005 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+unit: %
+cats: 2005;2010;2015;2020
+series: Region A|20;45;70;90
+series: Region B|10;25;50;75
+series: Region C|3;8;20;40
+key: All three regions saw a steady rise throughout the period.
+key: Region A stayed ahead, reaching 90% in 2020.
+key: Region C had the lowest figures but grew fastest in the last five years.
+model: The line graph illustrates how internet use changed in three regions over a fifteen-year period from 2005 to 2020.
+model: Overall, internet use rose in every region, with Region A consistently the highest and Region C consistently the lowest.
+model: In 2005, 20% of people in Region A were online, compared with 10% in Region B and just 3% in Region C. Over the next decade, Region A climbed steadily to 70%, while Region B reached 50%.
+model: By 2020, Region A had reached 90%, followed by Region B at 75%. Region C, although still the lowest at 40%, doubled its figure in the final five years.
+@task1 energy_pie | pie | Household energy use
+prompt: The pie chart shows how an average household in one country used energy in a year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+unit: %
+cats: Heating;Water heating;Appliances;Lighting;Cooking;Other
+series: Share|50;18;14;8;6;4
+key: Heating accounted for half of all energy use.
+key: Heating and water heating together made up 68%.
+key: Lighting, cooking and other uses each made up under 10%.
+model: The pie chart shows the proportion of energy used for six purposes in an average household.
+model: Overall, heating was by far the largest consumer of energy, while lighting, cooking and other purposes accounted for small shares.
+model: Exactly half of all energy (50%) went on heating, and a further 18% was used to heat water, so together these two uses made up more than two thirds of the total.
+model: Appliances accounted for 14%. By contrast, lighting used 8%, cooking 6% and other uses only 4%.
+@task1 rainfall_table | table | Average monthly rainfall
+prompt: The table shows the average monthly rainfall in four cities in three months of the year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+unit: mm
+cats: January;May;September
+series: Dhaka|8;300;320
+series: London|55;50;55
+series: Sydney|100;95;60
+key: Dhaka has the greatest seasonal variation, from 8 mm to over 300 mm.
+key: London has almost constant rainfall.
+key: Sydney is wettest in January and driest in September.
+model: The table compares average rainfall in four cities in January, May and September.
+model: Overall, Dhaka showed by far the greatest variation, whereas London's rainfall was almost constant.
+model: In January, Dhaka was the driest city with only 8 mm, but its rainfall rose dramatically to 300 mm in May and 320 mm in September. London stayed between 50 and 55 mm in all three months.
+model: Sydney was the wettest in January with 100 mm, but its figure gradually fell to 60 mm in September.
+@task1 students_line | line | University enrolments
+prompt: The graph shows the number of students (in thousands) enrolled in three subjects at a university from 2000 to 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+unit: thousand
+cats: 2000;2005;2010;2015;2020
+series: Engineering|12;14;18;22;27
+series: Business|20;24;25;23;21
+series: Arts|15;13;11;9;8
+key: Engineering grew steadily and ended as the most popular.
+key: Business peaked in 2010 at 25 thousand and then declined.
+key: Arts declined throughout the period.
+model: The line graph shows enrolments in engineering, business and arts at one university over twenty years.
+model: Overall, engineering enrolments rose consistently, while arts declined and business followed a rise-and-fall pattern.
+model: Engineering began at 12 thousand and reached 27 thousand in 2020, overtaking business around 2015. Business rose from 20 to a peak of 25 thousand in 2010 before falling to 21 thousand.
+model: Arts, the second most popular in 2000 after business, declined steadily from 15 thousand to only 8 thousand.
+@task1 spending_bar | bar | Monthly household spending
+prompt: The bar chart shows the average monthly spending of two types of household on five categories. Summarise the information by selecting and reporting the main features, and make comparisons where relevant.
+unit: $
+cats: Housing;Food;Transport;Leisure;Savings
+series: Young couples|900;400;250;300;150
+series: Families|1100;650;300;200;250
+key: Housing was the largest expense for both groups.
+key: Families spent more on everything except leisure.
+key: Young couples spent the most on leisure relative to savings.
+model: The bar chart compares how two types of household spend their monthly income.
+model: Overall, housing was the biggest expense for both, and families spent more than young couples in every category except leisure.
+model: Families spent $1,100 on housing compared with $900 for couples, and their food bill was also much higher, at $650 against $400.
+model: Young couples, however, spent $300 on leisure, which was $100 more than families, and saved only $150 compared with $250.
+@task2 tech_opinion | opinion (agree/disagree) | Technology and children
+q: Some people think that children should be taught how to use computers from a very early age. To what extent do you agree or disagree?
+o: Introduction: paraphrase and give your opinion clearly (partly agree).
+o: Body 1: benefits (future jobs, learning games, digital skills).
+o: Body 2: risks (screen time, less outdoor play) and your balance.
+o: Conclusion: restate the opinion.
+m: In today's digital world, it is often argued that children should learn to use computers as early as possible. I agree to a large extent, provided that screen time is carefully limited.
+m: Firstly, computer skills are essential for almost every career, so starting early gives children a valuable advantage. Educational games and apps can also make learning mathematics or languages more enjoyable, which improves motivation.
+m: However, there are risks. Spending too long in front of a screen can harm eyesight, reduce physical activity and weaken social skills. For this reason, parents and teachers should set clear time limits and encourage outdoor play.
+m: In conclusion, introducing computers at an early age is beneficial as long as it is balanced with other activities.
+@task2 city_discussion | discussion (both views) | Living in cities
+q: Some people prefer to live in a big city, while others prefer a small town. Discuss both views and give your own opinion.
+o: Introduction: state both views and your own opinion.
+o: Body 1: why people like cities (jobs, services, entertainment).
+o: Body 2: why people like small towns (cost, safety, community).
+o: Conclusion: give your opinion.
+m: People have different preferences about where to live. While big cities attract many people, others prefer the calm of a small town. Personally, I believe the best choice depends on a person's stage of life.
+m: Those who favour cities point out that they offer better job opportunities, more hospitals and universities, and a wide range of entertainment. For young professionals in particular, a city is often the best place to build a career.
+m: On the other hand, small towns tend to be cheaper, safer and less crowded. Residents often know their neighbours, which creates a stronger sense of community, and children can grow up in a quieter environment.
+m: In conclusion, cities suit people who want opportunities, whereas small towns suit those who value peace and security.
+@task2 pollution_problem | problem and solution | Plastic pollution
+q: Plastic waste is damaging the environment in many countries. What are the causes of this problem, and what can be done to solve it?
+o: Introduction: paraphrase the question.
+o: Causes: cheap single-use products, weak recycling, careless disposal.
+o: Solutions: bans and taxes, better recycling, public education.
+o: Conclusion.
+m: Plastic pollution has become a serious global concern. This essay will examine the main causes and suggest some practical solutions.
+m: There are two main reasons for the problem. Firstly, plastic is cheap, so companies produce enormous quantities of single-use products. Secondly, many countries lack effective recycling systems, and people often throw rubbish into rivers or streets.
+m: Governments could tackle this by banning or taxing plastic bags and bottles and by investing in recycling plants. In addition, schools and the media should teach people to reuse and dispose of waste responsibly.
+m: In conclusion, reducing production and improving waste management are the most effective ways to protect the environment.
+@task2 remote_adv | advantages and disadvantages | Working from home
+q: More and more people are working from home. Do the advantages of this development outweigh the disadvantages?
+o: Introduction: state your position.
+o: Advantages: no commuting, flexible hours, savings.
+o: Disadvantages: isolation, distractions, blurred work-life boundaries.
+o: Conclusion.
+m: Working from home has become increasingly common. In my opinion, the benefits outweigh the drawbacks, although the disadvantages should not be ignored.
+m: The main advantage is that employees save the time and money they would have spent commuting. They also enjoy flexible schedules, which can improve productivity and family life, and companies can reduce the cost of office space.
+m: Nevertheless, some people feel isolated without daily contact with colleagues, and distractions at home can make concentration difficult. It may also be hard to separate work from private life.
+m: Overall, the advantages are greater, particularly if companies provide regular opportunities to meet in person.
+@task2 education_two | two-part question | University for everyone
+q: Many young people today go to university. Why do you think this is the case? Is it a positive or negative development?
+o: Introduction.
+o: Reasons: better jobs, social pressure, availability of loans.
+o: Evaluation: mainly positive but with some drawbacks (debt, shortage of practical skills).
+o: Conclusion.
+m: An increasing number of young people now choose to study at university. This essay will explain the reasons and argue that, on balance, this trend is positive.
+m: The main reason is that a degree improves employment prospects and salary. In addition, family expectations and the wide availability of student loans encourage many to continue their studies.
+m: On the positive side, a better-educated population drives innovation and economic growth. On the negative side, some graduates accumulate debt and there may be a shortage of skilled manual workers.
+m: In conclusion, higher education has more advantages than disadvantages, provided that vocational training is also promoted.
+@task2 crime_opinion | opinion (agree/disagree) | Punishing crime
+q: Some people believe that the best way to reduce crime is to give longer prison sentences. Others believe there are better alternatives. Discuss both views and give your opinion.
+o: Introduction.
+o: View 1: deterrence and public safety.
+o: View 2: education, rehabilitation, community service.
+o: Opinion and conclusion.
+m: The question of how to reduce crime divides opinion. Although longer sentences may seem effective, I believe that other approaches are more successful.
+m: Supporters of tougher punishment argue that long sentences discourage potential criminals and protect society by keeping dangerous people away from the public.
+m: However, evidence suggests that education, job training and community service reduce reoffending more effectively, because they address the underlying causes of crime such as poverty and lack of skills.
+m: In conclusion, while prison is necessary for serious offences, rehabilitation is the best long-term solution.
+@task2 travel_adv | advantages and disadvantages | Mass tourism
+q: International tourism has grown rapidly. Do the advantages of tourism outweigh the disadvantages for a country?
+o: Introduction.
+o: Advantages: jobs, income, cultural exchange.
+o: Disadvantages: damage to environment, high prices for locals, loss of traditions.
+o: Conclusion.
+m: Tourism is a major industry in many countries. Although it brings clear economic benefits, I believe the disadvantages are serious if tourism is not managed.
+m: On the one hand, tourists create jobs in hotels, restaurants and transport, and bring much-needed foreign currency. Visitors also learn about other cultures, which promotes understanding.
+m: On the other hand, large numbers of visitors can damage beaches and historic sites, push up prices for local residents and gradually erode traditions.
+m: In conclusion, tourism is beneficial when it is regulated and when the profits are shared with local communities.
+@task2 health_problem | problem and solution | Unhealthy lifestyles
+q: In many countries, people are becoming less healthy because of poor diet and lack of exercise. What are the causes, and what measures can be taken?
+o: Introduction.
+o: Causes: fast food, long working hours, sedentary leisure.
+o: Measures: health education, sugar tax, sport facilities.
+o: Conclusion.
+m: Obesity and related illnesses are rising worldwide. This essay will discuss the main causes and suggest several measures.
+m: Fast food is cheap and convenient, and long working hours leave little time to cook or exercise. Moreover, many people spend their leisure time watching screens instead of being active.
+m: Governments should introduce health education in schools, tax sugary drinks and build more parks and sports centres to make exercise easier.
+m: In conclusion, a combination of education and better facilities can help people to live healthier lives.
+@task2 media_opinion | opinion (agree/disagree) | News and social media
+q: Nowadays many people get their news from social media instead of newspapers or television. Is this a positive or negative development?
+o: Introduction.
+o: Positive: speed, free access, many viewpoints.
+o: Negative: fake news, filter bubbles.
+o: Conclusion: mainly negative unless users check sources.
+m: Social media has become a major source of news. In my view, this development is more harmful than helpful, unless users learn to check what they read.
+m: It is true that news spreads instantly and is usually free. People can also read a variety of viewpoints from around the world.
+m: However, false stories spread as quickly as true ones, and algorithms show users only what they already agree with, which can increase division.
+m: In conclusion, social media can be useful, but only if readers verify their sources.
+@task2 art_opinion | opinion (agree/disagree) | Public money for the arts
+q: Some people think governments should spend money on the arts, such as museums and theatres, while others think the money should be used for more essential services. Discuss both views and give your opinion.
+o: Introduction.
+o: Essential services first: health, education, roads.
+o: Arts matter too: identity, tourism, wellbeing.
+o: Opinion and conclusion.
+m: Governments have limited budgets, and there is debate about whether the arts deserve public funding. I believe that some support is justified, though essential services must come first.
+m: Critics argue that hospitals, schools and roads directly affect people's lives, so these should receive priority, especially in poorer countries.
+m: Nevertheless, museums and theatres preserve national identity, attract tourists and improve wellbeing, so a modest budget is a worthwhile investment.
+m: In conclusion, a balanced approach is best, with essential services receiving the largest share.
+@task2 language_two | two-part question | Losing languages
+q: Many languages are disappearing as English becomes more widely used. Why is this happening, and what can be done to protect minority languages?
+o: Introduction.
+o: Reasons: jobs, education, media, migration.
+o: Solutions: teaching in schools, digital content, community support.
+o: Conclusion.
+m: Thousands of languages are at risk of extinction. This essay will explain why and suggest ways to protect them.
+m: Parents often encourage children to learn English because it offers better jobs and education. In addition, films, the internet and migration reduce the use of small local languages.
+m: Governments can protect them by teaching them in schools, supporting books and apps in those languages and encouraging families to speak them at home.
+m: In conclusion, with active support, minority languages can survive alongside English.
+@task2 exercise_opinion | opinion (agree/disagree) | Sport at school
+q: Some people think that schools should make physical education compulsory, while others believe students should be free to choose. To what extent do you agree or disagree?
+o: Introduction.
+o: Reasons for compulsory PE: health, teamwork.
+o: Reasons for choice: motivation, different interests.
+o: Conclusion.
+m: There is a debate about whether sport should be compulsory at school. I strongly believe that it should be, because the benefits are far greater than the drawbacks.
+m: Regular exercise improves health and concentration, and team games teach cooperation and discipline. Many children would not exercise at all if they were not obliged to.
+m: Some argue that students should be free to choose, since they may dislike certain sports. However, schools can offer a wide variety of activities so that everyone finds something suitable.
+m: In conclusion, compulsory physical education is a sensible policy.
+@links Adding | Moreover;Furthermore;In addition;Besides;What is more
+@links Contrasting | However;Nevertheless;On the other hand;In contrast;Whereas;Although
+@links Cause and result | Therefore;As a result;Consequently;Thus;Hence;For this reason
+@links Giving examples | For example;For instance;Such as;In particular;To illustrate
+@links Sequencing | Firstly;Secondly;Finally;Subsequently;Afterwards;Meanwhile
+@links Concluding | In conclusion;To sum up;Overall;All things considered;On balance
+@links Giving an opinion | In my view;I firmly believe;From my perspective;It seems to me that
+@links Describing trends | rose sharply;fell gradually;remained stable;peaked at;fluctuated;levelled off
+@links Comparing figures | twice as high as;slightly lower than;by far the largest;the second most popular
+@upgrade Many people like cars. | A large number of people prefer to travel by car. | Use more precise vocabulary instead of simple verbs.
+@upgrade Pollution is very bad. | Pollution has serious consequences for public health. | Replace 'very bad' with a specific, formal phrase.
+@upgrade I think children use phones too much. | In my opinion, children spend an excessive amount of time on mobile phones. | Use a formal opinion phrase and a precise quantifier.
+@upgrade There are a lot of cars, so there is a lot of traffic. | The large number of cars has led to severe traffic congestion. | Avoid repeating 'a lot of'; use nominalisation.
+@upgrade Computers help students a lot. | Computers offer students access to a wide range of learning resources. | Be specific rather than using 'a lot'.
+@upgrade The number of tourists went up. | The number of tourists increased significantly. | Use a precise verb plus an adverb.
+@upgrade Some people agree and some people don't. | Opinions on this issue are divided. | A concise, formal alternative.
+@upgrade Good teachers are important for kids. | Competent teachers play a crucial role in children's development. | Use stronger adjectives and verbs.
+@upgrade Many jobs are lost because of machines. | Automation has resulted in widespread job losses. | Use a precise noun and formal phrase.
+@upgrade People get stressed because they work a lot. | Excessive working hours are a major cause of stress. | Use nominal phrases.
+@upgrade It is bad for health to eat junk food. | Consuming junk food regularly is detrimental to health. | Use a gerund subject and formal adjective.
+@upgrade Governments should do something about it. | Governments should take effective measures to address this issue. | Use collocations: take measures, address an issue.
+@upgrade In the end, I think it is good. | In conclusion, I believe the advantages outweigh the disadvantages. | Use a standard conclusion structure.
+@upgrade Young people like to use social media. | Young people are increasingly drawn to social media platforms. | Use a more academic structure.
+@upgrade The graph goes up and down. | The figure fluctuated over the period. | Use a task-1 verb.
+@upgrade It rose from 10 to 50 very fast. | It rose dramatically from 10 to 50. | Replace 'very fast' with a suitable adverb.
+@upgrade There is a problem with traffic in cities. | Traffic congestion is a major problem in urban areas. | Use a nominal phrase and 'urban areas'.
+@upgrade People live longer now than before. | Life expectancy has risen considerably in recent decades. | Use academic vocabulary.
+@upgrade Many students can't get jobs after they finish university. | Many graduates struggle to find employment. | Use concise academic vocabulary.
+@upgrade Another good point is that it saves money. | Another advantage is that it reduces costs. | Be formal and precise.

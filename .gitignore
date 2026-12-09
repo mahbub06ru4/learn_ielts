@@ -1,0 +1,5 @@
+node_modules
+apps/ielts/dist
+.DS_Store
+EnglishBooster/build
+EnglishBooster/.dart_tool

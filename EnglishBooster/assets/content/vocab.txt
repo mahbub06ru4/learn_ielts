@@ -1,0 +1,369 @@
+# word|pos|level|topic|meaning|bangla|example|synonyms
+# Levels follow the CEFR (Cambridge English Scale). Topics follow common IELTS themes.
+# ---------------------------------------------------------------- A1 / A2
+neighbour|n|A1|daily|a person who lives near you|প্রতিবেশী|My neighbour is very friendly.|
+breakfast|n|A1|daily|the first meal of the day|সকালের নাস্তা|I have breakfast at seven o'clock.|
+journey|n|A2|travel|a trip from one place to another|যাত্রা, ভ্রমণ|The journey to Sylhet takes five hours.|trip;voyage
+luggage|n|A2|travel|bags and cases that you take when you travel|মালপত্র|Please put your luggage on the belt.|baggage
+passport|n|A1|travel|an official document that you show when you travel abroad|পাসপোর্ট|Don't forget your passport at the airport.|
+ticket|n|A1|travel|a piece of paper that shows you have paid for a journey|টিকিট|I bought two tickets for the evening train.|
+reservation|n|A2|travel|an arrangement to keep a room or table for you|আগাম বুকিং|I made a reservation for four people.|booking
+delay|n|A2|travel|a time when something happens later than planned|বিলম্ব|There was a long delay at the airport.|
+delay|v|A2|travel|to make something happen later|দেরি করা|Heavy rain delayed the flight.|postpone
+cheap|adj|A1|money|not costing much money|সস্তা|This shirt is very cheap.|inexpensive
+expensive|adj|A1|money|costing a lot of money|দামি|That phone is too expensive for me.|costly
+discount|n|A2|money|a reduction in the usual price|ছাড়, ডিসকাউন্ট|The shop gives a ten per cent discount to students.|reduction
+receipt|n|A2|money|a paper that shows you have paid for something|রসিদ|Keep the receipt in case you need to return it.|
+borrow|v|A2|money|to take something and give it back later|ধার নেওয়া|Can I borrow your pen, please?|
+lend|v|A2|money|to give something to someone for a short time|ধার দেওয়া|She lent me her umbrella.|
+salary|n|A2|work|money you get every month for your job|বেতন|His salary is paid on the last day of the month.|wage;pay
+colleague|n|A2|work|a person you work with|সহকর্মী|My colleagues organised a farewell party.|co-worker
+interview|n|A2|work|a formal meeting to decide if you will get a job|সাক্ষাৎকার|I have a job interview tomorrow morning.|
+experience|n|A2|work|knowledge and skill gained from doing something|অভিজ্ঞতা|She has five years of teaching experience.|
+manager|n|A2|work|a person who is in charge of a business or team|ব্যবস্থাপক|The manager called a short meeting.|supervisor
+deadline|n|A2|work|the latest time by which something must be done|শেষ সময়সীমা|The deadline for the report is Friday.|
+temperature|n|A2|health|how hot or cold something is|তাপমাত্রা|The temperature fell below ten degrees.|
+medicine|n|A2|health|a substance you take to treat illness|ওষুধ|Take this medicine twice a day.|
+headache|n|A1|health|a pain in your head|মাথাব্যথা|I have a terrible headache.|
+exercise|n|A2|health|physical activity that keeps you healthy|ব্যায়াম|Regular exercise keeps your heart strong.|
+healthy|adj|A1|health|good for your body, or not ill|স্বাস্থ্যকর, সুস্থ|Fruit and vegetables are healthy food.|fit
+dangerous|adj|A2|daily|likely to cause harm|বিপজ্জনক|It is dangerous to cross the road here.|risky
+comfortable|adj|A2|daily|giving a pleasant feeling of rest|আরামদায়ক|This sofa is very comfortable.|cosy
+crowded|adj|A2|daily|full of people|ভিড়ে ভরা|The bus was too crowded to get on.|packed
+polite|adj|A2|society|having good manners|ভদ্র|He is always polite to older people.|courteous
+forget|v|A1|daily|to be unable to remember|ভুলে যাওয়া|I forgot my password again.|
+remember|v|A1|daily|to keep something in your mind|মনে রাখা|Remember to lock the door.|
+invite|v|A2|society|to ask someone to come to an event|আমন্ত্রণ জানানো|They invited us to their wedding.|
+celebrate|v|A2|culture|to do something special for an important day|উদযাপন করা|We celebrate Eid with our families.|
+festival|n|A2|culture|a special time with public events|উৎসব|Pohela Boishakh is a famous festival in Bangladesh.|
+tradition|n|A2|culture|a custom passed down over many years|ঐতিহ্য|Wearing red and white is a tradition on that day.|custom
+weather|n|A1|daily|the daily conditions of rain, wind, sun and so on|আবহাওয়া|The weather is hot and humid today.|
+forecast|n|A2|daily|a statement about what will happen, especially weather|পূর্বাভাস|The forecast says it will rain tomorrow.|prediction
+repair|v|A2|daily|to fix something that is broken|মেরামত করা|He repaired my bicycle for free.|fix
+popular|adj|A2|society|liked by many people|জনপ্রিয়|Cricket is very popular in Bangladesh.|well-liked
+describe|v|A2|daily|to say what someone or something is like|বর্ণনা করা|Can you describe the man you saw?|
+explain|v|A2|education|to make something clear to someone|ব্যাখ্যা করা|The teacher explained the rule again.|
+subject|n|A2|education|an area of study at school|বিষয়|My favourite subject is geography.|
+exam|n|A1|education|a formal test of knowledge|পরীক্ষা|The final exam starts on Sunday.|test
+homework|n|A1|education|school work to do at home|বাড়ির কাজ|I finish my homework before dinner.|
+library|n|A1|education|a place where you can borrow books|গ্রন্থাগার|She studies in the library every evening.|
+degree|n|A2|education|a qualification from a university|ডিগ্রি|He has a degree in engineering.|
+improve|v|A2|education|to become or make something better|উন্নতি করা|I want to improve my English.|
+practise|v|A2|education|to do something again and again to get better|অনুশীলন করা|You should practise speaking every day.|
+mistake|n|A2|education|something that is wrong|ভুল|I made a spelling mistake in my essay.|error
+recycle|v|A2|environment|to treat waste so it can be used again|পুনর্ব্যবহার করা|We recycle paper and plastic bottles.|
+pollution|n|A2|environment|dirty or harmful substances in air, water or land|দূষণ|Air pollution is a serious problem in big cities.|
+rubbish|n|A2|environment|things you throw away|আবর্জনা|Please put your rubbish in the bin.|waste;litter
+flood|n|A2|environment|a large amount of water covering dry land|বন্যা|The flood destroyed many homes.|
+nature|n|A2|environment|plants, animals and the natural world|প্রকৃতি|I love walking in nature.|
+energy|n|A2|environment|power from electricity, gas, sun and so on|শক্তি, জ্বালানি|Solar panels produce clean energy.|power
+website|n|A1|technology|a place on the internet with information|ওয়েবসাইট|You can find the timetable on their website.|
+download|v|A2|technology|to copy a file from the internet to your device|ডাউনলোড করা|I downloaded the app yesterday.|
+password|n|A2|technology|a secret word that lets you use an account|পাসওয়ার্ড|Never share your password with anyone.|
+screen|n|A2|technology|the flat part of a phone or computer that shows pictures|পর্দা|My phone screen is cracked.|
+battery|n|A2|technology|a device that stores electricity|ব্যাটারি|The battery of my laptop is almost empty.|
+message|n|A1|technology|a written or spoken piece of information sent to someone|বার্তা|I sent her a message on WhatsApp.|
+# ---------------------------------------------------------------- B1
+achieve|v|B1|education|to succeed in getting something after effort|অর্জন করা|She worked hard to achieve her goal.|accomplish;attain
+benefit|n|B1|society|a good effect or advantage|সুবিধা, উপকার|Regular reading has many benefits.|advantage
+benefit|v|B1|society|to be helped by something|উপকৃত হওয়া|Children benefit from learning a second language.|gain
+challenge|n|B1|work|something difficult that tests your ability|চ্যালেঞ্জ|Moving to a new country is a big challenge.|
+career|n|B1|work|the series of jobs a person has in their working life|কর্মজীবন|She wants a career in medicine.|profession
+employ|v|B1|work|to give someone a job and pay them|নিয়োগ দেওয়া|The factory employs about two hundred people.|hire
+unemployment|n|B1|work|the situation of having no job|বেকারত্ব|Youth unemployment is rising.|
+opportunity|n|B1|work|a chance to do something good|সুযোগ|This job is a great opportunity for young graduates.|chance
+require|v|B1|work|to need something; to make something necessary|প্রয়োজন হওয়া|The course requires a good level of English.|need
+responsible|adj|B1|work|having a duty to deal with something|দায়িত্বশীল|Who is responsible for this project?|accountable
+schedule|n|B1|work|a plan of times when things will happen|সময়সূচি|I have a very busy schedule this week.|timetable
+resign|v|B1|work|to officially leave your job|পদত্যাগ করা|He resigned after ten years at the bank.|quit
+apply|v|B1|work|to ask formally for a job or place|আবেদন করা|I applied for a scholarship in Japan.|
+qualification|n|B1|education|an exam or course you have passed|যোগ্যতা|You need a teaching qualification for this job.|
+research|n|B1|education|careful study to find new information|গবেষণা|Scientists are doing research on a new vaccine.|study
+scholarship|n|B1|education|money given to a student to pay for study|বৃত্তি|She won a scholarship to study in Canada.|
+graduate|v|B1|education|to complete a university degree|স্নাতক হওয়া|He graduated from Dhaka University in 2022.|
+compulsory|adj|B1|education|something you must do by law or rule|বাধ্যতামূলক|Primary education is compulsory in many countries.|obligatory
+curriculum|n|B1|education|the subjects taught in a school or course|পাঠ্যক্রম|The new curriculum includes computer science.|syllabus
+pupil|n|B1|education|a child who goes to school|শিক্ষার্থী|There are thirty pupils in my daughter's class.|student
+campaign|n|B1|society|a planned set of activities to achieve a goal|প্রচারাভিযান|A campaign to keep the city clean has started.|
+community|n|B1|society|the people who live in the same area|সম্প্রদায়|The local community built a new park.|
+population|n|B1|society|the number of people living in a place|জনসংখ্যা|Bangladesh has a large population.|
+poverty|n|B1|society|the state of being very poor|দারিদ্র্য|The government is trying to reduce poverty.|
+crime|n|B1|society|an action that is against the law|অপরাধ|Street crime has fallen in this area.|
+volunteer|n|B1|society|a person who works without pay|স্বেচ্ছাসেবক|Volunteers helped to clean the beach.|
+volunteer|v|B1|society|to offer to do something without being paid|স্বেচ্ছায় কাজ করা|She volunteers at a children's hospital.|
+generation|n|B1|society|all people born at about the same time|প্রজন্ম|Young people today are the digital generation.|
+affect|v|B1|environment|to change or influence something|প্রভাবিত করা|Smoking affects your health.|influence
+consequence|n|B1|environment|a result of an action|পরিণতি|Floods are one consequence of climate change.|result;outcome
+damage|n|B1|environment|harm done to something|ক্ষতি|The storm caused serious damage to the crops.|harm
+damage|v|B1|environment|to harm or spoil something|ক্ষতি করা|Plastic damages the ocean.|harm
+protect|v|B1|environment|to keep something safe from harm|রক্ষা করা|We must protect endangered animals.|defend;safeguard
+resource|n|B1|environment|a useful supply, such as water or oil|সম্পদ|Water is a precious natural resource.|
+wildlife|n|B1|environment|wild animals and plants|বন্যপ্রাণী|The national park is rich in wildlife.|
+global|adj|B1|environment|affecting the whole world|বৈশ্বিক|Global warming is a worldwide problem.|worldwide
+disease|n|B1|health|an illness of the body|রোগ|Heart disease is one of the biggest killers.|illness
+infection|n|B1|health|an illness caused by germs|সংক্রমণ|Wash your hands to avoid infection.|
+diet|n|B1|health|the food you usually eat|খাদ্যাভ্যাস|A balanced diet includes fruit and vegetables.|
+stress|n|B1|health|worry that makes you feel tired and tense|মানসিক চাপ|Exams can cause a lot of stress.|pressure
+recover|v|B1|health|to become healthy again|সুস্থ হয়ে ওঠা|He is recovering well after the operation.|get better
+patient|n|B1|health|a person who is receiving medical care|রোগী|The doctor saw twenty patients today.|
+obesity|n|B1|health|the state of being very overweight|স্থূলতা|Obesity is linked to fast food and lack of exercise.|
+vaccine|n|B1|health|a medicine that protects you from a disease|টিকা|Children receive a vaccine against measles.|
+access|n|B1|technology|the ability to use or enter something|প্রবেশাধিকার|Many villages now have access to the internet.|
+device|n|B1|technology|a small machine made for a purpose|যন্ত্র|Phones and tablets are electronic devices.|
+invent|v|B1|technology|to create something new for the first time|আবিষ্কার করা|Who invented the telephone?|create
+software|n|B1|technology|programs that run on a computer|সফটওয়্যার|You need to update the software on your phone.|
+online|adj|B1|technology|connected to or done on the internet|অনলাইন|Online shopping has become very popular.|
+virus|n|B1|technology|a harmful program that damages a computer|ভাইরাস|My laptop caught a virus last week.|
+privacy|n|B1|technology|the right to keep your personal information secret|গোপনীয়তা|Social media can put your privacy at risk.|
+accommodation|n|B1|travel|a place to stay when you travel|থাকার ব্যবস্থা|The price includes accommodation and breakfast.|
+destination|n|B1|travel|the place where someone is going|গন্তব্য|Cox's Bazar is a popular tourist destination.|
+tourist|n|B1|travel|a person who visits a place for pleasure|পর্যটক|Thousands of tourists visit the beach every year.|
+abroad|adv|B1|travel|in or to a foreign country|বিদেশে|She studied abroad for two years.|overseas
+sightseeing|n|B1|travel|visiting famous places as a tourist|দর্শনীয় স্থান ভ্রমণ|We spent the day sightseeing in Dhaka.|
+currency|n|B1|money|the money used in a country|মুদ্রা|The currency of Bangladesh is the taka.|
+budget|n|B1|money|a plan for how to spend money|বাজেট|We have a small budget for the trip.|
+income|n|B1|money|money that a person earns|আয়|Their monthly income is quite low.|earnings
+expense|n|B1|money|money that you spend on something|খরচ|Rent is our biggest monthly expense.|cost
+afford|v|B1|money|to have enough money to buy something|সামর্থ্য থাকা|I can't afford a new car.|
+save|v|B1|money|to keep money for the future|সঞ্চয় করা|He saves a little money every month.|
+loan|n|B1|money|money you borrow and must pay back|ঋণ|She took out a loan to start a business.|
+advertise|v|B1|media|to tell the public about a product|বিজ্ঞাপন দেওয়া|Companies advertise on TV and social media.|
+journalist|n|B1|media|a person who writes news reports|সাংবাদিক|The journalist interviewed the minister.|reporter
+headline|n|B1|media|the title of a news story|শিরোনাম|The headline caught everyone's attention.|
+broadcast|v|B1|media|to send out a programme on TV or radio|সম্প্রচার করা|The match will be broadcast live.|
+influence|n|B1|media|the power to change how people think or act|প্রভাব|Celebrities have a strong influence on teenagers.|
+audience|n|B1|media|the people who watch or listen to something|দর্শক, শ্রোতা|The audience clapped for a long time.|
+entertainment|n|B1|media|films, music and shows that people enjoy|বিনোদন|Streaming has changed the entertainment industry.|
+curious|adj|B1|emotions|wanting to know about something|কৌতূহলী|Children are naturally curious.|
+confident|adj|B1|emotions|sure of your own abilities|আত্মবিশ্বাসী|I feel confident about the speaking test.|self-assured
+anxious|adj|B1|emotions|worried and nervous|উদ্বিগ্ন|She felt anxious before the interview.|nervous;worried
+disappointed|adj|B1|emotions|sad because something was not as good as hoped|হতাশ|He was disappointed with his exam result.|let down
+embarrassed|adj|B1|emotions|feeling shy or ashamed in front of others|বিব্রত|I felt embarrassed when I forgot his name.|
+grateful|adj|B1|emotions|feeling thanks for something|কৃতজ্ঞ|I am grateful for your help.|thankful
+determined|adj|B1|emotions|having decided firmly to do something|দৃঢ়প্রতিজ্ঞ|She is determined to pass the exam.|resolute
+reliable|adj|B1|society|able to be trusted|নির্ভরযোগ্য|He is a reliable friend who always keeps his word.|dependable
+generous|adj|B1|society|happy to give money or time to others|উদার|A generous man paid for the whole class trip.|
+honest|adj|B1|society|always telling the truth|সৎ|Please be honest with me.|truthful
+ambitious|adj|B1|work|having a strong wish to succeed|উচ্চাকাঙ্ক্ষী|He is an ambitious young engineer.|
+creative|adj|B1|work|good at thinking of new ideas|সৃজনশীল|She has a creative way of solving problems.|imaginative
+efficient|adj|B1|work|working well without wasting time or effort|দক্ষ|The new system is fast and efficient.|
+flexible|adj|B1|work|able to change easily|নমনীয়|I prefer flexible working hours.|adaptable
+essential|adj|B1|daily|absolutely necessary|অপরিহার্য|Water is essential for life.|vital;necessary
+# ---------------------------------------------------------------- B2
+accelerate|v|B2|technology|to make something happen faster|ত্বরান্বিত করা|Technology has accelerated the pace of change.|speed up
+adapt|v|B2|society|to change to suit a new situation|খাপ খাইয়ে নেওয়া|Immigrants must adapt to a new culture.|adjust
+advocate|v|B2|society|to publicly support a plan or idea|সমর্থন করা|Many experts advocate a sugar tax.|support;promote
+allocate|v|B2|money|to give something officially for a purpose|বরাদ্দ করা|The government allocated funds for new schools.|assign
+analyse|v|B2|education|to study something in detail|বিশ্লেষণ করা|Students must analyse the data carefully.|examine
+assume|v|B2|education|to accept something as true without proof|ধরে নেওয়া|Don't assume that everyone agrees with you.|presume
+bias|n|B2|media|an unfair preference for one side|পক্ষপাত|The newspaper was accused of political bias.|prejudice
+capacity|n|B2|environment|the largest amount that something can hold|ধারণক্ষমতা|The stadium has a capacity of fifty thousand.|
+collapse|v|B2|society|to fall down or suddenly fail|ভেঙে পড়া|The bridge collapsed after the flood.|fail
+commit|v|B2|work|to promise to give time or effort to something|প্রতিশ্রুতিবদ্ধ হওয়া|She is committed to her career.|dedicate
+conserve|v|B2|environment|to protect something from loss or damage|সংরক্ষণ করা|We must conserve water in summer.|preserve
+considerable|adj|B2|money|fairly large in amount or importance|যথেষ্ট|The project needs a considerable amount of money.|substantial
+constant|adj|B2|daily|happening all the time without stopping|অবিরাম|The constant noise kept me awake.|continuous
+contribute|v|B2|society|to give something to help a shared purpose|অবদান রাখা|Everyone should contribute to the community.|
+controversial|adj|B2|society|causing a lot of public argument|বিতর্কিত|Animal testing is a controversial subject.|disputed
+convince|v|B2|society|to make someone believe something|বিশ্বাস করানো|He convinced me to apply for the job.|persuade
+cope|v|B2|health|to deal successfully with a difficult situation|সামলে নেওয়া|How do you cope with exam stress?|manage
+decline|v|B2|society|to become smaller or worse|হ্রাস পাওয়া|The number of visitors declined last year.|decrease;fall
+demonstrate|v|B2|education|to show clearly that something is true|প্রদর্শন করা|The experiment demonstrates how plants grow.|show
+deteriorate|v|B2|health|to become worse|অবনতি হওয়া|His health deteriorated during the winter.|worsen
+diverse|adj|B2|culture|made up of many different types|বৈচিত্র্যময়|Dhaka is a diverse and lively city.|varied
+dominate|v|B2|society|to have the most power or influence|প্রভাব বিস্তার করা|Big companies dominate the market.|control
+emerge|v|B2|society|to appear or become known|উঠে আসা|New technologies emerge every year.|appear
+enhance|v|B2|education|to make something better|বৃদ্ধি করা|Reading enhances your vocabulary.|improve;boost
+enormous|adj|B2|daily|very large|বিশাল|An enormous crowd gathered outside.|huge;vast
+establish|v|B2|work|to start an organisation or system|প্রতিষ্ঠা করা|The school was established in 1965.|found;set up
+estimate|v|B2|money|to guess the size or cost of something|আনুমানিক হিসাব করা|They estimate that the repairs will cost fifty thousand taka.|
+evidence|n|B2|science|facts that show something is true|প্রমাণ|There is strong evidence that exercise reduces stress.|proof
+exceed|v|B2|work|to be more than a number or limit|ছাড়িয়ে যাওয়া|Sales exceeded our expectations.|surpass
+expand|v|B2|work|to become larger|সম্প্রসারিত হওয়া|The company plans to expand into Asia.|grow
+exploit|v|B2|environment|to use something fully, sometimes unfairly|কাজে লাগানো, শোষণ করা|Some firms exploit cheap labour.|
+fluctuate|v|B2|money|to change often, up and down|ওঠানামা করা|Oil prices fluctuate from month to month.|vary
+fundamental|adj|B2|education|forming the base of something|মৌলিক|Honesty is a fundamental value.|basic;essential
+gap|n|B2|society|a big difference between two things|ব্যবধান|There is a wide gap between rich and poor.|
+hence|adv|B2|education|for this reason|সুতরাং|Prices rose; hence fewer people bought cars.|therefore
+impact|n|B2|society|a strong effect on something|প্রভাব|Social media has a huge impact on teenagers.|effect
+implement|v|B2|work|to put a plan into action|বাস্তবায়ন করা|The school will implement the new rules in May.|carry out
+incentive|n|B2|work|something that encourages you to act|প্রণোদনা|A bonus is a good incentive to work harder.|motivation
+indicate|v|B2|science|to show or point to something|ইঙ্গিত দেওয়া|Research indicates that sleep improves memory.|suggest
+inevitable|adj|B2|society|certain to happen and impossible to avoid|অনিবার্য|Change is inevitable in a growing city.|unavoidable
+infrastructure|n|B2|society|basic systems such as roads and power|অবকাঠামো|Better infrastructure helps the economy grow.|
+inhabitant|n|B2|society|a person who lives in a place|বাসিন্দা|The island has about a thousand inhabitants.|resident
+innovation|n|B2|technology|a new idea, method or device|উদ্ভাবন|Innovation is the key to business success.|
+intensive|adj|B2|education|involving a lot of effort in a short time|নিবিড়|She took an intensive course in French.|
+interpret|v|B2|education|to explain the meaning of something|ব্যাখ্যা করা|The graph can be interpreted in different ways.|
+isolate|v|B2|health|to keep someone or something apart from others|বিচ্ছিন্ন করা|Patients with the virus were isolated.|separate
+maintain|v|B2|daily|to keep something in good condition|বজায় রাখা|It is hard to maintain a healthy lifestyle.|keep
+mental|adj|B2|health|connected with the mind|মানসিক|Exercise is good for mental health.|
+migrate|v|B2|society|to move to another place to live or work|অভিবাসন করা|Many people migrate from villages to cities.|
+minimise|v|B2|environment|to make something as small as possible|ন্যূনতম করা|We should minimise plastic waste.|reduce
+motivate|v|B2|work|to make someone want to do something|অনুপ্রাণিত করা|A good teacher motivates students to learn.|inspire
+negotiate|v|B2|work|to discuss something to reach an agreement|আলোচনা করে সমঝোতায় আসা|The unions negotiated a pay rise.|
+obstacle|n|B2|work|something that makes progress difficult|বাধা|Lack of money is the main obstacle to study.|barrier
+obtain|v|B2|education|to get something|অর্জন করা, পাওয়া|You can obtain a visa online.|get;acquire
+outcome|n|B2|science|the result of an action or process|ফলাফল|We are waiting for the outcome of the test.|result
+participate|v|B2|society|to take part in an activity|অংশগ্রহণ করা|All students must participate in the discussion.|take part
+predict|v|B2|science|to say what will happen in the future|ভবিষ্যদ্বাণী করা|Scientists predict more extreme weather.|forecast
+priority|n|B2|work|something that is more important than others|অগ্রাধিকার|Safety is our first priority.|
+proportion|n|B2|science|a part of a whole|অনুপাত|A large proportion of students study abroad.|share
+reluctant|adj|B2|emotions|not wanting to do something|অনিচ্ছুক|He was reluctant to speak in public.|unwilling
+reside|v|B2|society|to live in a place|বসবাস করা|She resides in London with her family.|live
+restrict|v|B2|society|to limit something|সীমিত করা|The law restricts the use of plastic bags.|limit
+reveal|v|B2|media|to make something known|প্রকাশ করা|The survey revealed some surprising results.|disclose
+significant|adj|B2|science|large or important enough to notice|উল্লেখযোগ্য|There was a significant rise in temperature.|considerable
+sufficient|adj|B2|daily|as much as you need|পর্যাপ্ত|Do we have sufficient food for everyone?|enough;adequate
+sustain|v|B2|environment|to keep something going over time|টিকিয়ে রাখা|The land cannot sustain so many people.|support
+tackle|v|B2|society|to try to deal with a problem|মোকাবিলা করা|The government is tackling pollution.|address
+tend|v|B2|daily|to usually do something|প্রবণতা থাকা|Young people tend to use social media more.|
+trigger|v|B2|science|to cause something to start|সূচনা করা|Dust can trigger an asthma attack.|cause
+undergo|v|B2|health|to experience something difficult or unpleasant|মধ্য দিয়ে যাওয়া|She underwent an operation last year.|
+urban|adj|B2|society|connected with a town or city|শহুরে|Urban areas are growing quickly.|
+vulnerable|adj|B2|society|easily harmed or hurt|ঝুঁকিপূর্ণ|Children and the elderly are vulnerable.|
+widespread|adj|B2|society|found over a large area|ব্যাপক|There is widespread concern about pollution.|
+withdraw|v|B2|money|to take money out of a bank account|তুলে নেওয়া|I withdrew five thousand taka from the ATM.|
+deforestation|n|B2|environment|the cutting down of large areas of forest|বন উজাড়|Deforestation destroys the homes of many animals.|
+renewable|adj|B2|environment|able to be replaced naturally, like wind or sun|নবায়নযোগ্য|Wind is a renewable source of energy.|
+emission|n|B2|environment|gas or other substance sent into the air|নির্গমন|Cars produce harmful emissions.|
+habitat|n|B2|environment|the natural home of an animal or plant|আবাসস্থল|Tigers are losing their natural habitat.|
+drought|n|B2|environment|a long period with very little rain|খরা|The drought ruined the rice crop.|
+sustainable|adj|B2|environment|able to continue without harming the environment|টেকসই|Sustainable farming protects the soil.|
+legislation|n|B2|society|laws made by a government|আইন প্রণয়ন|New legislation protects workers' rights.|
+tuition|n|B2|education|teaching, or the money paid for it|পাঠদান, টিউশন ফি|University tuition fees have increased.|
+lecture|n|B2|education|a talk given to teach a subject|বক্তৃতা|The lecture on climate change was fascinating.|
+thesis|n|B2|education|a long piece of writing for a university degree|অভিসন্দর্ভ|He is writing his thesis on renewable energy.|dissertation
+distraction|n|B2|education|something that stops you from paying attention|মনোযোগ নষ্টকারী বিষয়|Phones are a major distraction in class.|
+# ---------------------------------------------------------------- C1
+acknowledge|v|C1|society|to accept that something is true or exists|স্বীকার করা|Experts acknowledge that the problem is complex.|admit;recognise
+ambiguous|adj|C1|education|having more than one possible meaning|দ্ব্যর্থক|The question was ambiguous, so many students lost marks.|unclear
+arbitrary|adj|C1|society|based on chance rather than reason|খেয়ালখুশিমতো|The decision seemed arbitrary and unfair.|random
+articulate|adj|C1|education|able to express ideas clearly|সুস্পষ্টভাবে মত প্রকাশে সক্ষম|She is an articulate speaker.|eloquent
+coherent|adj|C1|education|logical and easy to follow|সুসংগত|The essay needs a more coherent structure.|logical
+compensate|v|C1|money|to give money for loss or harm|ক্ষতিপূরণ দেওয়া|The airline compensated passengers for the delay.|
+comprehensive|adj|C1|education|including everything that is needed|সর্বাঙ্গীণ|The report gives a comprehensive review of the issue.|thorough
+consensus|n|C1|society|general agreement among a group|ঐকমত্য|There is no consensus on how to reduce traffic.|agreement
+constraint|n|C1|work|something that limits what you can do|সীমাবদ্ধতা|Lack of time is a major constraint.|limitation
+controversy|n|C1|media|public disagreement about something|বিতর্ক|The new law caused great controversy.|dispute
+correlation|n|C1|science|a connection between two things|পারস্পরিক সম্পর্ক|There is a correlation between study time and results.|link
+crucial|adj|C1|work|extremely important|অত্যন্ত গুরুত্বপূর্ণ|Teamwork is crucial for success.|vital;critical
+detrimental|adj|C1|health|causing harm|ক্ষতিকর|Lack of sleep is detrimental to your health.|harmful
+dilemma|n|C1|society|a situation with two hard choices|উভয়সংকট|She faced a dilemma between family and career.|
+discrepancy|n|C1|science|a difference between things that should be the same|অসঙ্গতি|There is a discrepancy between the two reports.|inconsistency
+elaborate|v|C1|education|to give more detail about something|বিস্তারিত বলা|Could you elaborate on your second point?|expand
+eradicate|v|C1|health|to destroy something completely|সম্পূর্ণ নির্মূল করা|Polio has almost been eradicated.|eliminate
+exacerbate|v|C1|environment|to make a problem worse|আরও খারাপ করা|Traffic exacerbates air pollution.|aggravate
+feasible|adj|C1|work|possible to do|সম্ভবপর|Is it feasible to finish the project by May?|viable
+implication|n|C1|society|a possible effect or result|তাৎপর্য|The findings have serious implications for health.|
+inherent|adj|C1|science|existing as a natural part of something|সহজাত|There are risks inherent in any investment.|intrinsic
+integrate|v|C1|society|to combine or become part of a group|একীভূত করা|Schools help immigrant children integrate.|
+mitigate|v|C1|environment|to make something less severe|প্রশমিত করা|Trees help to mitigate the effects of heat.|reduce
+nevertheless|adv|C1|education|in spite of that|তবুও|It was hard; nevertheless, she finished the race.|nonetheless
+notion|n|C1|education|an idea or belief|ধারণা|The notion that money brings happiness is debated.|concept
+obsolete|adj|C1|technology|no longer used because something better exists|অচল, সেকেলে|Floppy disks are now obsolete.|outdated
+paradox|n|C1|society|a situation with two opposite facts that is strange but true|বিরোধাভাস|It is a paradox that we feel lonely online.|
+phenomenon|n|C1|science|an event or fact that can be observed|ঘটনা, প্রপঞ্চ|Climate change is a global phenomenon.|
+predominantly|adv|C1|society|mainly or mostly|প্রধানত|The class is predominantly female.|mainly
+prevalent|adj|C1|health|existing widely at a particular time|প্রচলিত, বহুল|Diabetes is increasingly prevalent in Asia.|widespread
+profound|adj|C1|society|very great or deep|গভীর|The internet has had a profound effect on education.|deep
+rational|adj|C1|education|based on reason and clear thought|যুক্তিসঙ্গত|Let us make a rational decision, not an emotional one.|logical
+reinforce|v|C1|education|to make something stronger|শক্তিশালী করা|Examples reinforce the main argument.|strengthen
+scrutiny|n|C1|media|careful and detailed examination|সূক্ষ্ম পরীক্ষা|The policy came under close scrutiny.|inspection
+stimulate|v|C1|education|to encourage activity or interest|উদ্দীপিত করা|Good teachers stimulate curiosity.|encourage
+subsequent|adj|C1|education|coming after something else|পরবর্তী|Subsequent studies confirmed the result.|following
+substantial|adj|C1|money|large in amount or importance|যথেষ্ট পরিমাণ|She earns a substantial income.|considerable
+superficial|adj|C1|education|only on the surface; not deep|ভাসা ভাসা|His knowledge of the topic is superficial.|shallow
+tangible|adj|C1|science|clear enough to be seen or measured|বাস্তব, স্পষ্ট|There are tangible benefits to regular exercise.|concrete
+thrive|v|C1|work|to grow and be successful|সমৃদ্ধ হওয়া|Small businesses thrive in this area.|flourish
+unprecedented|adj|C1|society|never having happened before|নজিরবিহীন|The city has seen unprecedented growth.|
+viable|adj|C1|work|able to work successfully|কার্যকর|Solar power is a viable alternative to coal.|feasible
+scepticism|n|C1|science|a doubting attitude toward claims|সংশয়|There is some scepticism about the new drug.|doubt
+mandatory|adj|C1|society|required by law or rule|বাধ্যতামূলক|Wearing a helmet is mandatory.|compulsory
+advocate|n|C1|society|a person who publicly supports an idea|প্রবক্তা|She is a strong advocate of free education.|supporter
+# ---------------------------------------------------------------- phrasal verbs
+give up|phr v|B1|phrasal|to stop doing something|ছেড়ে দেওয়া|She decided to give up smoking.|quit
+look after|phr v|A2|phrasal|to take care of someone or something|দেখাশোনা করা|He looks after his little sister.|care for
+look for|phr v|A2|phrasal|to try to find something|খোঁজা|I am looking for my keys.|search for
+find out|phr v|B1|phrasal|to discover a fact|জানতে পারা|Let's find out what time the train leaves.|discover
+turn down|phr v|B1|phrasal|to refuse an offer|প্রত্যাখ্যান করা|He turned down the job offer.|reject
+take off|phr v|A2|phrasal|when a plane leaves the ground|উড্ডয়ন করা|The plane will take off in ten minutes.|
+put off|phr v|B1|phrasal|to delay something|পিছিয়ে দেওয়া|They put off the meeting until Friday.|postpone
+carry out|phr v|B2|phrasal|to do and complete a task or plan|সম্পন্ন করা|Scientists carried out the experiment last year.|perform
+set up|phr v|B1|phrasal|to start a business or organisation|প্রতিষ্ঠা করা|She set up a small company in 2019.|establish
+come up with|phr v|B2|phrasal|to think of an idea or plan|উদ্ভাবন করা|We need to come up with a better solution.|invent
+get along with|phr v|B1|phrasal|to have a good relationship with someone|মানিয়ে চলা|I get along with my colleagues.|
+break down|phr v|B1|phrasal|to stop working (a machine)|বিকল হওয়া|Our car broke down on the highway.|
+bring up|phr v|B2|phrasal|to raise a child or mention a topic|লালনপালন করা|She was brought up by her grandparents.|raise
+cut down on|phr v|B2|phrasal|to reduce the amount of something|কমিয়ে আনা|You should cut down on sugar.|reduce
+deal with|phr v|B1|phrasal|to take action to solve a problem|মোকাবিলা করা|The manager must deal with the complaint.|handle
+end up|phr v|B1|phrasal|to finally be in a place or situation|শেষ পর্যন্ত পৌঁছানো|We ended up staying at home.|
+fill in|phr v|A2|phrasal|to complete a form|পূরণ করা|Please fill in this form.|
+go through|phr v|B2|phrasal|to experience something difficult|কষ্টকর কিছু পার করা|She went through a very hard time.|undergo
+hold on|phr v|B1|phrasal|to wait for a short time|অপেক্ষা করা|Hold on, I will check the schedule.|wait
+keep up with|phr v|B2|phrasal|to move at the same speed as someone or something|তাল মিলিয়ে চলা|It is hard to keep up with new technology.|
+make up|phr v|B2|phrasal|to invent a story or to form part of something|বানানো|He made up an excuse.|invent
+pick up|phr v|B1|phrasal|to learn a skill casually or collect someone|তুলে নেওয়া, শিখে নেওয়া|She picked up some Spanish during the trip.|
+point out|phr v|B2|phrasal|to tell someone a fact they may not know|ইঙ্গিত করা|The teacher pointed out a mistake.|indicate
+run out of|phr v|B1|phrasal|to have no more of something|ফুরিয়ে যাওয়া|We have run out of milk.|
+show up|phr v|B1|phrasal|to arrive or appear|উপস্থিত হওয়া|He didn't show up at the party.|turn up
+take up|phr v|B2|phrasal|to start a new hobby or activity|শুরু করা|He took up painting after retirement.|
+turn out|phr v|B2|phrasal|to have a particular result|পরিণত হওয়া|The meeting turned out to be useful.|
+work out|phr v|B1|phrasal|to solve a problem or to exercise|সমাধান করা|I can't work out the answer.|solve
+back up|phr v|B2|phrasal|to support a claim or make a copy of data|সমর্থন করা|You must back up your argument with facts.|support
+call off|phr v|B2|phrasal|to cancel an event|বাতিল করা|They called off the match because of rain.|cancel
+catch up|phr v|B1|phrasal|to reach the same level as others|নাগাল ধরা|I need to catch up with my homework.|
+drop out|phr v|B2|phrasal|to leave school or a course before finishing|ঝরে পড়া|He dropped out of university.|
+figure out|phr v|B2|phrasal|to understand or find a solution|বুঝে ফেলা|I can't figure out how this works.|work out
+look up to|phr v|B2|phrasal|to respect and admire someone|শ্রদ্ধা করা|Children look up to their teachers.|admire
+look forward to|phr v|A2|phrasal|to feel excited about a future event|অপেক্ষায় থাকা|I look forward to meeting you.|
+put up with|phr v|B2|phrasal|to tolerate something unpleasant|সহ্য করা|I can't put up with the noise.|tolerate
+run into|phr v|B2|phrasal|to meet someone by chance|হঠাৎ দেখা হওয়া|I ran into an old friend yesterday.|
+sort out|phr v|B2|phrasal|to solve a problem or organise something|গুছিয়ে নেওয়া|We need to sort out this misunderstanding.|resolve
+take after|phr v|B2|phrasal|to look or behave like an older relative|সাদৃশ্য থাকা|She takes after her mother.|
+# ---------------------------------------------------------------- idioms
+a piece of cake|idiom|B1|idioms|something very easy|খুব সহজ কাজ|The exam was a piece of cake.|easy
+break the ice|idiom|B2|idioms|to make people feel relaxed at a first meeting|আড়ষ্টতা কাটানো|He told a joke to break the ice.|
+hit the books|idiom|B2|idioms|to study hard|পড়াশোনায় মন দেওয়া|I must hit the books before the exam.|
+under the weather|idiom|B2|idioms|slightly ill|অসুস্থ বোধ করা|I'm feeling under the weather today.|unwell
+once in a blue moon|idiom|B2|idioms|very rarely|কালে-ভদ্রে|We eat out once in a blue moon.|rarely
+the best of both worlds|idiom|B2|idioms|an ideal situation with the advantages of two things|দুই দিকের সুবিধা|Working part-time gives me the best of both worlds.|
+on the same page|idiom|B2|idioms|in agreement or having the same understanding|একমত|Let's make sure we are on the same page.|
+burn the midnight oil|idiom|C1|idioms|to work late into the night|রাত জেগে কাজ করা|She burned the midnight oil to finish her thesis.|
+cost an arm and a leg|idiom|B2|idioms|to be very expensive|অনেক দামি হওয়া|Living in the city costs an arm and a leg.|
+get out of hand|idiom|B2|idioms|to become uncontrollable|নিয়ন্ত্রণের বাইরে যাওয়া|The situation got out of hand.|
+in the long run|idiom|B2|idioms|over a long period of time|দীর্ঘমেয়াদে|Saving money pays off in the long run.|eventually
+keep an eye on|idiom|B1|idioms|to watch carefully|নজর রাখা|Please keep an eye on my bag.|
+miss the boat|idiom|C1|idioms|to lose an opportunity|সুযোগ হারানো|If you wait too long, you'll miss the boat.|
+on the other hand|idiom|B1|idioms|used to introduce a contrasting point|অন্যদিকে|On the other hand, it is very expensive.|
+rule of thumb|idiom|C1|idioms|a general guide that is not exact|মোটামুটি নিয়ম|As a rule of thumb, study for an hour a day.|
+spill the beans|idiom|B2|idioms|to reveal a secret|গোপন কথা ফাঁস করা|Don't spill the beans about the surprise party.|
+the tip of the iceberg|idiom|C1|idioms|a small visible part of a much bigger problem|সমস্যার সামান্য অংশ|These complaints are just the tip of the iceberg.|
+turn over a new leaf|idiom|C1|idioms|to start behaving in a better way|নতুন করে শুরু করা|He turned over a new leaf after leaving prison.|
+# ---------------------------------------------------------------- collocations
+make a decision|phr|B1|collocations|to decide something|সিদ্ধান্ত নেওয়া|We need to make a decision today.|decide
+take a risk|phr|B1|collocations|to do something that may have a bad result|ঝুঁকি নেওয়া|Entrepreneurs often take risks.|
+do research|phr|B1|collocations|to study a subject carefully|গবেষণা করা|She is doing research on climate change.|
+pay attention|phr|A2|collocations|to listen or watch carefully|মনোযোগ দেওয়া|Please pay attention to the instructions.|
+make progress|phr|B1|collocations|to improve or develop|অগ্রগতি করা|You are making good progress in English.|
+raise awareness|phr|B2|collocations|to help people understand an issue|সচেতনতা বাড়ানো|The campaign aims to raise awareness of pollution.|
+play a role|phr|B2|collocations|to be involved in or have an effect on something|ভূমিকা পালন করা|Education plays a key role in development.|
+meet the deadline|phr|B2|collocations|to finish work on time|সময়সীমা রক্ষা করা|We worked hard to meet the deadline.|
+heavy traffic|phr|B1|collocations|a lot of vehicles on the road|ভারী যানজট|I was late because of heavy traffic.|
+strong opinion|phr|B1|collocations|a firmly held view|দৃঢ় মত|She has strong opinions about education.|
+break the law|phr|B1|collocations|to do something illegal|আইন ভঙ্গ করা|Drivers who break the law may lose their licence.|
+reach a conclusion|phr|B2|collocations|to decide after thinking|সিদ্ধান্তে পৌঁছানো|The committee reached a conclusion after three hours.|
+gain experience|phr|B2|collocations|to get practical knowledge|অভিজ্ঞতা অর্জন করা|Internships help students gain experience.|
+face a challenge|phr|B2|collocations|to deal with a difficult situation|চ্যালেঞ্জের মুখোমুখি হওয়া|Farmers face a challenge from changing weather.|
+come to terms with|phr|C1|collocations|to accept a difficult situation|মেনে নেওয়া|He is coming to terms with his loss.|
+# ---------------------------------------------------------------- academic words (IELTS)
+accumulate|v|C1|academic|to gradually get more and more of something|জমা হওয়া|Dust accumulates quickly in dry weather.|gather
+adequate|adj|B2|academic|enough for a particular purpose|পর্যাপ্ত|The room has adequate light.|sufficient
+assess|v|B2|academic|to judge the quality or amount of something|মূল্যায়ন করা|Teachers assess students every term.|evaluate
+contradict|v|C1|academic|to say the opposite of something|বিরোধিতা করা|The evidence contradicts his story.|deny
+dominant|adj|C1|academic|most important or powerful|প্রভাবশালী|English is the dominant language of science.|leading
+hypothesis|n|C1|academic|an idea that is proposed to explain facts|অনুমান|Scientists tested the hypothesis.|theory
+magnitude|n|C1|academic|the great size or importance of something|পরিমাণ, গুরুত্ব|Few people understood the magnitude of the problem.|scale
+persist|v|C1|academic|to continue to exist or happen|টিকে থাকা|The problem persists despite many efforts.|continue
+prohibit|v|C1|academic|to officially forbid|নিষিদ্ধ করা|Smoking is prohibited in public buildings.|ban
+trend|n|B2|academic|a general direction of change|প্রবণতা|There is a trend towards working from home.|tendency

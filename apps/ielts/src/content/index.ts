@@ -1,0 +1,21 @@
+import vocabRaw from '../../content/vocab.txt?raw';
+import grammarRaw from '../../content/grammar.txt?raw';
+import phrasesRaw from '../../content/phrases.txt?raw';
+import dialoguesRaw from '../../content/dialogues.txt?raw';
+import pronRaw from '../../content/pronunciation.txt?raw';
+import speakingRaw from '../../content/ielts_speaking.txt?raw';
+import readingRaw from '../../content/reading.txt?raw';
+import listeningRaw from '../../content/listening.txt?raw';
+import writingRaw from '../../content/writing.txt?raw';
+import * as P from './parse';
+
+export const VOCAB = P.parseVocab(vocabRaw);
+export const GRAMMAR = P.parseGrammar(grammarRaw);
+export const SITUATIONS = P.parsePhrases(phrasesRaw);
+export const DIALOGUES = P.parseDialogues(dialoguesRaw);
+export const PRON = P.parsePronunciation(pronRaw);
+export const SPEAKING = P.parseSpeaking(speakingRaw);
+export const PASSAGES = P.parseReading(readingRaw);
+export const LISTENING = P.parseListening(listeningRaw);
+export const WRITING = P.parseWriting(writingRaw);
+export * from './types';

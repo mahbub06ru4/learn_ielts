@@ -1,0 +1,373 @@
+# IELTS Speaking: Part 1 (about 4-5 minutes), Part 2 (1 min prep + 1-2 min talk), Part 3 (4-5 minutes).
+# Questions are original and written in the style of the public test format. Sample answers are model answers, not "the" answer.
+# @p1 Topic        q: question | sample answer (optional)
+# @p2 id | category | title   c: cue card sentence  s: point  a: sample paragraph  f: follow-up question
+# @p3 Topic        q: question | hint
+# @bank            category | phrase; phrase; ...
+# =================================================================== PART 1
+@p1 Hometown
+q: Where is your hometown? | I'm from Rajshahi, a city in the north-west of Bangladesh, on the bank of the Padma river. It's famous for silk and sweet mangoes.
+q: What do you like most about your hometown? | What I like most is the calm atmosphere. Compared with Dhaka it's much less crowded, and the streets are lined with trees.
+q: Is it a good place for young people to live?
+q: Has your hometown changed much in recent years?
+q: Would you like to live there in the future?
+@p1 Work or study
+q: Do you work or are you a student? | I'm currently a university student, majoring in economics. I'm in my third year, so I'm busy with assignments and group projects.
+q: Why did you choose that subject? | Mainly because I've always been interested in how money and markets work, and I think the job prospects are quite good.
+q: What do you like most about your studies?
+q: Is there anything you dislike about your job or studies?
+q: What would you like to do after you finish?
+@p1 Home and accommodation
+q: Do you live in a house or a flat? | I live in a flat on the fourth floor with my parents and younger brother. It's not very big, but it's very cosy.
+q: What is your favourite room in your home? | My favourite room is my bedroom because it's quiet and I can study and listen to music without being disturbed.
+q: Would you like to change anything about your home?
+q: How long have you lived there?
+q: What kind of home would you like to live in in the future?
+@p1 Daily routine
+q: What is your daily routine like? | I usually get up around six, have breakfast and head to university. In the evening I study for a couple of hours and then relax.
+q: Which part of the day do you like best? | The early evening. The heat has gone, the streets are lively, and I can spend time with friends.
+q: Do you prefer to plan your day or be spontaneous?
+q: Has your routine changed in the last few years?
+q: What do you usually do at weekends?
+@p1 Food and cooking
+q: What kind of food do you like most? | I'm very fond of traditional Bengali food, especially fish curry with rice. It's tasty and reminds me of home.
+q: Do you enjoy cooking? | Not really. I can cook a few simple dishes, but I prefer to leave the serious cooking to my mother.
+q: Is it common to eat out in your country?
+q: Did you eat different food when you were a child?
+q: Do you think people eat healthier food today than in the past?
+@p1 Hobbies and free time
+q: What do you do in your free time? | I enjoy reading novels and playing cricket with friends. Reading helps me relax, while cricket keeps me fit.
+q: Is there a hobby you would like to try? | Yes, photography. I've always admired good pictures, and I'd love to learn how to capture a moment properly.
+q: Do you prefer spending free time alone or with others?
+q: Did you have different hobbies as a child?
+q: How important is it to have a hobby?
+@p1 Weather and seasons
+q: What is the weather like in your country? | It's generally hot and humid, with a long monsoon season from June to September when it rains heavily.
+q: Which season do you like best? | Winter, definitely. It's cool and dry, so it's a comfortable time to go out and travel.
+q: Does the weather affect your mood?
+q: What do you usually do on a rainy day?
+q: Has the weather in your area changed in recent years?
+@p1 Transport
+q: How do you usually get to work or university? | I usually take the bus, though sometimes I share a rickshaw with friends if I'm running late.
+q: Is public transport good in your city? | It's improving, but buses are often overcrowded and traffic jams can make journeys slow.
+q: Do you prefer travelling by car, bus or train?
+q: What problems does your city have with traffic?
+q: How could transport be improved?
+@p1 Technology and phones
+q: How often do you use your mobile phone? | Quite a lot, to be honest. I use it for messages, study videos and maps, probably four or five hours a day.
+q: What do you use the internet for? | Mostly for studying and keeping in touch with friends, and sometimes for watching short videos.
+q: Do you think people spend too much time on their phones?
+q: How was life different before smartphones?
+q: Do you prefer face-to-face communication or messaging?
+@p1 Friends
+q: Do you have many friends or a few close friends? | I have a few close friends rather than lots of casual ones. I feel I can really be myself with them.
+q: How do you usually keep in touch with your friends? | We mostly use messaging apps and meet up at weekends when we're free.
+q: What do you like to do with your friends?
+q: Is it easy for you to make new friends?
+q: How important is friendship to you?
+@p1 Shopping
+q: Do you like shopping? | It depends. I enjoy buying books, but I find clothes shopping a bit tiring, especially in crowded markets.
+q: Do you prefer shopping online or in shops? | Online, mainly because it's convenient and I can compare prices, though I still visit shops for shoes.
+q: How often do you go shopping?
+q: What was the last thing you bought?
+q: Do you think shopping habits have changed?
+@p1 Reading
+q: Do you enjoy reading? | Yes, very much. I read novels in my spare time and news articles on my phone every morning.
+q: What kinds of books do you like? | Mostly detective stories and biographies. I enjoy following an interesting plot or learning about someone's life.
+q: Do you prefer paper books or e-books?
+q: Did you read a lot as a child?
+q: Do you think reading is important for children?
+@p1 Music
+q: What kind of music do you like? | I like a mix, but mostly soft pop and traditional Bangla songs. They help me relax after a long day.
+q: Do you play any musical instruments? | I used to play the harmonium when I was little, but I haven't practised for years.
+q: Do you listen to music when you study?
+q: Has your taste in music changed?
+q: Is music important in your culture?
+@p1 Sleep and health
+q: How many hours do you usually sleep? | Around seven hours on weekdays. At weekends I try to catch up and sleep a bit longer.
+q: Do you take exercise regularly? | I try to. I walk for half an hour most evenings and play football on Fridays.
+q: What do you do to stay healthy?
+q: Do you think young people today are healthier than in the past?
+q: What happens when you do not sleep well?
+@p1 Gifts and celebrations
+q: Do you like giving gifts? | Yes, I really enjoy it. Choosing something that suits the person makes me feel closer to them.
+q: What was the last gift you received? | A set of fountain pens from my uncle for my birthday. They're beautiful, and I use them for taking notes.
+q: How do people celebrate birthdays in your country?
+q: What festivals are important in your culture?
+q: Do you prefer big parties or small gatherings?
+# =================================================================== PART 2
+@p2 c_person | Person | Describe a teacher who has influenced you
+c: Describe a teacher who has influenced you.
+s: who the teacher was
+s: what subject he or she taught
+s: what he or she was like
+s: and explain how this teacher influenced you.
+a: I'd like to talk about my English teacher at secondary school, Mr Karim. He taught us from Class Eight to Class Ten, and he was one of the most inspiring people I've ever met.
+a: He was patient and always smiling, but he also expected a lot from us. Unlike other teachers, he never made us memorise answers. Instead, he encouraged us to speak, even if we made mistakes. He used songs and short stories to make lessons enjoyable.
+a: He influenced me in two ways. Firstly, he made me fall in love with English, which is why I'm preparing for IELTS today. Secondly, he taught me that effort matters more than talent. All in all, I owe a lot to him.
+f: Do you think teachers are respected in your country?
+@p2 c_place | Place | Describe a place you would like to visit
+c: Describe a place you would like to visit.
+s: where it is
+s: how you know about it
+s: what you would do there
+s: and explain why you would like to visit it.
+a: One place I'm dying to visit is Switzerland. I've seen it many times in films and on social media, and its mountains and lakes look absolutely breathtaking.
+a: If I went there, I'd travel by train through the Alps, because I've heard the views are spectacular. I'd also try hiking and, of course, taste Swiss chocolate. I'd probably stay for about two weeks.
+a: The main reason I want to go is that I've lived in a crowded city all my life, so I'm longing for fresh air and peaceful scenery. I hope I can save enough money to make it happen within the next five years.
+f: Do you think tourism always benefits a place?
+@p2 c_object | Object | Describe an object that is important to you
+c: Describe an object that is important to you.
+s: what it is
+s: how long you have had it
+s: how you use it
+s: and explain why it is important to you.
+a: The object I'd like to describe is my laptop. I bought it three years ago with money I saved from a part-time job.
+a: I use it every day for studying, writing assignments, watching lectures and sometimes for entertainment. It's not the newest model, but it has never let me down, apart from a slow battery.
+a: It's important to me because it represents my independence. I earned it myself, and it gives me access to everything I need to learn and to stay in touch with friends and family abroad.
+f: Do you think people depend too much on technology?
+@p2 c_event | Event | Describe a memorable event in your life
+c: Describe a memorable event in your life.
+s: what the event was
+s: when and where it happened
+s: who was with you
+s: and explain why it was memorable.
+a: I'd like to talk about the day I received my university admission letter. It happened in the summer of 2022, at home, while I was having breakfast with my family.
+a: My father opened the email first and shouted with joy. My mother started crying, and my younger brother ran around the house. We all hugged each other, and then we went to a restaurant to celebrate.
+a: It was memorable because I'd worked extremely hard for that moment, and seeing my parents so proud made all the stress worthwhile. I still remember every detail of that morning.
+f: How do people in your country celebrate achievements?
+@p2 c_book | Media | Describe a book that you enjoyed reading
+c: Describe a book that you enjoyed reading.
+s: what the book was
+s: what it was about
+s: why you decided to read it
+s: and explain why you enjoyed it.
+a: A book I really enjoyed is "The Alchemist" by Paulo Coelho. It's a short novel about a young shepherd who travels in search of treasure.
+a: I decided to read it because a friend recommended it to me when I was feeling uncertain about my future. I finished it in just two days, which is unusual for me.
+a: I enjoyed it because the story is simple but deeply meaningful. It taught me to follow my dreams and to pay attention to the signs around me. Whenever I feel discouraged, I think of the shepherd's journey.
+f: Do you think people read less nowadays than in the past?
+@p2 c_skill | Skill | Describe a skill you would like to learn
+c: Describe a skill you would like to learn.
+s: what the skill is
+s: how you would learn it
+s: how long it might take
+s: and explain why you want to learn it.
+a: A skill I'd really like to learn is swimming. Although I grew up near a river, I've never had proper lessons, and I'm quite nervous around deep water.
+a: I'd probably join a class at a local sports club, because learning from a qualified coach is safer than teaching myself. I guess it would take about three months of regular practice.
+a: I want to learn it mainly for safety, since floods are common where I come from, but also because swimming is a great form of exercise. It would also boost my confidence.
+f: Is it better to learn skills at school or by yourself?
+@p2 c_person2 | Person | Describe a person in your family you admire
+c: Describe a person in your family you admire.
+s: who the person is
+s: what he or she does
+s: what he or she is like
+s: and explain why you admire this person.
+a: The person I admire most in my family is my mother. She works as a primary school teacher and, at the same time, she takes care of the whole family.
+a: She is incredibly hard-working and patient. She wakes up at five every morning, prepares breakfast, and still finds time to help me with my studies. She rarely complains, even when she's exhausted.
+a: I admire her because she sacrificed so much for her children's education. Her determination has taught me that you can overcome almost any difficulty if you stay positive.
+f: How have family roles changed in your country?
+@p2 c_journey | Travel | Describe a memorable journey you made
+c: Describe a memorable journey you made.
+s: where you went
+s: how you travelled
+s: who you went with
+s: and explain why it was memorable.
+a: A journey I'll never forget is the trip to Cox's Bazar I took with my friends two years ago. We travelled by overnight bus, which took about ten hours.
+a: Although the journey was long and a bit uncomfortable, we sang songs and played games all night. When we finally reached the beach at sunrise, everyone was speechless. The sea looked golden.
+a: It was memorable mainly because of the great company and the beautiful scenery, but also because it was the first time I travelled without my family. It made me feel independent.
+f: Do you prefer travelling alone or with others?
+@p2 c_food | Food | Describe a meal you enjoyed
+c: Describe a meal you enjoyed.
+s: what you ate
+s: where you had it
+s: who you had it with
+s: and explain why you enjoyed it.
+a: I'd like to describe a special Eid lunch at my grandmother's village house. The meal included beef curry, polao, roasted chicken and a rich semolina pudding.
+a: We all sat on the floor in the courtyard, about fifteen of us, including cousins I hadn't seen for months. The food was cooked on a traditional clay stove, which gave it a wonderful smoky flavour.
+a: I enjoyed it not just because the food was delicious, but because the atmosphere was warm and joyful. It reminded me that sharing a meal is about togetherness.
+f: Do you think traditional food will disappear in the future?
+@p2 c_tech | Technology | Describe a piece of technology you find useful
+c: Describe a piece of technology you find useful.
+s: what it is
+s: how often you use it
+s: what you use it for
+s: and explain why you find it useful.
+a: A piece of technology I find incredibly useful is my smartphone, though of course it's something almost everybody uses.
+a: I use it all day, mainly for messaging, navigating with maps, translating words and watching educational videos. I even pay my bills with it.
+a: It's useful because it saves time and puts so many tools in one device. However, I try not to rely on it too much, because I sometimes catch myself scrolling for hours without a purpose.
+f: Do you think technology has made life easier or more complicated?
+@p2 c_challenge | Experience | Describe a time when you faced a difficulty
+c: Describe a time when you faced a difficulty.
+s: what the difficulty was
+s: when it happened
+s: how you dealt with it
+s: and explain how you felt about it.
+a: I'd like to talk about the time I had to give my first presentation in English at university. It was last year, in front of about forty classmates and a very strict teacher.
+a: I was terrified, because my English wasn't fluent. I dealt with it by writing short notes, practising in front of a mirror and recording myself on my phone for a week.
+a: When the day came, I was nervous at first but gradually relaxed. Afterwards, I felt really proud. It taught me that preparation is the best cure for fear.
+f: What advice would you give to someone afraid of public speaking?
+@p2 c_nature | Place | Describe a park or natural place near your home
+c: Describe a park or natural place near your home.
+s: where it is
+s: what it looks like
+s: what people do there
+s: and explain why you like it.
+a: Near my home there's a lovely lakeside park, about ten minutes' walk away. It's quite large, with tall trees, benches and a path around a small lake.
+a: In the mornings, people jog or practise yoga, while in the evenings families come to enjoy the fresh air and children play. On weekends there are often small food stalls near the entrance.
+a: I like it because it's a green oasis in the middle of a noisy city. I go there to clear my head whenever I feel stressed, and it's become my favourite spot to think.
+f: Why are parks important for cities?
+@p2 c_job | Work | Describe a job you would like to do in the future
+c: Describe a job you would like to do in the future.
+s: what the job is
+s: what you would need to do in it
+s: what qualifications you would need
+s: and explain why you would like this job.
+a: A job I'd love to do in the future is to become a doctor. I'd like to work in a public hospital and treat patients who cannot afford private care.
+a: The job would involve examining patients, diagnosing illnesses and working long hours, sometimes at night. To qualify, I'd need to complete a medical degree and several years of training.
+a: I'd like this job because I want to make a real difference in people's lives. Although it's demanding, I think the satisfaction of helping someone recover would be worth it.
+f: Why do some people change careers during their lives?
+@p2 c_habit | Habit | Describe a good habit that you have
+c: Describe a good habit that you have.
+s: what the habit is
+s: when you started it
+s: how often you do it
+s: and explain why it is good for you.
+a: A good habit I have is reading for half an hour before I go to sleep. I started it about four years ago when I noticed that scrolling on my phone made me restless at night.
+a: I do it almost every night, unless I'm extremely tired. I read whatever I'm interested in at the time, such as novels or magazines.
+a: It's good for me because it helps me relax, improves my vocabulary and I sleep better. I'd recommend it to anyone who struggles to switch off after a busy day.
+f: How can parents help children to form good habits?
+@p2 c_festival | Culture | Describe a festival in your country
+c: Describe a festival in your country.
+s: what the festival is
+s: when it takes place
+s: what people do during it
+s: and explain why it is important.
+a: I'd like to describe Pohela Boishakh, the Bengali New Year, which falls on the fourteenth of April. It's one of the biggest cultural celebrations in Bangladesh.
+a: On that day, people wear red and white clothes, enjoy a traditional breakfast of panta bhat with fried hilsa and hold colourful processions with huge masks. There are fairs, concerts and street food everywhere.
+a: It's important because it brings everyone together regardless of religion or background. It also reminds us of our Bengali identity and traditions, and I always look forward to it.
+f: Are traditional festivals changing in your country?
+@p2 c_advice | Experience | Describe some advice that someone gave you
+c: Describe some advice that someone gave you.
+s: who gave you the advice
+s: what the advice was
+s: when you received it
+s: and explain how useful it was.
+a: The advice I'd like to talk about came from my father when I was about fifteen and very worried about my exam results. He told me, "Focus on doing your best, not on being the best."
+a: I received it one evening after a disappointing test. He said it calmly while we were having tea, and he gave a few examples from his own life.
+a: It was extremely useful because it reduced my stress and changed the way I study. Instead of comparing myself with classmates, I now set personal goals, and my results have actually improved.
+f: Do you usually follow other people's advice?
+@p2 c_water | Environment | Describe an environmental problem in your area
+c: Describe an environmental problem in your area.
+s: what the problem is
+s: what causes it
+s: how it affects people
+s: and explain what could be done about it.
+a: One serious environmental problem in my city is air pollution. On many days the sky looks grey and the air smells of smoke, especially in winter.
+a: It's caused mainly by exhaust fumes from old vehicles, smoke from brick kilns and dust from construction sites. As a result, many people, particularly children, suffer from coughs and breathing problems.
+a: I think the authorities should enforce stricter rules on old vehicles and factories, and encourage people to use public transport. Planting more trees would also help in the long run.
+f: Who is more responsible for the environment, governments or individuals?
+@p2 c_friend | Person | Describe a friend you have known for a long time
+c: Describe a friend you have known for a long time.
+s: who the friend is
+s: how you met
+s: what you do together
+s: and explain why you are still friends.
+a: I'd like to talk about my best friend, Tanvir, whom I've known for over ten years. We met in primary school when we were assigned the same desk.
+a: We still meet almost every weekend. We play football, chat over tea or just walk around the city. He's very funny, and he's always honest with me, even when I don't want to hear the truth.
+a: We're still friends because we trust each other completely and support each other through difficult times. Even when we're busy, we find time to talk, and distance has never really been a problem.
+f: Why do some friendships last longer than others?
+@p2 c_gift | Object | Describe a gift you gave to someone
+c: Describe a gift you gave to someone.
+s: what the gift was
+s: who you gave it to
+s: why you chose it
+s: and explain how the person reacted.
+a: Last year I gave my grandfather a hand-held radio for his birthday. He's eighty-two and loves listening to the news and old songs.
+a: I chose it because his old radio had stopped working and he'd been missing his favourite programmes. I spent a long time comparing models until I found one with clear sound and big buttons.
+a: When he opened it, his face lit up and he hugged me for a long time. He's used it every day since, and he often tells everyone that it's the best present he has ever had.
+f: Is it better to give a practical gift or something sentimental?
+@p2 c_success | Achievement | Describe an achievement you are proud of
+c: Describe an achievement you are proud of.
+s: what you achieved
+s: when it happened
+s: what you did to achieve it
+s: and explain why you are proud of it.
+a: Something I'm really proud of is passing my university entrance exam on the first attempt. It happened two years ago, after a whole year of preparation.
+a: I studied about six hours a day, joined a study group and did lots of practice tests. There were moments when I wanted to give up, especially when my mock results were poor.
+a: I'm proud of it because it showed me that consistent effort pays off. It also made my family very happy, and it opened the door to the career I wanted.
+f: How do you think success should be measured?
+# =================================================================== PART 3
+@p3 Education
+q: What are the advantages of studying abroad? | Think: new culture, independence, language, career, cost.
+q: Should university education be free for everyone? | Give both sides: equal opportunity vs government cost.
+q: How can schools prepare students for the world of work? | Think: practical skills, internships, teamwork, communication.
+q: Do you think exams are the best way to measure ability? | Consider: stress, memorising, coursework, practical tests.
+@p3 Technology
+q: How has technology changed the way people communicate? | Compare past and present: letters vs instant messages; benefits and drawbacks.
+q: Do you think people are too dependent on technology? | Think: GPS, phones, memory, jobs; give an example.
+q: What are the dangers of children using the internet? | Think: addiction, strangers, false information, privacy.
+q: Will robots replace human workers in the future? | Consider: repetitive jobs vs creative jobs; new jobs.
+@p3 Environment
+q: What are the biggest environmental problems in the world today? | Pollution, climate change, deforestation, plastic; causes and effects.
+q: Whose responsibility is it to protect the environment? | Governments, companies, individuals; give examples.
+q: How can people be encouraged to recycle more? | Rules, fines, rewards, education, easy access.
+q: Do you think the situation will improve in the future? | Be balanced: new technology vs growing population.
+@p3 Work and careers
+q: What qualities make a good boss? | Fairness, communication, support, vision; give a reason.
+q: Is job satisfaction more important than salary? | Consider both and give your opinion.
+q: Why do some people prefer to work from home? | Flexibility, no commute, comfort; but isolation.
+q: How might jobs change in the next twenty years? | Automation, AI, remote work, new skills.
+@p3 Health
+q: Why do some people find it hard to live a healthy lifestyle? | Time, stress, fast food, habits, cost.
+q: Should the government tax unhealthy food? | Reduce consumption vs unfair to the poor.
+q: Is it the responsibility of the individual or the state to keep people healthy? | Both: education, hospitals, personal choice.
+q: How has medicine improved people's lives? | Vaccines, surgery, life expectancy; some challenges remain.
+@p3 Society and community
+q: What can be done to reduce the gap between rich and poor? | Taxes, education, jobs, social support.
+q: How do you think family life has changed over the last fifty years? | Smaller families, working parents, technology.
+q: Why do some people choose to do volunteer work? | Helping others, experience, satisfaction, new friends.
+q: Do you think people today are more or less community-minded than in the past? | Compare village life and city life; online communities.
+@p3 Travel and tourism
+q: What are the benefits of tourism for a country? | Jobs, income, cultural exchange; but crowds and damage.
+q: Is it better to travel in a group or alone? | Safety, cost, freedom, friendship.
+q: How can tourists show respect for local culture? | Dress, customs, language, behaviour.
+q: Do you think travelling will become more or less popular in the future? | Cost, environment, virtual reality, flights.
+@p3 Media and advertising
+q: Do you think advertising has a strong influence on people? | Young people, brands, social media influencers.
+q: How reliable is information on social media? | Fake news, checking sources, speed.
+q: Why do people still read newspapers? | Trust, habit, depth; compare with online news.
+q: Should there be limits on what the media can show? | Violence, privacy, freedom of speech.
+@p3 Culture and traditions
+q: Why is it important to preserve traditions? | Identity, history, tourism, community.
+q: How are young people's attitudes to tradition different from older people's? | Modern life, technology, generation gap.
+q: Do you think globalisation threatens local cultures? | Fast food, language, films; benefits too.
+q: What can governments do to protect cultural heritage? | Museums, laws, festivals, education.
+@p3 Money
+q: Do you think money can make people happy? | Basic needs vs deeper happiness.
+q: Why do some people save while others spend? | Personality, income, culture, education.
+q: Should children be given pocket money? | Learning to manage money; amount; responsibility.
+q: How has online banking changed people's habits? | Convenience, security, cashless society.
+@p3 Cities and housing
+q: What are the advantages of living in a city? | Jobs, services, entertainment; but pollution, cost.
+q: Why do many people move from villages to cities? | Jobs, education, hospitals; better lifestyle.
+q: How could cities be made more pleasant? | Parks, public transport, less traffic, clean air.
+q: Do you think high-rise buildings are a good solution to housing shortages? | Space, cost, community feeling.
+@p3 Language learning
+q: Why is it important to learn English today? | Work, study, travel, technology, communication.
+q: What is the best way to learn a foreign language? | Practice, immersion, apps, speaking, mistakes.
+q: Do you think children should start learning a second language early? | Brain flexibility, accent, school time.
+q: Could translation technology replace language learning? | Convenience vs culture, accuracy, confidence.
+# =================================================================== USEFUL LANGUAGE
+@bank
+Starting an answer | Well, to be honest; That's an interesting question; I'd say that; As far as I'm concerned; The first thing that comes to mind is
+Giving a reason | The main reason is that; This is mainly because; One reason for this is; That's why; Since
+Giving an example | For example; For instance; A good example of this is; Take ... for example; such as
+Adding ideas | What's more; In addition; Not only that, but; Besides; On top of that
+Contrasting | However; On the other hand; Having said that; Although; Whereas; Despite this
+Expressing opinion | In my opinion; From my point of view; I strongly believe that; I tend to think that; It seems to me that
+Speculating | I guess; It might be that; Perhaps; I imagine that; It could well be; There's a good chance that
+Comparing past and present | In the past, people used to; Nowadays; These days; Compared with the past; Things have changed a lot
+Buying time | Let me think; That's a tough one; How can I put it; Let me see; Hmm, I've never really thought about it
+Concluding | All in all; To sum up; So overall; In conclusion; At the end of the day
+Describing feelings | I was over the moon; I felt really nervous; It was a huge relief; I was thrilled; I couldn't help laughing
+Paraphrasing | In other words; What I mean is; Or to put it differently; That is to say

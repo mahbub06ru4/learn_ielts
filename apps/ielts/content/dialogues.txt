@@ -1,0 +1,110 @@
+# @dlg id | Title | Topic | Level
+# A: / B: lines are spoken by the phone. Y?: right reply | wrong reply ; wrong reply  is the learner's turn.
+@dlg meet_new | Meeting someone new | Social | A1
+A: Hi! I don't think we've met. I'm Sara.
+Y?: Nice to meet you, Sara. I'm Rahim. | Who are you? ; I am fine, thank you very much.
+A: Where are you from, Rahim?
+Y?: I'm from Dhaka, in Bangladesh. | I am Dhaka. ; Yes, I from Bangladesh.
+A: Oh, nice! What do you do?
+Y?: I'm a student. I study computer science. | I student computer. ; I am studying a student.
+A: That sounds interesting. Do you enjoy it?
+Y?: Yes, I do. It's challenging but fun. | Yes, I enjoy. ; No, it is not interesting at all, why?
+@dlg cafe | Ordering at a café | Food | A1
+A: Good morning! What can I get for you?
+Y?: Could I have a cup of tea, please? | Give me tea now. ; I am wanting a tea.
+A: Of course. Would you like milk or sugar?
+Y?: Just milk, please. No sugar. | Yes, milk no sugar are. ; I like very much milk.
+A: Anything to eat?
+Y?: Yes, I'll have a sandwich, please. | I will to have a sandwich. ; I having sandwich.
+A: That's four pounds fifty.
+Y?: Here you are. Thank you. | I give you now. ; Take this and go.
+@dlg directions_city | Asking for directions | Travel | A2
+A: Excuse me, can I help you?
+Y?: Yes, please. How do I get to the museum? | Where museum is? ; I want go museum, show me.
+A: Go straight ahead and turn left at the traffic lights.
+Y?: Is it far from here? | It is far from here, isn't it? ; Is far?
+A: No, it's about five minutes on foot.
+Y?: Thank you very much. You've been really helpful. | Okay, bye. ; Thanks, you are good man.
+@dlg hotel_checkin | Checking in at a hotel | Travel | A2
+A: Good evening. Welcome to the Royal Hotel. How can I help you?
+Y?: Hello. I have a reservation under the name Rahman. | I want a room, give me. ; My name is reservation Rahman.
+A: Yes, Mr Rahman. A single room for three nights. Is that right?
+Y?: That's correct. Is breakfast included? | Breakfast is included? ; Include breakfast?
+A: Yes, breakfast is served from seven to ten.
+Y?: Great. What time is check-out? | When is going out? ; What time you want me leave?
+A: Check-out is at twelve noon.
+Y?: Thank you. Could you tell me where the lift is? | Where is the lift? ; Lift where?
+@dlg doctor_visit | At the doctor's | Health | A2
+A: Hello. What seems to be the problem?
+Y?: I've had a sore throat and a fever since Monday. | I have sore throat from Monday. ; My throat is hurting since two days ago Monday.
+A: Do you have any other symptoms?
+Y?: Yes, I also have a cough and I feel very tired. | Yes, I am cough and tired. ; Yes, I have a cough and I am feeling very tiring.
+A: Let me check your temperature. You have a mild fever. I'll prescribe some medicine.
+Y?: How often should I take it? | How many time I take? ; When I take the medicine, tell me.
+A: Take one tablet twice a day after meals, and drink plenty of water.
+Y?: Thank you, doctor. I'll do that. | OK, I will to do that. ; Doctor, I have already done that.
+@dlg phone_booking | Booking by phone | Services | B1
+A: Good afternoon, Green Valley Clinic. How may I help you?
+Y?: Hello, I'd like to make an appointment with Dr Khan, please. | I want to meet doctor Khan now. ; Can you give me Dr Khan?
+A: Certainly. When would you like to come in?
+Y?: Would Thursday morning be possible? | Thursday morning is possible? ; I come Thursday morning.
+A: I'm afraid Dr Khan is fully booked on Thursday. How about Friday at ten?
+Y?: Friday at ten would be fine. Thank you. | Friday is not good, I want Thursday. ; Okay, I will come on Friday at ten o'clock exactly.
+A: Could I have your name and phone number, please?
+Y?: Of course. My name is Rahim Uddin and my number is 01712 345 678. | Rahim Uddin 01712 345 678. ; I am Rahim Uddin, the number I have is 01712 345 678.
+@dlg job_interview | A job interview | Work | B1
+A: Good morning. Please take a seat. Thank you for coming in today.
+Y?: Good morning. Thank you for having me. | Good morning, I came already. ; Yes, I am sitting.
+A: Could you tell me a little about yourself?
+Y?: Of course. I graduated in business last year, and I have one year of experience in sales. | I am graduate business and I experience sales. ; I tell you I am best candidate.
+A: What would you say is your greatest strength?
+Y?: I think it's my ability to learn quickly and work well in a team. | I have no weakness. ; My strength is I am strong.
+A: Where do you see yourself in five years?
+Y?: I hope to become a team leader and take on more responsibility. | I don't know what will I do. ; I will be your boss in five years.
+A: Do you have any questions for us?
+Y?: Yes, could you tell me more about the training programme? | No questions, only give me the job. ; What is the salary, only tell me that.
+@dlg complaint_shop | Returning a faulty product | Shopping | B1
+A: Hello. How can I help you?
+Y?: Hi. I bought this phone charger last week, but it doesn't work. | This charger is rubbish, I want money. ; I buy this charger and it is not working never.
+A: I'm sorry to hear that. Do you have the receipt?
+Y?: Yes, here it is. I'd like a refund, please. | I don't have it, but give me money. ; Refund me or I will complain.
+A: I can offer you a replacement or store credit.
+Y?: A replacement would be fine, thank you. | I want money, not a replacement! ; Replace me now.
+A: No problem. Please wait a moment while I get a new one.
+Y?: Thank you. I really appreciate your help. | Okay, hurry up please. ; Do it quickly, I am busy.
+@dlg opinion_talk | Discussing an opinion | Opinion | B2
+A: Do you think students should wear school uniforms?
+Y?: In my opinion, they should, because uniforms reduce social pressure. | I think uniform is good because good. ; Yes, uniform, because I like.
+A: Interesting. But some people say uniforms limit self-expression.
+Y?: That's a fair point. However, students can still express themselves through hobbies. | You are wrong, uniform is fine. ; I don't agree, no, no.
+A: What about the cost for families?
+Y?: It depends. Uniforms can be expensive, but they often last for years. | The cost is no matter. ; Cost is high but I do not know.
+A: So overall, you'd support them?
+Y?: On balance, yes. The benefits outweigh the drawbacks. | Yes, I support them, so good. ; I am supporting very much strongly.
+@dlg ielts_part3 | Part 3 style discussion | IELTS | B2
+A: Let's talk about technology. How has technology changed the way people learn?
+Y?: I'd say it has made learning more accessible, since anyone with an internet connection can find lessons online. | Technology is very good for learning because it is good. ; It changed everything, people learn technology.
+A: Do you think teachers will be replaced by computers one day?
+Y?: I doubt it. Computers can deliver information, but teachers inspire and motivate students. | Maybe yes maybe no, I do not know. ; Teachers are not needed in future.
+A: What might be the disadvantages of learning online?
+Y?: One drawback is that learners can feel isolated and lose motivation without face-to-face contact. | The disadvantage is that online is not good. ; Disadvantage is internet is slow sometimes only.
+A: And how do you think education will look in twenty years?
+Y?: Hard to say, but I expect it to be more personalised, with artificial intelligence adapting lessons to each student. | In twenty years we will have robots everywhere. ; I expect education will be same like now.
+@dlg neighbours | A friendly neighbour | Social | A2
+A: Hi there! Are you the new neighbour in flat twelve?
+Y?: Yes, I moved in last weekend. I'm Rahim. | Yes, I am moved in yesterday. ; I am new, who are you?
+A: Welcome! I'm Mina. If you need anything, just ask.
+Y?: That's very kind of you. Is there a supermarket nearby? | Where is the supermarket? ; Tell me a supermarket.
+A: Yes, there's one just around the corner, next to the pharmacy.
+Y?: Great, thanks. Would you like to have tea some time? | You must come for tea. ; I will give you tea tomorrow, ok.
+A: I'd love to. How about Saturday afternoon?
+Y?: Saturday would be perfect. See you then! | Saturday is not perfect, but okay. ; Yes, Saturday I am coming.
+@dlg ielts_part1 | IELTS Speaking Part 1 | IELTS | B1
+A: Let's talk about your hometown. Where is your hometown?
+Y?: I come from Rajshahi, a city in the north-west of Bangladesh. | My hometown is Rajshahi city is good. ; I am from Rajshahi.
+A: What do you like most about it?
+Y?: What I like most is its peaceful atmosphere and the delicious mangoes. | I like it because it is very much beautiful. ; I like mangoes and I like Rajshahi.
+A: Is it a good place for young people to live?
+Y?: Yes, I think so, although there are fewer job opportunities than in Dhaka. | Yes, a good place, no problem. ; I think no, because it has no jobs.
+A: Would you like to live there in the future?
+Y?: Possibly. It depends on whether I can find a good job there. | I will for sure live there. ; No, because I hate the city.
