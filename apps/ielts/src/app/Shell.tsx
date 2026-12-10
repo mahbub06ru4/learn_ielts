@@ -20,7 +20,7 @@ export function Shell({ children }: { children: ReactNode }) {
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-xl focus:bg-white focus:p-3">{t('Skip to content', 'মূল অংশে যাও')}</a>
       <header className="no-print sticky top-0 z-30 border-b-2 border-line bg-white/95 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-2">
-          <Link to="/" className="flex items-center gap-2" aria-label="SkillDev Academy"><img src="/skilldev-logo-horizontal.png" alt="" className="h-9 w-auto" width="130" height="36" decoding="async" /></Link>
+          <Link to="/" className="flex items-center gap-2" aria-label="SkillDev Academy"><img src="/skilldev-icon.png" alt="" className="h-10 w-10" width="40" height="40" decoding="async" /></Link>
           <Link to="/" className="chip hidden sm:inline-flex">IELTS &amp; Spoken English</Link>
           <div className="ml-auto flex items-center gap-2">
             <button type="button" className="btn btn-soft min-h-11 px-3 text-sm" onClick={() => setPrefs({ lang: prefs.lang === 'bn' ? 'en' : 'bn' })} aria-label={t('Switch to Bangla', 'English-এ বদলাও')}>{prefs.lang === 'bn' ? 'English' : 'বাংলা'}</button>

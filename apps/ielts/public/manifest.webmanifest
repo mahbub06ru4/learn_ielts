@@ -1,1 +1,1 @@
-{ "name": "SkillDev IELTS & Spoken English", "short_name": "SkillDev IELTS", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f7f7fb", "theme_color": "#4f46e5", "icons": [{ "src": "skilldev-icon.png", "sizes": "111x96", "type": "image/png" }] }
+{ "name": "SkillDev IELTS & Spoken English", "short_name": "SkillDev IELTS", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#f7f7fb", "theme_color": "#4f46e5", "icons": [{ "src": "skilldev-icon.png", "sizes": "512x512", "type": "image/png" }] }
